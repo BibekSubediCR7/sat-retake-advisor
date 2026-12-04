@@ -6799,5 +6799,4098 @@
         "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
       ]
     }
+  },
+  {
+    "id": "georgia",
+    "name": "University of Georgia",
+    "category": "national-university",
+    "usNewsRank2027": 52,
+    "admissions": {
+      "applied": 47464,
+      "admitted": 16257,
+      "admitRate": 0.3425
+    },
+    "sat": {
+      "total": {
+        "p25": 1250,
+        "p50": 1330,
+        "p75": 1420
+      },
+      "rw": {
+        "p25": 610,
+        "p50": 660,
+        "p75": 710
+      },
+      "math": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 720
+      }
+    },
+    "pctSubmittingSAT": 70.3,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://admissions.uga.edu/apply/first-year-applicants/first-year-faqs/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "10-15",
+      "eaType": null,
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": "http://oir.uga.edu/wp-content/uploads/UGA_CDS_2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.uga.edu/apply/first-year-applicants/first-year-faqs/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.uga.edu/apply/deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/uga/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"No, UGA is not test-optional.\" (https://admissions.uga.edu/apply/first-year-applicants/first-year-faqs/)",
+        "2026-12-04 admissions/deadlines: Deadlines page not year-labeled; UGA's fall 2027 EA posts (Oct-Nov 2026) match it. EA restrictiveness not stated.",
+        "CDS C21/C22 dates for comparison: ED [], EA 10-15 (restrictive: No), RD 01-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/uga/2025-26, CC BY 4.0); official file: http://oir.uga.edu/wp-content/uploads/UGA_CDS_2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "santa-clara",
+    "name": "Santa Clara University",
+    "category": "national-university",
+    "usNewsRank2027": 55,
+    "admissions": {
+      "applied": 20032,
+      "admitted": 9592,
+      "admitRate": 0.4788
+    },
+    "sat": {
+      "total": {
+        "p25": 1330,
+        "p50": 1410,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 660,
+        "p50": 700,
+        "p75": 730
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 750
+      }
+    },
+    "pctSubmittingSAT": 29,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.scu.edu/admission/undergraduate/first-year-students/test-optional/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-07"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-07"
+    },
+    "sources": {
+      "cds": "https://www.scu.edu/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://www.scu.edu/admission/undergraduate/first-year-students/test-optional/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.scu.edu/admission/undergraduate/first-year-students/fy-key-deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/santa-clara-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Does Santa Clara Superscore? Yes.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"are not required for students applying to Santa Clara University for the 2027 term\" (https://www.scu.edu/admission/undergraduate/first-year-students/test-optional/)",
+        "2026-12-04 admissions/deadlines: Policy for later years: 'still reviewing the test-optional policy for future years'.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/santa-clara-university/2025-26, CC BY 4.0); official file: https://www.scu.edu/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "miami",
+    "name": "University of Miami",
+    "category": "national-university",
+    "usNewsRank2027": 55,
+    "admissions": {
+      "applied": 58167,
+      "admitted": 10245,
+      "admitRate": 0.1761
+    },
+    "sat": {
+      "total": {
+        "p25": 1350,
+        "p50": 1400,
+        "p75": 1450
+      },
+      "rw": {
+        "p25": 670,
+        "p50": 700,
+        "p75": 730
+      },
+      "math": {
+        "p25": 660,
+        "p50": 700,
+        "p75": 740
+      }
+    },
+    "pctSubmittingSAT": 34,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-05"
+    },
+    "sources": {
+      "cds": "https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-miami/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"UM requires standardized test scores as part of the undergraduate admission application.\" (https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html)",
+        "2026-12-04 admissions/deadlines: Admission Plans page labeled 'Fall 2027 First-Year'. Architecture/some BFA applicants may submit a portfolio instead of scores. Class profile reports SAT 'superscore' ranges but no policy sentence was read, so superscore kept 'not stated'.",
+        "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-05\"], EA 11-01 (restrictive: No), RD 01-05.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-miami/2025-26, CC BY 4.0); official file: https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf."
+      ]
+    }
+  },
+  {
+    "id": "brandeis",
+    "name": "Brandeis University",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": 9756,
+      "admitted": 4430,
+      "admitRate": 0.4541
+    },
+    "sat": {
+      "total": {
+        "p25": 1370,
+        "p50": 1430,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 670,
+        "p50": 710,
+        "p75": 740
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 750
+      }
+    },
+    "pctSubmittingSAT": 28,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.brandeis.edu/admissions/apply/application-process/first-year.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-02",
+        "01-15"
+      ],
+      "EA": "11-02",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+      "policy": [
+        {
+          "url": "https://www.brandeis.edu/admissions/apply/application-process/first-year.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.brandeis.edu/admissions/apply/application-process/index.html",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/brandeis/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"First-year application requirements list \"Optional standardized test scores\".\" (https://www.brandeis.edu/admissions/apply/application-process/first-year.html)",
+        "2026-12-04 admissions/deadlines: Self-reporting: \"Brandeis accepts self-reported exam scores for admissions review\". ED I and EA Nov 2, ED II and RD Jan 15; the page also lists spring January 2027 entry, so these are the 2026-27 dates.",
+        "CDS C21/C22 dates for comparison: ED [\"11-03\",\"01-15\"], EA 11-03 (restrictive: No), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/brandeis/2025-26, CC BY 4.0); official file: https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf."
+      ]
+    }
+  },
+  {
+    "id": "florida-state",
+    "name": "Florida State University",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://admissions.fsu.edu/first-year/apply"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "10-15"
+      ],
+      "EA": "10-15",
+      "eaType": null,
+      "RD": "12-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admissions.fsu.edu/first-year/apply",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"At least one test score must be submitted before the material deadline\" (https://admissions.fsu.edu/first-year/apply)",
+        "2026-12-04 admissions/deadlines: ED is domestic only; EA is for Florida residents only. Deadlines table not year-labeled.",
+        "2026-12-04: newest CDS available was 2018-19; too old to use, values left null."
+      ]
+    }
+  },
+  {
+    "id": "gwu",
+    "name": "George Washington University",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": 27034,
+      "admitted": 12741,
+      "admitRate": 0.4713
+    },
+    "sat": {
+      "total": {
+        "p25": 1310,
+        "p50": 1390,
+        "p75": 1450
+      },
+      "rw": {
+        "p25": 690,
+        "p50": 720,
+        "p75": 750
+      },
+      "math": {
+        "p25": 670,
+        "p50": 700,
+        "p75": 740
+      }
+    },
+    "pctSubmittingSAT": 36.5,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://undergraduate.admissions.gwu.edu/apply/test-optional"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-05"
+    },
+    "sources": {
+      "cds": "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-08/CDS-2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://undergraduate.admissions.gwu.edu/apply/test-optional",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://undergraduate.admissions.gwu.edu/apply",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/gwu/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "GW will superscore both the SAT and the ACT",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"SAT/ACT scores are an optional credential.\" (https://undergraduate.admissions.gwu.edu/apply/test-optional)",
+        "2026-12-04 admissions/deadlines: Scores required for BA/BS-MD, homeschooled and narrative-evaluation applicants; international applicants are not required to submit. Deadlines page lists ED I Nov 1, ED II and RD Jan 5, no Early Action.",
+        "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-05\"], EA null (restrictive: null), RD 01-05.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/gwu/2025-26, CC BY 4.0); official file: https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-08/CDS-2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "stevens",
+    "name": "Stevens Institute of Technology",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": 10499,
+      "admitted": 5321,
+      "admitRate": 0.5068
+    },
+    "sat": {
+      "total": {
+        "p25": 1370,
+        "p50": 1420,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 670,
+        "p50": 700,
+        "p75": 730
+      },
+      "math": {
+        "p25": 690,
+        "p50": 720,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": 36.14,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-05"
+      ],
+      "EA": "12-01",
+      "eaType": null,
+      "RD": "01-05"
+    },
+    "sources": {
+      "cds": "https://assets.stevens.edu/mviowpldu823/3JLtvZX6pLFpRC0HPNpdiW/fa3d7b4c149e41797b0734a1a23e904b/CDS-2025-2026-PDF_Final.pdf",
+      "policy": [
+        {
+          "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/stevens-institute-of-technology/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Test-optional through Fall 2029 first year student applicants.\" (https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students)",
+        "2026-12-04 admissions/deadlines: Accelerated Pre-Medicine and Pre-Law applicants must submit scores. Timeline page not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/stevens-institute-of-technology/2025-26, CC BY 4.0); official file: https://assets.stevens.edu/mviowpldu823/3JLtvZX6pLFpRC0HPNpdiW/fa3d7b4c149e41797b0734a1a23e904b/CDS-2025-2026-PDF_Final.pdf."
+      ]
+    }
+  },
+  {
+    "id": "texas-am",
+    "name": "Texas A&M University",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": 62967,
+      "admitted": 32531,
+      "admitRate": 0.5166
+    },
+    "sat": {
+      "total": {
+        "p25": 1160,
+        "p50": 1280,
+        "p75": 1390
+      },
+      "rw": {
+        "p25": 580,
+        "p50": 640,
+        "p75": 690
+      },
+      "math": {
+        "p25": 570,
+        "p50": 640,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": 76.7,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.tamu.edu/apply/freshman/index.html"
+      },
+      {
+        "fromEntryYear": 2028,
+        "domestic": "not-announced",
+        "international": "not-announced",
+        "source": null,
+        "note": "Texas A&M \"intends to reinstate the requirement for standardized test scores (SAT or ACT) starting with applicants for Spring or Fall 2028\"; not yet final (needs Board of Regents approval). Page read 2026-12-04."
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": null,
+      "EA": null,
+      "eaType": null,
+      "RD": "12-01"
+    },
+    "sources": {
+      "cds": "https://abpa.tamu.edu/getattachment/3ef3380e-0c01-4ac3-bad5-185eb51fa208/CDS-PDF-2025-2026_TAMU_FINAL.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.tamu.edu/apply/freshman/index.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.tamu.edu/admissions/how-to-apply/apply-as-freshman.html",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/texas-am/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Your highest total score from a single test date will be considered for admission.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Texas A&M University is test optional and will not require ACT or SAT scores for freshman applicants.\" (https://admissions.tamu.edu/apply/freshman/index.html)",
+        "2026-12-04 admissions/deadlines: College Station Fall 2027 application period 'Aug. 1, 2026 – Dec. 1, 2026'; documents due Dec. 15, 2026. Page states no testing policy. Scores \"must\" be sent through the testing agency. Spring/Fall 2027 applicants are not affected by the proposed 2028 change.",
+        "CDS C21/C22 dates for comparison: ED [], EA 10-15 (restrictive: No), RD 12-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/texas-am/2025-26, CC BY 4.0); official file: https://abpa.tamu.edu/getattachment/3ef3380e-0c01-4ac3-bad5-185eb51fa208/CDS-PDF-2025-2026_TAMU_FINAL.pdf."
+      ]
+    }
+  },
+  {
+    "id": "umass-amherst",
+    "name": "University of Massachusetts Amherst",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": 53117,
+      "admitted": 31813,
+      "admitRate": 0.5989
+    },
+    "sat": {
+      "total": {
+        "p25": 1330,
+        "p50": 1410,
+        "p75": 1480
+      },
+      "rw": {
+        "p25": 660,
+        "p50": 700,
+        "p75": 740
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": 24.9,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.umass.edu/admissions/test-optional-policy"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-05",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.umass.edu/uair/media/1062/download",
+      "policy": [
+        {
+          "url": "https://www.umass.edu/admissions/test-optional-policy",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.umass.edu/admissions/important-dates-deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-massachusetts-amherst/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "we will continue to consider your best combination of scores from all of your tests",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"At UMass Amherst, standardized tests are optional for first-year entering applicants.\" (https://www.umass.edu/admissions/test-optional-policy)",
+        "2026-12-04 admissions/deadlines: Self-reported scores: \"No, all scores must be sent directly from the testing agency\". Dates page lists Early Action Nov 5 and Regular Decision Jan 15 only (no Early Decision); not year-labeled, but it lists \"Fall 2028 Common Application Opens August 1\" as upcoming.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD 01-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-massachusetts-amherst/2025-26, CC BY 4.0); official file: https://www.umass.edu/uair/media/1062/download."
+      ]
+    }
+  },
+  {
+    "id": "minnesota",
+    "name": "University of Minnesota Twin Cities",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.tc.umn.edu/admissions/freshman-admission/act-sat-information",
+        "note": "Announced through fall 2029 entry."
+      },
+      {
+        "fromEntryYear": 2030,
+        "domestic": "not-announced",
+        "international": "not-announced",
+        "source": null,
+        "note": "The announced policy runs through fall 2029 entry."
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": "https://idr.umn.edu/sites/idr.umn.edu/files/cds_2025_2026_ro_0.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.tc.umn.edu/admissions/freshman-admission/act-sat-information",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.tc.umn.edu/apply/application-checklist/application-checklist-freshman",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Freshman applicants through the fall 2029 term are not required to submit an ACT or SAT test score.\" (https://admissions.tc.umn.edu/admissions/freshman-admission/act-sat-information)",
+        "2026-12-04 admissions/deadlines: Superscore: the FAQ only says UMN \"does not accept and will not use ACT superscores\"; nothing about the SAT. Self-reporting is described for ACT only. Early Action I Nov 1 (used here), Early Action II Dec 1, Regular Jan 1; no Early Decision.",
+        "2026-12-04: the 2025-26 CDS extract for Minnesota is garbled (applied 1744, SAT 1158/1195/1248); all CDS values left null until read by hand from the official PDF."
+      ]
+    }
+  },
+  {
+    "id": "michigan-state",
+    "name": "Michigan State University",
+    "category": "national-university",
+    "usNewsRank2027": 69,
+    "admissions": {
+      "applied": 62965,
+      "admitted": 52411,
+      "admitRate": 0.8324
+    },
+    "sat": {
+      "total": {
+        "p25": 1100,
+        "p50": 1210,
+        "p75": 1310
+      },
+      "rw": {
+        "p25": 550,
+        "p50": 610,
+        "p75": 660
+      },
+      "math": {
+        "p25": 530,
+        "p50": 600,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": 51.5,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.msu.edu/apply/first-year/act-sat-test-optional"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "04-01"
+    },
+    "sources": {
+      "cds": "https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.msu.edu/apply/first-year/act-sat-test-optional",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.msu.edu/apply/first-year/dates-and-deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/michigan-state-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "MSU does not combine subscores from different sittings of the SAT or ACT",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"MSU is test optional, which means that prospective first-year students have the opportunity to apply for admission\" (https://admissions.msu.edu/apply/first-year/act-sat-test-optional)",
+        "2026-12-04 admissions/deadlines: Page: 'The fall 2027 first-year application is now open.' EA non-binding; priority Feb 1; rolling to Apr 1. MSU uses the highest total SAT on file.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/michigan-state-university/2025-26, CC BY 4.0); official file: https://edge.sitecorecloud.io/michiganstab57e-msustrategi129d-prod9868-7e5e/media/project/msu/ir/docs/cds/cds-2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "rpi",
+    "name": "Rensselaer Polytechnic Institute (RPI)",
+    "category": "national-university",
+    "usNewsRank2027": 69,
+    "admissions": {
+      "applied": 14356,
+      "admitted": 9655,
+      "admitRate": 0.6725
+    },
+    "sat": {
+      "total": {
+        "p25": 1380,
+        "p50": 1450,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 680,
+        "p50": 720,
+        "p75": 750
+      },
+      "math": {
+        "p25": 690,
+        "p50": 730,
+        "p75": 770
+      }
+    },
+    "pctSubmittingSAT": 53,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://undergrad.admissions.rpi.edu/apply"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-06"
+      ],
+      "EA": "12-07",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://undergrad.admissions.rpi.edu/apply",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/rpi/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Any student who applies to attend Rensselaer Polytechnic Institute as an undergraduate in the fall of 2027 will be able to choose whether or not to submit SAT or ACT scores.\" (https://undergrad.admissions.rpi.edu/apply)",
+        "2026-12-04 admissions/deadlines: Page heading 'Application Options - Fall 2027'. EA 'Extended to December 7'. B.S./M.D. program requires SAT/ACT.",
+        "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-03\"], EA 12-01 (restrictive: No), RD 01-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/rpi/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "uc-merced",
+    "name": "University of California, Merced",
+    "category": "national-university",
+    "usNewsRank2027": 69,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "not-considered",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "test-blind",
+        "international": "test-blind",
+        "source": "https://www.universityofcalifornia.edu/academic-senate-review-admissions",
+        "note": "The University of California is reviewing its testing policy; a change could apply from fall 2028 entry at the earliest."
+      }
+    ],
+    "superscore": "n/a",
+    "scoreSending": "n/a",
+    "selfReporting": "n/a",
+    "deadlines": {
+      "ED": [],
+      "EA": null,
+      "eaType": null,
+      "RD": "11-30"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.universityofcalifornia.edu/academic-senate-review-admissions",
+          "appliesTo": "UC system policy for fall 2027 applicants (applying by Nov 30, 2026)"
+        },
+        {
+          "url": "https://www.ucmerced.edu/dates-and-deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-california-merced/2024-25"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 admissions/deadlines: UC application window Oct 1 - Nov 30 (UC-wide); campus page also mentions Dec 1. UC system test-blind policy, as for the other UC campuses.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 31582); left null, re-check C1 by hand.",
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-merced/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "howard",
+    "name": "Howard University",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": 37270,
+      "admitted": 15724,
+      "admitRate": 0.4219
+    },
+    "sat": {
+      "total": {
+        "p25": 1050,
+        "p50": 1150,
+        "p75": 1270
+      },
+      "rw": {
+        "p25": 540,
+        "p50": 610,
+        "p75": 660
+      },
+      "math": {
+        "p25": 510,
+        "p50": 560,
+        "p75": 620
+      }
+    },
+    "pctSubmittingSAT": 47,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admission.howard.edu/undergraduate/admission-policy"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [
+        "11-01"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://ira.howard.edu/sites/ira.howard.edu/files/2026-06/CDS%20PDF%202526_06.25.26.pdf",
+      "policy": [
+        {
+          "url": "https://admission.howard.edu/undergraduate/admission-policy",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admission.howard.edu/undergraduate/first-year",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/howard-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"For the 2027-28 admission cycle, SAT/ACT test scores are not required to render a first year admission application complete.\" (https://admission.howard.edu/undergraduate/admission-policy)",
+        "2026-12-04 admissions/deadlines: First-year page says 'Fall 2027 Application now open.' Howard states it does not super-score the ACT; SAT superscoring not stated. Self-reported scores not considered.",
+        "CDS C21/C22 dates for comparison: ED [\"11-15\"], EA 11-15 (restrictive: No), RD 02-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/howard-university/2025-26, CC BY 4.0); official file: https://ira.howard.edu/sites/ira.howard.edu/files/2026-06/CDS%20PDF%202526_06.25.26.pdf."
+      ]
+    }
+  },
+  {
+    "id": "indiana",
+    "name": "Indiana University Bloomington",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": {
+        "p25": 1180,
+        "p50": 1290,
+        "p75": 1390
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 690
+      },
+      "math": {
+        "p25": 580,
+        "p50": 650,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": 42.2,
+    "testImportance": "considered",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://bloomington.iu.edu/admissions/apply/freshman/deadlines.html",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/indiana-bloomington/2024-25"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"SAT/ACT test scores aren't required to apply to IU.\" (https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html)",
+        "2026-12-04 admissions/deadlines: Deadlines page not year-labeled. Superscore statement seen only in a summary, so kept 'not stated'.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
+        "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 67647); left null, re-check C1 by hand.",
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/indiana-bloomington/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "nc-state",
+    "name": "North Carolina State University",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": 49351,
+      "admitted": 19514,
+      "admitRate": 0.3954
+    },
+    "sat": {
+      "total": {
+        "p25": 1310,
+        "p50": 1390,
+        "p75": 1440
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 690,
+        "p75": 720
+      },
+      "math": {
+        "p25": 660,
+        "p50": 690,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": 11,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.ncsu.edu/apply/first-year/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "all-scores-recommended",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admissions.ncsu.edu/apply/first-year/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.ncsu.edu/apply/deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/north-carolina-state-university-at-raleigh/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "we will consider your highest sub-score from each section across your test dates to create a super-score.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"NC State is test optional for applicants with a weighted GPA of 2.8 or above.\" (https://admissions.ncsu.edu/apply/first-year/)",
+        "Optional only with a weighted GPA of 2.8 or above; below that a score is required.",
+        "2026-12-04 admissions/deadlines: Applicants at schools outside the US are not required to submit SAT/ACT/CLT. /apply/ says the fall 2027 application is available.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/north-carolina-state-university-at-raleigh/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "rutgers-newark",
+    "name": "Rutgers University–Newark",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "test-blind",
+        "international": "test-blind",
+        "source": "https://admissions.rutgers.edu/apply/first-year-applicants"
+      }
+    ],
+    "superscore": "n/a",
+    "scoreSending": "n/a",
+    "selfReporting": "n/a",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "12-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admissions.rutgers.edu/apply/first-year-applicants",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.rutgers.edu/apply/dates-deadlines/newark",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Rutgers University–Newark is test blind.\" (https://admissions.rutgers.edu/apply/first-year-applicants)",
+        "2026-12-04 admissions/deadlines: Heading 'Fall/September 2027'. Rutgers keeps test-optional/test-blind policies 'through 2027'. Only the 7-year BA/MD requires SAT/ACT.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "uconn",
+    "name": "University of Connecticut (UConn)",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": 59553,
+      "admitted": 32369,
+      "admitRate": 0.5435
+    },
+    "sat": {
+      "total": {
+        "p25": 1260,
+        "p50": 1350,
+        "p75": 1420
+      },
+      "rw": {
+        "p25": 630,
+        "p50": 680,
+        "p75": 720
+      },
+      "math": {
+        "p25": 620,
+        "p50": 670,
+        "p75": 720
+      }
+    },
+    "pctSubmittingSAT": 35,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.uconn.edu/apply/first-year/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.uconn.edu/apply/first-year/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.uconn.edu/apply/first-year/deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-connecticut/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"UConn is a test-optional institution for the foreseeable future.\" (https://admissions.uconn.edu/apply/first-year/)",
+        "2026-12-04 admissions/deadlines: 'Applying for Fall 2027'. Dec 1 is the merit/Honors priority deadline (Storrs).",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 07-31.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-connecticut/2025-26, CC BY 4.0); official file: https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf."
+      ]
+    }
+  },
+  {
+    "id": "wpi",
+    "name": "Worcester Polytechnic Institute (WPI)",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": 12355,
+      "admitted": 7647,
+      "admitRate": 0.6189
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": 25,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.wpi.edu/admissions/undergraduate/apply/how-to/test-optional-admissions"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "score-choice",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://www.wpi.edu/sites/default/files/2026-05/WPI_CDS_2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://www.wpi.edu/admissions/undergraduate/apply/how-to/test-optional-admissions",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.wpi.edu/admissions/undergraduate/apply/application-options",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/worcester-polytechnic-institute/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "If the applicant has opted into test score consideration, WPI will consider the best super-scored SAT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"applicants are not required to submit standardized test scores as part of their application\" (https://www.wpi.edu/admissions/undergraduate/apply/how-to/test-optional-admissions)",
+        "2026-12-04 admissions/deadlines: EA has two rounds (Nov 1, Jan 5). Deadlines page not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [\"01-05\"], EA null (restrictive: null), RD 02-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/worcester-polytechnic-institute/2025-26, CC BY 4.0); official file: https://www.wpi.edu/sites/default/files/2026-05/WPI_CDS_2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "colorado-mines",
+    "name": "Colorado School of Mines",
+    "category": "national-university",
+    "usNewsRank2027": 80,
+    "admissions": {
+      "applied": 12557,
+      "admitted": 7230,
+      "admitRate": 0.5758
+    },
+    "sat": {
+      "total": {
+        "p25": 1115,
+        "p50": 1270,
+        "p75": 1425
+      },
+      "rw": {
+        "p25": 575,
+        "p50": 650,
+        "p75": 725
+      },
+      "math": {
+        "p25": 590,
+        "p50": 660,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": 43,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.mines.edu/undergraduate-admissions/future-students/first-year-requirements/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "score-choice",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://ir.mines.edu/wp-content/uploads/sites/66/2026/11/CDS-PDF-2025-2026_CSM_V2.pdf",
+      "policy": [
+        {
+          "url": "https://www.mines.edu/undergraduate-admissions/future-students/first-year-requirements/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/colorado-school-of-mines/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Yes. If you choose to submit test scores, Mines will superscore the ACT and SAT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Mines is a test-optional university.\" (https://www.mines.edu/undergraduate-admissions/future-students/first-year-requirements/)",
+        "2026-12-04 admissions/deadlines: 'Undergraduate applications open Aug. 1 for fall 2027 admission.' Nov 1 is the priority/Early Action deadline.",
+        "CDS C21/C22 dates for comparison: ED [\"11-01\"], EA null (restrictive: No), RD 01-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/colorado-school-of-mines/2025-26, CC BY 4.0); official file: https://ir.mines.edu/wp-content/uploads/sites/66/2026/11/CDS-PDF-2025-2026_CSM_V2.pdf."
+      ]
+    }
+  },
+  {
+    "id": "pepperdine",
+    "name": "Pepperdine University",
+    "category": "national-university",
+    "usNewsRank2027": 80,
+    "admissions": {
+      "applied": 13445,
+      "admitted": 9331,
+      "admitRate": 0.694
+    },
+    "sat": {
+      "total": {
+        "p25": 1240,
+        "p50": 1340,
+        "p75": 1410
+      },
+      "rw": null,
+      "math": {
+        "p25": 600,
+        "p50": 660,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": 17,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admission.pepperdine.edu/apply/undergraduate/faq/default.htm"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "score-choice",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admission.pepperdine.edu/apply/undergraduate/faq/default.htm",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admission.pepperdine.edu/apply/deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/pepperdine-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Pepperdine superscores the SAT, ACT, and CLT meaning we combine the highest section scores from each test date",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"The SAT/ACT/CLT are optional for all applicants during the admission process.\" (https://admission.pepperdine.edu/apply/undergraduate/faq/default.htm)",
+        "2026-12-04 admissions/deadlines: Deadlines page not year-labeled. Homeschooled applicants must submit SAT or ACT.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 01-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/pepperdine-university/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "uc-riverside",
+    "name": "University of California, Riverside",
+    "category": "national-university",
+    "usNewsRank2027": 80,
+    "admissions": {
+      "applied": 61184,
+      "admitted": 52676,
+      "admitRate": 0.8609
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "not-considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "test-blind",
+        "international": "test-blind",
+        "source": "https://www.universityofcalifornia.edu/academic-senate-review-admissions",
+        "note": "The University of California is reviewing its testing policy; a change could apply from fall 2028 entry at the earliest."
+      }
+    ],
+    "superscore": "n/a",
+    "scoreSending": "n/a",
+    "selfReporting": "n/a",
+    "deadlines": {
+      "ED": [],
+      "EA": null,
+      "eaType": null,
+      "RD": "11-30"
+    },
+    "sources": {
+      "cds": "https://ir.ucr.edu/sites/default/files/2026-05/cds-2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://www.universityofcalifornia.edu/academic-senate-review-admissions",
+          "appliesTo": "UC system policy for fall 2027 applicants (applying by Nov 30, 2026)"
+        },
+        {
+          "url": "https://admissions.ucr.edu/firstyear",
+          "appliesTo": "campus admissions page (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-california-riverside/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"UC Riverside will not consider SAT or ACT test scores when making admission decisions or awarding scholarships.\" (https://admissions.ucr.edu/firstyear)",
+        "2026-12-04 admissions/deadlines: UC application window Oct 1 - Nov 30.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 12-02.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-riverside/2025-26, CC BY 4.0); official file: https://ir.ucr.edu/sites/default/files/2026-05/cds-2025-2026.pdf.",
+        "2026-12-04: admit rate 0.8609 is unusually high; re-check C1."
+      ]
+    }
+  },
+  {
+    "id": "smu",
+    "name": "Southern Methodist University (SMU)",
+    "category": "national-university",
+    "usNewsRank2027": 85,
+    "admissions": {
+      "applied": 24053,
+      "admitted": 11459,
+      "admitRate": 0.4764
+    },
+    "sat": {
+      "total": {
+        "p25": 1360,
+        "p50": 1410,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 670,
+        "p50": 710,
+        "p75": 730
+      },
+      "math": {
+        "p25": 670,
+        "p50": 710,
+        "p75": 750
+      }
+    },
+    "pctSubmittingSAT": 9.4,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.smu.edu/admission/apply/undergraduate-admission/testing"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf",
+      "policy": [
+        {
+          "url": "https://www.smu.edu/admission/apply/undergraduate-admission/testing",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.smu.edu/admission/apply/undergraduate-admission/process",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/southern-methodist-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "SMU superscores the SAT and the ACT",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"SMU is fully test-optional.\" (https://www.smu.edu/admission/apply/undergraduate-admission/testing)",
+        "2026-12-04 admissions/deadlines: Dates listed as November 1, 2026 and January 15, 2027.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/southern-methodist-university/2025-26, CC BY 4.0); official file: https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf."
+      ]
+    }
+  },
+  {
+    "id": "buffalo",
+    "name": "University at Buffalo (SUNY)",
+    "category": "national-university",
+    "usNewsRank2027": 85,
+    "admissions": {
+      "applied": 45637,
+      "admitted": 36780,
+      "admitRate": 0.8059
+    },
+    "sat": {
+      "total": null,
+      "rw": {
+        "p25": 610,
+        "p50": 650,
+        "p75": 690
+      },
+      "math": {
+        "p25": 610,
+        "p50": 650,
+        "p75": 700
+      }
+    },
+    "pctSubmittingSAT": 26.7,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.buffalo.edu/admissions/apply/first-year.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf",
+      "policy": [
+        {
+          "url": "https://www.buffalo.edu/admissions/apply/first-year.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-at-buffalo/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"UB does not require SAT and ACT test scores for admissions and scholarship consideration.\" (https://www.buffalo.edu/admissions/apply/first-year.html)",
+        "2026-12-04 admissions/deadlines: Scores \"must be submitted directly from the testing agency\". Early Action Nov 1 (\"Early Action plans are nonbinding\"); Regular Decision completion deadline Feb 1, later applications considered until capacity is reached.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-at-buffalo/2025-26, CC BY 4.0); official file: https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf."
+      ]
+    }
+  },
+  {
+    "id": "baylor",
+    "name": "Baylor University",
+    "category": "national-university",
+    "usNewsRank2027": 90,
+    "admissions": {
+      "applied": 44924,
+      "admitted": 23459,
+      "admitRate": 0.5222
+    },
+    "sat": {
+      "total": {
+        "p25": 1190,
+        "p50": 1280,
+        "p75": 1370
+      },
+      "rw": {
+        "p25": 600,
+        "p50": 650,
+        "p75": 690
+      },
+      "math": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 690
+      }
+    },
+    "pctSubmittingSAT": 47,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.web.baylor.edu/admission/incoming-freshman/application-process/admission-plans",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/baylor-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Our test-optional policy reflects our commitment to inclusivity and fairness in the admissions process\" (https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process)",
+        "2026-12-04 admissions/deadlines: Homeschooled, narrative-evaluation and early-graduating applicants must submit scores. The page mentions ACT superscores only (SAT superscoring not stated). Plans: Nov 1 Binding (ED), Nov 1 Non-Binding (EA), Feb 1 Non-Binding (RD).",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD 02-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/baylor-university/2025-26, CC BY 4.0); official file: https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf."
+      ]
+    }
+  },
+  {
+    "id": "gonzaga",
+    "name": "Gonzaga University",
+    "category": "national-university",
+    "usNewsRank2027": 90,
+    "admissions": {
+      "applied": 8906,
+      "admitted": 7091,
+      "admitRate": 0.7962
+    },
+    "sat": {
+      "total": {
+        "p25": 1230,
+        "p50": 1320,
+        "p75": 1383
+      },
+      "rw": null,
+      "math": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 690
+      }
+    },
+    "pctSubmittingSAT": 19,
+    "testImportance": null,
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.gonzaga.edu/undergraduate-admission/apply/admission-requirements"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-15",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://www.gonzaga.edu/__data/assets/file/0022/217471/Gonzaga-University-CDS-2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://www.gonzaga.edu/undergraduate-admission/apply/admission-requirements",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.gonzaga.edu/undergraduate-admission/apply/admission-requirements/test-optional-faqs",
+          "appliesTo": "test-optional FAQ (superscore)"
+        },
+        {
+          "url": "https://www.gonzaga.edu/undergraduate-admission/apply/dates-deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/gonzaga-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Yes, we superscore both the ACT and SAT tests.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Gonzaga University will not require an SAT or ACT score for those applying for college admission.\" (https://www.gonzaga.edu/undergraduate-admission/apply/admission-requirements)",
+        "2026-12-04 admissions/deadlines: Homeschooled applicants with under 30 semester credits must submit SAT/ACT. \"We require a more official score report than just self-reported scores\" (a screenshot of the online score report is accepted). EA Nov 15, RD Feb 1, no ED.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/gonzaga-university/2025-26, CC BY 4.0); official file: https://www.gonzaga.edu/__data/assets/file/0022/217471/Gonzaga-University-CDS-2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "marquette",
+    "name": "Marquette University",
+    "category": "national-university",
+    "usNewsRank2027": 90,
+    "admissions": {
+      "applied": 20000,
+      "admitted": 15606,
+      "admitRate": 0.7803
+    },
+    "sat": {
+      "total": {
+        "p25": 1230,
+        "p50": 1300,
+        "p75": 1360
+      },
+      "rw": {
+        "p25": 610,
+        "p50": 660,
+        "p75": 700
+      },
+      "math": {
+        "p25": 600,
+        "p50": 640,
+        "p75": 680
+      }
+    },
+    "pctSubmittingSAT": 15,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.marquette.edu/apply/test-optional.php"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-15",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://www.marquette.edu/academic-effectiveness/institutional-research-analysis/documents/cds-2025-2026_final.pdf",
+      "policy": [
+        {
+          "url": "https://www.marquette.edu/apply/test-optional.php",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.marquette.edu/apply/apply.php",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/marquette-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Marquette will use a superscore",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"offers domestic and international undergraduate applicants the choice to include standardized test scores\" (https://www.marquette.edu/apply/test-optional.php)",
+        "2026-12-04 admissions/deadlines: Deadlines page not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/marquette-university/2025-26, CC BY 4.0); official file: https://www.marquette.edu/academic-effectiveness/institutional-research-analysis/documents/cds-2025-2026_final.pdf."
+      ]
+    }
+  },
+  {
+    "id": "tcu",
+    "name": "Texas Christian University (TCU)",
+    "category": "national-university",
+    "usNewsRank2027": 90,
+    "admissions": {
+      "applied": 22680,
+      "admitted": 10906,
+      "admitRate": 0.4809
+    },
+    "sat": {
+      "total": {
+        "p25": 1110,
+        "p50": 1240,
+        "p75": 1330
+      },
+      "rw": {
+        "p25": 560,
+        "p50": 630,
+        "p75": 680
+      },
+      "math": {
+        "p25": 540,
+        "p50": 620,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": 27,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.tcu.edu/apply/first-year/testing-policy-sat-act.php"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "all-scores-recommended",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "02-01"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://ir.tcu.edu/wp-content/uploads/2026/03/CDS-2025-26-TCU.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.tcu.edu/apply/first-year/testing-policy-sat-act.php",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.tcu.edu/apply/first-year/index.php",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/texas-christian-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "we will consider your highest section scores across multiple sittings or test dates (“Super-Score”)",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"TCU is test-optional through 2028.\" (https://admissions.tcu.edu/apply/first-year/testing-policy-sat-act.php)",
+        "2026-12-04 admissions/deadlines: Testing page updated Aug 1, 2025; its FAQ also says 'you must submit the results of at least one ACT or SAT' (internal conflict; recorded as optional per the headline policy).",
+        "CDS C21/C22 dates for comparison: ED [\"02-01\"], EA null (restrictive: No), RD 02-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/texas-christian-university/2025-26, CC BY 4.0); official file: https://ir.tcu.edu/wp-content/uploads/2026/03/CDS-2025-26-TCU.pdf."
+      ]
+    }
+  },
+  {
+    "id": "yeshiva",
+    "name": "Yeshiva University",
+    "category": "national-university",
+    "usNewsRank2027": 90,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://apply.yu.edu/freshman"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [
+        "11-02"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://apply.yu.edu/freshman",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://apply.yu.edu/deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"YU requires standardized test scores ONLY for applicants to our Honors program.\" (https://apply.yu.edu/freshman)",
+        "2026-12-04 admissions/deadlines: Fall 2027 labeled. The only ED listed is Early Decision Honors (Nov 2, 2026). Decisions rolling from Dec 16, 2026.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "rit",
+    "name": "Rochester Institute of Technology (RIT)",
+    "category": "national-university",
+    "usNewsRank2027": 95,
+    "admissions": {
+      "applied": 31565,
+      "admitted": 22439,
+      "admitRate": 0.7109
+    },
+    "sat": {
+      "total": {
+        "p25": 1310,
+        "p50": 1380,
+        "p75": 1440
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 690,
+        "p75": 730
+      },
+      "math": {
+        "p25": 640,
+        "p50": 690,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": 41,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.rit.edu/admissions/first-year-application"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "score-choice",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-01"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.rit.edu/institutionalresearch/sites/rit.edu.institutionalresearch/files/documents/Common%20Data%20Set%20PDFs/RIT_CDS_2025_26_FINAL_20260603.pdf",
+      "policy": [
+        {
+          "url": "https://www.rit.edu/admissions/first-year-application",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/rochester-institute-of-technology/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "RIT will superscore the SAT and/or ACT if multiple test score results are provided.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Test Optional\" (https://www.rit.edu/admissions/first-year-application)",
+        "2026-12-04 admissions/deadlines: Banners say 'Apply for Fall 2027'; timeline not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-01\"], EA 11-01 (restrictive: No), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/rochester-institute-of-technology/2025-26, CC BY 4.0); official file: https://www.rit.edu/institutionalresearch/sites/rit.edu.institutionalresearch/files/documents/Common%20Data%20Set%20PDFs/RIT_CDS_2025_26_FINAL_20260603.pdf."
+      ]
+    }
+  },
+  {
+    "id": "rutgers-camden",
+    "name": "Rutgers University–Camden",
+    "category": "national-university",
+    "usNewsRank2027": 95,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.camden.rutgers.edu/apply/first-year-applicants/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "score-choice",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "12-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admissions.camden.rutgers.edu/apply/first-year-applicants/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.rutgers.edu/apply/dates-deadlines/camden",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "We superscore both the SAT and the ACT, using your highest score in each section or subject area across all test dates",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Rutgers University–Camden is test optional.\" (https://admissions.camden.rutgers.edu/apply/first-year-applicants/)",
+        "2026-12-04 admissions/deadlines: Fall/September 2027 labeled. Rutgers keeps test-optional policies 'through 2027'. BS/DO applicants must submit SAT or ACT.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "uic",
+    "name": "University of Illinois Chicago (UIC)",
+    "category": "national-university",
+    "usNewsRank2027": 95,
+    "admissions": {
+      "applied": 29929,
+      "admitted": 22674,
+      "admitRate": 0.7576
+    },
+    "sat": {
+      "total": {
+        "p25": 1030,
+        "p50": 1170,
+        "p75": 1300
+      },
+      "rw": {
+        "p25": 520,
+        "p50": 590,
+        "p75": 660
+      },
+      "math": {
+        "p25": 500,
+        "p50": 580,
+        "p75": 650
+      }
+    },
+    "pctSubmittingSAT": 47,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.uic.edu/undergraduate/requirements-deadlines/first-year-requirements"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-02",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://oir.uic.edu/wp-content/uploads/sites/213/2026/06/CDS_Final_2025_26.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.uic.edu/undergraduate/requirements-deadlines/first-year-requirements",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.uic.edu/undergraduate/requirements-deadlines/deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-illinois-chicago/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "We do not accept self-reported scores or Superscores.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"ACT or SAT scores are not required for admission but will be reviewed if provided.\" (https://admissions.uic.edu/undergraduate/requirements-deadlines/first-year-requirements)",
+        "2026-12-04 admissions/deadlines: 'Fall Semester 2027 Deadlines'. Scores on the transcript or an unofficial report with identifying information are accepted.",
+        "CDS C21/C22 dates for comparison: ED [], EA 11-01 (restrictive: null), RD 02-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-illinois-chicago/2025-26, CC BY 4.0); official file: https://oir.uic.edu/wp-content/uploads/sites/213/2026/06/CDS_Final_2025_26.pdf."
+      ]
+    }
+  },
+  {
+    "id": "missouri",
+    "name": "University of Missouri",
+    "category": "national-university",
+    "usNewsRank2027": 95,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": {
+        "p25": 580,
+        "p50": 620,
+        "p75": 670
+      },
+      "math": {
+        "p25": 570,
+        "p50": 610,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "very-important",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.missouri.edu/apply/freshmen/test-optional/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "07-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://admissions.missouri.edu/apply/freshmen/test-optional/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.missouri.edu/apply/dates-deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Freshman applicants for the Fall 2027 semester have the option of being reviewed with or without test scores.\" (https://admissions.missouri.edu/apply/freshmen/test-optional/)",
+        "2026-12-04 admissions/deadlines: Application deadline July 1 (rolling decisions from Oct 1); Dec 1 priority scholarship deadline. Homeschooled/non-accredited applicants must submit a score.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14068); left null, re-check C1 by hand.",
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "auburn",
+    "name": "Auburn University",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://auburn.edu/admissions/prospective-students/freshmen/index.php"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "no",
+    "deadlines": {
+      "ED": [],
+      "EA": "12-01",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://auburn.edu/admissions/prospective-students/freshmen/index.php",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Auburn will calculate a superscore for the SAT and any individual score reports from ACT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Your official test scores are required for a completed application.\" (https://auburn.edu/admissions/prospective-students/freshmen/index.php)",
+        "2026-12-04 admissions/deadlines: 'For summer and fall 2027'. EA in rounds (Sep 15, Oct 15, Nov 15, Dec 1 final); non-binding.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "chapman",
+    "name": "Chapman University",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 14760,
+      "admitted": 10637,
+      "admitRate": 0.7207
+    },
+    "sat": {
+      "total": {
+        "p25": 1255,
+        "p50": 1350,
+        "p75": 1420
+      },
+      "rw": {
+        "p25": 640,
+        "p50": 690,
+        "p75": 720
+      },
+      "math": {
+        "p25": 590,
+        "p50": 660,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": 15.92,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year/index.aspx"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "all-scores-recommended",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.chapman.edu/campus-services/institutional-research/_files/cds/cds_2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year/index.aspx",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/chapman-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Chapman superscores the SAT and ACT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"This means applicants can choose if they want their SAT or ACT scores reviewed with their application.\" (https://www.chapman.edu/admission/undergraduate/how-to-apply/first-year/index.aspx)",
+        "2026-12-04 admissions/deadlines: 'Fall 2027 deadlines' heading.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/chapman-university/2025-26, CC BY 4.0); official file: https://www.chapman.edu/campus-services/institutional-research/_files/cds/cds_2025-2026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "creighton",
+    "name": "Creighton University",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 6389,
+      "admitted": 5888,
+      "admitRate": 0.9216
+    },
+    "sat": {
+      "total": {
+        "p25": 1280,
+        "p50": 1340,
+        "p75": 1410
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 680,
+        "p75": 710
+      },
+      "math": {
+        "p25": 620,
+        "p50": 660,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": 8.09,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": null
+    },
+    "sources": {
+      "cds": "https://www.creighton.edu/sites/default/files/CDS_2025-2026_A.pdf",
+      "policy": [
+        {
+          "url": "https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.creighton.edu/admissions/dates-deadlines",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/creighton-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Creighton considers superscores from both ACT and SAT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"For students who are choosing to apply test-optional, ACT/SAT exam scores are not required at the time of application for admission.\" (https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer)",
+        "2026-12-04 admissions/deadlines: No regular admission deadline listed (scholarship dates Dec 1, Jan 10, Mar 15). EA non-binding.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/creighton-university/2025-26, CC BY 4.0); official file: https://www.creighton.edu/sites/default/files/CDS_2025-2026_A.pdf.",
+        "2026-12-04: admit rate 0.9216 is unusually high; re-check C1."
+      ]
+    }
+  },
+  {
+    "id": "elon",
+    "name": "Elon University",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 18557,
+      "admitted": 11740,
+      "admitRate": 0.6326
+    },
+    "sat": {
+      "total": {
+        "p25": 1190,
+        "p50": 1270,
+        "p75": 1340
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 650,
+        "p75": 690
+      },
+      "math": {
+        "p25": 580,
+        "p50": 620,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.elon.edu/u/admissions/undergraduate/apply/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-10"
+    },
+    "sources": {
+      "cds": "https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx",
+      "policy": [
+        {
+          "url": "https://www.elon.edu/u/admissions/undergraduate/apply/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.elon.edu/u/admissions/undergraduate/apply/test-optional-frequently-asked-questions/",
+          "appliesTo": "test-optional FAQ"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/elon-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"For students enrolling in fall 2027, Elon offers a test-optional admissions program.\" (https://www.elon.edu/u/admissions/undergraduate/apply/)",
+        "2026-12-04 admissions/deadlines: Nursing (BSN) and homeschooled applicants must submit SAT/ACT. \"Yes, Elon will accept self-reported scores.\" ED (binding) Nov 1, EA (non-binding) Nov 1, Regular Jan 10.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
+        "2026-12-04: C9 % submitting SAT came out as 0.2 (unclear if a fraction or a percent); left null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/elon-university/2025-26, CC BY 4.0); official file: https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx."
+      ]
+    }
+  },
+  {
+    "id": "fiu",
+    "name": "Florida International University (FIU)",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 36113,
+      "admitted": 21976,
+      "admitRate": 0.6085
+    },
+    "sat": {
+      "total": {
+        "p25": 1070,
+        "p50": 1170,
+        "p75": 1260
+      },
+      "rw": {
+        "p25": 560,
+        "p50": 600,
+        "p75": 650
+      },
+      "math": {
+        "p25": 510,
+        "p50": 560,
+        "p75": 620
+      }
+    },
+    "pctSubmittingSAT": 92,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://admissions.fiu.edu/how-to-apply/freshman-applicant/index.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-02",
+      "eaType": null,
+      "RD": "03-02"
+    },
+    "sources": {
+      "cds": "https://aim.fiu.edu/cds/CDS2025.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.fiu.edu/how-to-apply/freshman-applicant/index.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/florida-international-university/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Step 1 of the first-year application: \"Take the SAT, ACT or CLT ... no later than the fall of their senior year.\" (https://admissions.fiu.edu/how-to-apply/freshman-applicant/index.html)",
+        "2026-12-04 admissions/deadlines: Fall 2027 labeled. Page lists 'Take the SAT, ACT, and/or CLT' as step 1 but does not state required/optional. Second round Dec 16, 2026; final deadline Mar 2, 2027. Recorded as required: the page makes the test step 1 and refers to the score used \"to be eligible for admission\" (Florida public universities, BOG 6.002), but never uses the word \"required\". FIU superscores the ACT; SAT superscoring not stated.",
+        "CDS C21/C22 dates for comparison: ED [], EA 11-03 (restrictive: null), RD 03-04.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/florida-international-university/2025-26, CC BY 4.0); official file: https://aim.fiu.edu/cds/CDS2025.pdf."
+      ]
+    }
+  },
+  {
+    "id": "slu",
+    "name": "Saint Louis University (SLU)",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.slu.edu/admission/freshman/instructions.php"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-02",
+        "01-19"
+      ],
+      "EA": "12-01",
+      "eaType": null,
+      "RD": "03-16"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.slu.edu/admission/freshman/instructions.php",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.slu.edu/admission/freshman/deadlines.php",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "SLU does not accept superscores so please be sure to send your composite score and all subscores from each completed test.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"ACT/SAT scores are not required as part of the admission process.\" (https://www.slu.edu/admission/freshman/instructions.php)",
+        "2026-12-04 admissions/deadlines: ED I Nov 2, ED II Jan 19, Early Action Dec 1. Regular Decision has no fixed deadline: decisions by April 15 for applications complete by March 16 (used as RD here), later ones on a space-available basis.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "iowa",
+    "name": "University of Iowa",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 31454,
+      "admitted": 25131,
+      "admitRate": 0.799
+    },
+    "sat": {
+      "total": {
+        "p25": 1130,
+        "p50": 1230,
+        "p75": 1320
+      },
+      "rw": {
+        "p25": 560,
+        "p50": 620,
+        "p75": 670
+      },
+      "math": {
+        "p25": 550,
+        "p50": 610,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": 22,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.uiowa.edu/apply/how-apply/first-year-admissions"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-02",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/CDS_2526.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.uiowa.edu/apply/how-apply/first-year-admissions",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-iowa/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Superscores will not be used for admission or scholarship consideration.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"The University of Iowa is test-optional for general admission (though program-specific requirements may apply)\" (https://admissions.uiowa.edu/apply/how-apply/first-year-admissions)",
+        "2026-12-04 admissions/deadlines: Rolling decisions from August. International applicants need SAT/ACT only to meet English proficiency that way or for scholarships.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD 05-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-iowa/2025-26, CC BY 4.0); official file: https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/CDS_2526.pdf."
+      ]
+    }
+  },
+  {
+    "id": "san-diego",
+    "name": "University of San Diego",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 17463,
+      "admitted": 9357,
+      "admitRate": 0.5358
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "test-blind",
+        "international": "test-blind",
+        "source": "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/test-free.php"
+      }
+    ],
+    "superscore": "n/a",
+    "scoreSending": "n/a",
+    "selfReporting": "n/a",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.sandiego.edu/facts/documents/cds/cds_2025-26.pdf",
+      "policy": [
+        {
+          "url": "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/test-free.php",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/application-requirements.php",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-san-diego/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"we pledge not to view an incoming student's standardized tests during the admissions process.\" (https://www.sandiego.edu/admission-and-aid/undergraduate/apply/test-free.php)",
+        "2026-12-04 admissions/deadlines: Test-free policy 'extended through Fall 2027'. Deadlines labeled for the Fall 2027 entering class.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-san-diego/2025-26, CC BY 4.0); official file: https://www.sandiego.edu/facts/documents/cds/cds_2025-26.pdf."
+      ]
+    }
+  },
+  {
+    "id": "usf",
+    "name": "University of South Florida (USF)",
+    "category": "national-university",
+    "usNewsRank2027": 100,
+    "admissions": {
+      "applied": 71722,
+      "admitted": 29196,
+      "admitRate": 0.4071
+    },
+    "sat": {
+      "total": {
+        "p25": 1160,
+        "p50": 1250,
+        "p75": 1340
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 630,
+        "p75": 670
+      },
+      "math": {
+        "p25": 560,
+        "p50": 610,
+        "p75": 670
+      }
+    },
+    "pctSubmittingSAT": 77.8,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://www.usf.edu/admissions/freshmen/admission-information/academic-requirements.aspx"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "all-scores-recommended",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-02",
+      "eaType": "non-restrictive",
+      "RD": "12-16"
+    },
+    "sources": {
+      "cds": "https://www.usf.edu/ods/documents/cds/usf-cds-2025-2026-final-v2.pdf",
+      "policy": [
+        {
+          "url": "https://www.usf.edu/admissions/freshmen/admission-information/academic-requirements.aspx",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/university-of-south-florida/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "USF considers your highest submitted section scores across all SAT, ACT or CLT test dates.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"USF requires freshman applicants to submit official results for at least one college entrance exam (SAT, ACT or CLT).\" (https://www.usf.edu/admissions/freshmen/admission-information/academic-requirements.aspx)",
+        "2026-12-04 admissions/deadlines: 'FALL/SUMMER 2027 SEMESTER START'. Rolling deadline Mar 1, 2027.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD 05-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-south-florida/2025-26, CC BY 4.0); official file: https://www.usf.edu/ods/documents/cds/usf-cds-2025-2026-final-v2.pdf."
+      ]
+    }
+  },
+  {
+    "id": "hamilton",
+    "name": "Hamilton College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 14,
+    "admissions": {
+      "applied": 8904,
+      "admitted": 1210,
+      "admitRate": 0.1359
+    },
+    "sat": {
+      "total": {
+        "p25": 1440,
+        "p50": 1480,
+        "p75": 1510
+      },
+      "rw": {
+        "p25": 710,
+        "p50": 740,
+        "p75": 760
+      },
+      "math": {
+        "p25": 710,
+        "p50": 740,
+        "p75": 770
+      }
+    },
+    "pctSubmittingSAT": 35,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.hamilton.edu/admission/apply/testing"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-04"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-04"
+    },
+    "sources": {
+      "cds": "https://my.hamilton.edu/documents/CDS%202025-26%20Excel%20Final.pdf",
+      "policy": [
+        {
+          "url": "https://www.hamilton.edu/admission/apply/testing",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.hamilton.edu/admission/apply/first-year",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/hamilton/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Hamilton superscores both SAT and ACT results.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Hamilton does not require the SAT or ACT\" (https://www.hamilton.edu/admission/apply/testing)",
+        "2026-12-04 admissions/deadlines: Deadlines not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [\"01-06\"], EA null (restrictive: No), RD 01-06.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/hamilton/2025-26, CC BY 4.0); official file: https://my.hamilton.edu/documents/CDS%202025-26%20Excel%20Final.pdf."
+      ]
+    }
+  },
+  {
+    "id": "wesleyan",
+    "name": "Wesleyan University",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 14,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": {
+        "p25": 1300,
+        "p50": 1420,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 750
+      },
+      "math": {
+        "p25": 630,
+        "p50": 700,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": 41,
+    "testImportance": "considered",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-01"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/wesleyan-university/2024-25"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Wesleyan does not require most students to submit SAT or ACT scores as part of the application for admission.\" (https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html)",
+        "2026-12-04 admissions/deadlines: Homeschooled applicants must submit SAT or ACT. Dates not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14389); left null, re-check C1 by hand.",
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/wesleyan-university/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "carleton",
+    "name": "Carleton College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 16,
+    "admissions": {
+      "applied": 6796,
+      "admitted": 1480,
+      "admitRate": 0.2178
+    },
+    "sat": {
+      "total": {
+        "p25": 1460,
+        "p50": 1500,
+        "p75": 1530
+      },
+      "rw": {
+        "p25": 730,
+        "p50": 750,
+        "p75": 770
+      },
+      "math": {
+        "p25": 720,
+        "p50": 760,
+        "p75": 780
+      }
+    },
+    "pctSubmittingSAT": 39.4,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.carleton.edu/admissions/apply/steps/evaluate/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-15"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://carleton-wp-production.s3.amazonaws.com/uploads/sites/292/2026/06/CDS-PDF-2025-2026_PDF_Carleton_06242026.pdf",
+      "policy": [
+        {
+          "url": "https://www.carleton.edu/admissions/apply/steps/evaluate/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.carleton.edu/admissions/apply/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/carleton-college/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"As of 2025, Carleton has adopted a permanent test-optional policy for all applicants\" (https://www.carleton.edu/admissions/apply/steps/evaluate/)",
+        "2026-12-04 admissions/deadlines: Dates not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [\"11-15\",\"01-15\"], EA null (restrictive: Not Applicable), RD 01-15.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/carleton-college/2025-26, CC BY 4.0); official file: https://carleton-wp-production.s3.amazonaws.com/uploads/sites/292/2026/06/CDS-PDF-2025-2026_PDF_Carleton_06242026.pdf."
+      ]
+    }
+  },
+  {
+    "id": "davidson",
+    "name": "Davidson College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 16,
+    "admissions": {
+      "applied": 8933,
+      "admitted": 1127,
+      "admitRate": 0.1262
+    },
+    "sat": {
+      "total": {
+        "p25": 1410,
+        "p50": 1460,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 710,
+        "p50": 740,
+        "p75": 755
+      },
+      "math": {
+        "p25": 695,
+        "p50": 720,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": 25.4,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/testing-policy"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-04"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-11"
+    },
+    "sources": {
+      "cds": "https://www.davidson.edu/media/9718/download?attachment",
+      "policy": [
+        {
+          "url": "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/testing-policy",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/davidson-college/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Yes, Davidson will superscore both the SAT and the ACT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"The choice to submit or not submit test scores rests entirely with the student.\" (https://www.davidson.edu/admission-and-financial-aid/admission-process-help/testing-policy)",
+        "2026-12-04 admissions/deadlines: ED I under '2026 Dates & Deadlines'; ED II and RD under '2027 Dates & Deadlines'.",
+        "CDS C21/C22 dates for comparison: ED [\"11-15\",\"01-05\"], EA null (restrictive: null), RD 01-10.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/davidson-college/2025-26, CC BY 4.0); official file: https://www.davidson.edu/media/9718/download?attachment."
+      ]
+    }
+  },
+  {
+    "id": "grinnell",
+    "name": "Grinnell College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 16,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": {
+        "p25": 1430,
+        "p50": 1490,
+        "p75": 1520
+      },
+      "rw": {
+        "p25": 700,
+        "p50": 730,
+        "p75": 750
+      },
+      "math": {
+        "p25": 710,
+        "p50": 760,
+        "p75": 790
+      }
+    },
+    "pctSubmittingSAT": 29,
+    "testImportance": "important",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.grinnell.edu/admission/apply/first-year/requirements"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-05"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/grinnell-college/2024-25"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "We will consider your best superscored ACT composite scores and your best superscored SAT math and evidence-based reading and writing (ERW) scores.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Students applying for first-year admission are not required to submit an SAT and/or ACT test score.\" (https://www.grinnell.edu/admission/apply/first-year/requirements)",
+        "2026-12-04 admissions/deadlines: 'Application Deadlines 2026–27'. Applicants must state by the deadline whether they will submit a score.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied null, admitted 9758); left null, re-check C1 by hand.",
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/grinnell-college/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+      ]
+    }
+  },
+  {
+    "id": "barnard",
+    "name": "Barnard College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 19,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": {
+        "p25": 1480,
+        "p50": 1510,
+        "p75": 1540
+      },
+      "rw": {
+        "p25": 730,
+        "p50": 750,
+        "p75": 760
+      },
+      "math": {
+        "p25": 730,
+        "p50": 770,
+        "p75": 790
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://barnard.edu/admissions/the-application-process"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-01"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+      "policy": [
+        {
+          "url": "https://barnard.edu/admissions/the-application-process",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/barnard/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Barnard will continue to be test-optional through 2027\" (https://barnard.edu/admissions/the-application-process)",
+        "2026-12-04 admissions/deadlines: 'Through 2027' is the only statement about later years.",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04: C9 % submitting SAT came out as 0.38 (unclear if a fraction or a percent); left null.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/barnard/2025-26, CC BY 4.0); official file: https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf."
+      ]
+    }
+  },
+  {
+    "id": "middlebury",
+    "name": "Middlebury College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 19,
+    "admissions": {
+      "applied": 11831,
+      "admitted": 1511,
+      "admitRate": 0.1277
+    },
+    "sat": {
+      "total": {
+        "p25": 1460,
+        "p50": 1500,
+        "p75": 1530
+      },
+      "rw": {
+        "p25": 730,
+        "p50": 750,
+        "p75": 770
+      },
+      "math": {
+        "p25": 720,
+        "p50": 750,
+        "p75": 780
+      }
+    },
+    "pctSubmittingSAT": 33,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-02",
+        "01-04"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-04"
+    },
+    "sources": {
+      "cds": "https://www.middlebury.edu/sites/default/files/2026-04/Fall%202025%20CDS%20FINAL.pdf?fv=WuqVl12_",
+      "policy": [
+        {
+          "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/middlebury-college/2025-26"
+      ]
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Middlebury is test optional.\" (https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines)",
+        "2026-12-04 admissions/deadlines: Dates not year-labeled.",
+        "CDS C21/C22 dates for comparison: ED [\"01-01\"], EA null (restrictive: null), RD 01-01.",
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/middlebury-college/2025-26, CC BY 4.0); official file: https://www.middlebury.edu/sites/default/files/2026-04/Fall%202025%20CDS%20FINAL.pdf?fv=WuqVl12_."
+      ]
+    }
+  },
+  {
+    "id": "colby",
+    "name": "Colby College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 22,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://afa.colby.edu/apply/requirements/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-04"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-04"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://afa.colby.edu/apply/requirements/",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+          "appliesTo": "dates and deadlines page read 2026-12-04"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "We superscore all exams, including the ACT, and will accept and include the individual section retest results as part of the superscore.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Colby is a test optional institution.\" (https://afa.colby.edu/apply/requirements/)",
+        "2026-12-04 admissions/deadlines: \"Self-reported SAT and ACT scores are permitted.\" Three rounds: ED I Nov 15, ED II Jan 4, RD Jan 4.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "holy-cross",
+    "name": "College of the Holy Cross",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 22,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.holycross.edu/admissions-aid/how-to-apply"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-15"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.holycross.edu/admissions-aid/how-to-apply",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Holy Cross superscores both the SAT and ACT.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Submitting standardized test scores is completely optional\" (https://www.holycross.edu/admissions-aid/how-to-apply)",
+        "2026-12-04 admissions/deadlines: Test-optional since 2006. Dates not year-labeled.",
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+      ]
+    }
+  },
+  {
+    "id": "smith",
+    "name": "Smith College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 22,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": null
+    },
+    "sat": {
+      "total": null,
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": null,
+    "dataYear": null,
+    "entryTerm": null,
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.smith.edu/admission-aid/how-apply/first-year-students"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-05"
+      ],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.smith.edu/admission-aid/how-apply/first-year-students",
+          "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "needs-official-check",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "2026-12-04 policy: \"Smith College has been test-optional since 2009 and remains test-optional today.\" (https://www.smith.edu/admission-aid/how-apply/first-year-students)",
+        "2026-12-04 admissions/deadlines: Some international applicants may be required to submit testing (English proficiency).",
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null."
+      ]
+    }
   }
 ]
