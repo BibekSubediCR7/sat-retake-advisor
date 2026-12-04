@@ -227,3 +227,52 @@ describe('App', () => {
     expect(await runAxe(container)).toEqual([]);
   });
 });
+
+describe('school finder', () => {
+  it('asks only for scores, start year and applicant type', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: /Find schools for my score/ }));
+    await new Promise((r) => requestAnimationFrame(r));
+    expect(within(screen.getByRole('alert')).getAllByRole('button').map((b) => b.textContent)).toEqual([
+      'Best sitting, R&W: Enter your Reading and Writing score.',
+      'Best sitting, Math: Enter your Math score.',
+      'Start college: Choose when you will start college.',
+      'Applicant type: Choose domestic or international.',
+    ]);
+    expect(document.querySelector('#finder')).toBeNull();
+  });
+
+  it('lists schools by fit, filters them, and adds one to the list', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const f = form();
+    await user.type(f.getByLabelText('R&W'), '700');
+    await user.type(f.getAllByLabelText('Math')[0]!, '750');
+    await user.selectOptions(f.getByLabelText('Start college in'), '2028');
+    await user.selectOptions(f.getByLabelText('Applicant type'), 'domestic');
+    await user.click(f.getByRole('button', { name: /Find schools for my score/ }));
+
+    const finder = within(document.querySelector<HTMLElement>('#finder')!);
+    expect(finder.getByRole('heading', { name: /Schools that fit your score/ })).toBeTruthy();
+    expect(finder.getByText(/not a chance of admission/)).toBeTruthy();
+    expect(finder.getByRole('heading', { name: /Reach by score/ })).toBeTruthy();
+    expect(finder.getByText(/Below the 25th percentile/)).toBeTruthy();
+
+    // Hide Reach, then only liberal arts colleges.
+    await user.click(finder.getByLabelText('Hide Reach schools'));
+    expect(finder.queryByRole('heading', { name: /Reach by score/ })).toBeNull();
+    await user.click(finder.getByLabelText('Liberal arts colleges'));
+    expect(finder.queryByText('University of Maryland, Baltimore County (UMBC)')).toBeNull();
+
+    // Add the first school shown; it appears in the form's list and the row says so.
+    await user.click(finder.getByLabelText('All schools'));
+    const add = finder.getAllByRole('button', { name: /Add to my list/ })[0]!;
+    const schoolName = add.querySelector('.sr-only')!.textContent!.replace(/^ \(|\)$/g, '');
+    await user.click(add);
+    expect(f.getByText(schoolName)).toBeTruthy();
+    expect(finder.getAllByText('On your list').length).toBeGreaterThan(0);
+
+    expect(await runAxe(container)).toEqual([]);
+  });
+});

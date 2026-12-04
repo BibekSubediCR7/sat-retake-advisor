@@ -8,6 +8,7 @@ import {
   type FieldError,
   type StudentInput,
 } from './types';
+import type { FinderInput } from './finder';
 
 function scoreError(value: unknown, min: number, max: number, label: string): string | null {
   if (typeof value !== 'number' || !Number.isFinite(value)) return `Enter your ${label} score.`;
@@ -16,20 +17,10 @@ function scoreError(value: unknown, min: number, max: number, label: string): st
   return null;
 }
 
-/**
- * Validates the form input (FR-1, FR-2). Returns an empty list when valid.
- * `today` is "YYYY-MM-DD"; other test dates can't be in a later month.
- */
-export function validateInput(
-  input: StudentInput,
-  knownSchoolIds: ReadonlySet<string>,
-  today: string,
-): FieldError[] {
-  const errors: FieldError[] = [];
-  const add = (field: string, message: string | null) => {
-    if (message) errors.push({ field, message });
-  };
+type Add = (field: string, message: string | null) => void;
 
+// Checks shared by the report and the school finder, in form order.
+function checkBestSitting(input: FinderInput, add: Add) {
   // The form works the total out from the two sections; it is checked only when both are valid.
   const { total, rw, math } = input.latest;
   const rwError = scoreError(rw, 200, 800, 'Reading and Writing');
@@ -39,17 +30,9 @@ export function validateInput(
   if (!rwError && !mathError && total !== rw + math) {
     add('latest.total', `Total must equal Reading and Writing + Math (${rw + math}).`);
   }
+}
 
-  const n = input.sittings;
-  if (!Number.isInteger(n) || n < 1 || n > MAX_SITTINGS) {
-    add('sittings', 'Choose how many times you have taken the SAT.');
-  } else if (input.pastAttempts.length + 1 > n) {
-    add(
-      'sittings',
-      `You entered ${input.pastAttempts.length + 1} test dates, more than the ${n} time${n === 1 ? '' : 's'} you chose here.`,
-    );
-  }
-
+function checkOtherDates(input: FinderInput, today: string, add: Add) {
   if (input.pastAttempts.length > MAX_PAST_ATTEMPTS) {
     add('pastAttempts', `You can add up to ${MAX_PAST_ATTEMPTS} other test dates.`);
   }
@@ -66,9 +49,41 @@ export function validateInput(
       }
     }
   });
+}
 
+function checkAboutYou(input: FinderInput, add: Add) {
   if (!ENTRY_YEARS.includes(input.entryYear)) add('entryYear', 'Choose when you will start college.');
   if (!APPLICANT_TYPES.includes(input.applicantType)) add('applicantType', 'Choose domestic or international.');
+}
+
+/**
+ * Validates the form input (FR-1, FR-2). Returns an empty list when valid.
+ * `today` is "YYYY-MM-DD"; other test dates can't be in a later month.
+ */
+export function validateInput(
+  input: StudentInput,
+  knownSchoolIds: ReadonlySet<string>,
+  today: string,
+): FieldError[] {
+  const errors: FieldError[] = [];
+  const add = (field: string, message: string | null) => {
+    if (message) errors.push({ field, message });
+  };
+
+  checkBestSitting(input, add);
+
+  const n = input.sittings;
+  if (!Number.isInteger(n) || n < 1 || n > MAX_SITTINGS) {
+    add('sittings', 'Choose how many times you have taken the SAT.');
+  } else if (input.pastAttempts.length + 1 > n) {
+    add(
+      'sittings',
+      `You entered ${input.pastAttempts.length + 1} test dates, more than the ${n} time${n === 1 ? '' : 's'} you chose here.`,
+    );
+  }
+
+  checkOtherDates(input, today, add);
+  checkAboutYou(input, add);
   if (input.applicantType === 'international') {
     if (!input.country || !/^[A-Z]{2}$/.test(input.country)) add('country', 'Choose your country.');
   } else if (input.country !== null) {
@@ -82,5 +97,17 @@ export function validateInput(
   else if (new Set(ids).size !== ids.length) add('schoolIds', 'Each school can be chosen only once.');
   else if (ids.some((id) => !knownSchoolIds.has(id))) add('schoolIds', 'One of the chosen schools is not in our list.');
 
+  return errors;
+}
+
+/** Validates what the school finder needs (no times taken, country, round or schools). */
+export function validateFinderInput(input: FinderInput, today: string): FieldError[] {
+  const errors: FieldError[] = [];
+  const add: Add = (field, message) => {
+    if (message) errors.push({ field, message });
+  };
+  checkBestSitting(input, add);
+  checkOtherDates(input, today, add);
+  checkAboutYou(input, add);
   return errors;
 }

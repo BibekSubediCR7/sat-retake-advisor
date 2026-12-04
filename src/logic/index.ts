@@ -25,7 +25,8 @@ export function buildReport(
   return { results, verdict: overallVerdict(results) };
 }
 
-export { validateInput } from './validate';
+export { validateFinderInput, validateInput } from './validate';
+export { findSchools, type FinderBucket, type FinderInput, type FinderResult, type FinderRow } from './finder';
 export { policyText } from './policy';
 export { formatDate } from './timeline';
 export * from './types';

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { acronym, matchesSchool } from './schoolSearch';
+import { acronym, matchesSchool, matchRank } from './schoolSearch';
 import { realSchools } from '../../logic/fixtures';
 
 const find = (q: string) => realSchools.filter((s) => matchesSchool(q, s)).map((s) => s.id);
@@ -21,5 +21,25 @@ describe('school search', () => {
   it('matches everything for an empty query and nothing for nonsense', () => {
     expect(find('')).toHaveLength(realSchools.length);
     expect(find('zzzz')).toEqual([]);
+  });
+});
+
+describe('matchRank', () => {
+  const ranked = (q: string) =>
+    realSchools
+      .filter((s) => matchesSchool(q, s))
+      .map((s, i) => ({ s, i, r: matchRank(q, s) }))
+      .sort((a, b) => a.r - b.r || a.i - b.i)
+      .map((x) => x.s.id);
+
+  it('puts a whole-word match first: "william" → William & Mary', () => {
+    expect(ranked('william')[0]).toBe('william-and-mary');
+    expect(ranked('william')).toContain('williams');
+  });
+
+  it('puts an exact acronym or id first', () => {
+    expect(ranked('mit')[0]).toBe('mit');
+    expect(ranked('ucla')[0]).toBe('ucla');
+    expect(ranked('umbc')[0]).toBe('umbc');
   });
 });

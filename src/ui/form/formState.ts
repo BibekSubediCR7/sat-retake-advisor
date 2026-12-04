@@ -1,4 +1,4 @@
-import type { ApplicantType, EntryYear, Round, Sitting, StudentInput } from '../../logic';
+import type { ApplicantType, EntryYear, FinderInput, Round, Sitting, StudentInput } from '../../logic';
 
 export interface AttemptDraft {
   key: number;
@@ -20,7 +20,6 @@ export interface FormState {
   entryYear: `${EntryYear}` | '';
   applicantType: ApplicantType | '';
   country: string;
-  schoolIds: string[];
 }
 
 export const emptyForm: FormState = {
@@ -31,7 +30,6 @@ export const emptyForm: FormState = {
   entryYear: '',
   applicantType: '',
   country: '',
-  schoolIds: [],
 };
 
 /** Empty or non-numeric text becomes NaN, which validateInput reports as "Enter your … score". */
@@ -44,18 +42,28 @@ function testMonth(a: AttemptDraft): Pick<Sitting, 'testMonth'> {
   return a.month || a.year ? { testMonth: `${a.year}-${a.month}` } : {};
 }
 
-/** The round isn't asked in the form: the report has an ED / EA / RD switch. */
-export function toStudentInput(f: FormState, round: Round): StudentInput {
+/** What the school finder needs from the form. */
+export function toFinderInput(f: FormState): FinderInput {
   const rw = num(f.rw);
   const math = num(f.math);
   return {
     latest: { total: rw + math, rw, math },
     pastAttempts: f.attempts.map((a) => ({ rw: num(a.rw), math: num(a.math), ...testMonth(a) })),
-    sittings: num(f.sittings),
     entryYear: Number(f.entryYear) as EntryYear,
     applicantType: f.applicantType as ApplicantType,
+  };
+}
+
+/**
+ * The round isn't asked in the form: the report has an ED / EA / RD switch.
+ * The school list lives in App, so the school finder can add to it.
+ */
+export function toStudentInput(f: FormState, round: Round, schoolIds: string[]): StudentInput {
+  return {
+    ...toFinderInput(f),
+    sittings: num(f.sittings),
     country: f.applicantType === 'international' ? f.country : null,
     round,
-    schoolIds: f.schoolIds,
+    schoolIds,
   };
 }

@@ -1,19 +1,21 @@
 import { useRef, useState, type FormEvent } from 'react';
-import { Plus } from 'lucide-react';
+import { Plus, Search } from 'lucide-react';
 import { countries } from '../../data/countries';
 import type { AppSchool } from '../../data/schema';
 import {
   MAX_PAST_ATTEMPTS,
   MAX_SITTINGS,
+  validateFinderInput,
   validateInput,
   type FieldError,
+  type FinderInput,
   type Round,
   type StudentInput,
 } from '../../logic';
 import { Field } from '../parts/Field';
 import { Section } from '../parts/Section';
 import { fieldControl, linkButton, monoLabel, primaryButton, secondaryButton } from '../parts/styles';
-import { emptyForm, toStudentInput, type AttemptDraft, type FormState } from './formState';
+import { emptyForm, toFinderInput, toStudentInput, type AttemptDraft, type FormState } from './formState';
 import { SchoolPicker } from './SchoolPicker';
 
 interface CandidateFormProps {
@@ -23,6 +25,11 @@ interface CandidateFormProps {
   /** The round picked in the report's ED / EA / RD switch (RD until the student changes it). */
   round: Round;
   onSubmit: (input: StudentInput) => void;
+  /** The chosen schools: kept in App so the school finder can add to them. */
+  schoolIds: string[];
+  onSchoolIdsChange: (ids: string[]) => void;
+  /** "Find schools for my score": runs with only scores, start year and applicant type. */
+  onFind: (input: FinderInput) => void;
   /** Shown under the submit button (e.g. the anonymous-saving notice in M4). */
   notice?: string | null;
 }
@@ -72,7 +79,17 @@ function fieldName(field: string): string {
 const FOCUS_KEY: Record<string, string> = { 'latest.total': 'latest.rw' };
 
 /** "I. Candidate details": scores, other test dates, context and schools (FR-1, FR-2). */
-export function CandidateForm({ schools, knownIds, today, round, onSubmit, notice }: CandidateFormProps) {
+export function CandidateForm({
+  schools,
+  knownIds,
+  today,
+  round,
+  onSubmit,
+  schoolIds,
+  onSchoolIdsChange,
+  onFind,
+  notice,
+}: CandidateFormProps) {
   const [form, setForm] = useState<FormState>(emptyForm);
   const [errors, setErrors] = useState<FieldError[]>([]);
   const nextKey = useRef(1);
@@ -107,20 +124,27 @@ export function CandidateForm({ schools, knownIds, today, round, onSubmit, notic
     control?.focus({ preventScroll: true });
   }
 
+  /** Shows the problems found; true when there are none. */
+  function report(found: FieldError[]): boolean {
+    setErrors(found);
+    if (!found.length) return true;
+    // Move to the list of problems at the top, once React has rendered it.
+    requestAnimationFrame(() => {
+      summaryRef.current?.scrollIntoView?.({ block: 'start' });
+      summaryRef.current?.focus({ preventScroll: true });
+    });
+    return false;
+  }
+
   function submit(e: FormEvent) {
     e.preventDefault();
-    const input = toStudentInput(form, round);
-    const found = validateInput(input, knownIds, today);
-    setErrors(found);
-    if (found.length) {
-      // Move to the list of problems at the top, once React has rendered it.
-      requestAnimationFrame(() => {
-        summaryRef.current?.scrollIntoView?.({ block: 'start' });
-        summaryRef.current?.focus({ preventScroll: true });
-      });
-      return;
-    }
-    onSubmit(input);
+    const input = toStudentInput(form, round, schoolIds);
+    if (report(validateInput(input, knownIds, today))) onSubmit(input);
+  }
+
+  function find() {
+    const input = toFinderInput(form);
+    if (report(validateFinderInput(input, today))) onFind(input);
   }
 
   const rw = Number(form.rw);
@@ -141,7 +165,7 @@ export function CandidateForm({ schools, knownIds, today, round, onSubmit, notic
             className="border-2 border-seal-red bg-paper-light p-4 focus:outline-none focus-visible:outline-3 focus-visible:outline-seal-red"
           >
             <p id="form-errors-title" className="font-scoreSerif text-lg font-bold text-seal-red">
-              Please fix {errors.length === 1 ? 'this' : `these ${errors.length} things`} before checking your scores:
+              Please fix {errors.length === 1 ? 'this' : `these ${errors.length} things`} first:
             </p>
             <ul className="mt-2 space-y-1 pl-0">
               {errors.map((e) => (
@@ -386,10 +410,20 @@ export function CandidateForm({ schools, knownIds, today, round, onSubmit, notic
           <legend className={`${monoLabel} mb-3 text-seal-red`}>Schools you are applying to</legend>
           <SchoolPicker
             schools={schools}
-            selected={form.schoolIds}
-            onChange={(ids) => set('schoolIds', ids)}
+            selected={schoolIds}
+            onChange={(ids) => {
+              onSchoolIdsChange(ids);
+              clearErrors('schoolIds');
+            }}
             error={err('schoolIds')}
           />
+          <button type="button" className={`${secondaryButton} mt-3 w-full`} onClick={find}>
+            <Search size={16} aria-hidden="true" /> Find schools for my score
+          </button>
+          <p className="mt-1 text-sm text-ink-muted">
+            Not sure where to apply? Lists every school in this tool where your score is at or above its 25th
+            percentile. Needs your best sitting, start year and applicant type.
+          </p>
         </fieldset>
 
         <div>

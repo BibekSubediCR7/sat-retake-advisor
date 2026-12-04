@@ -77,7 +77,14 @@ Don't set `VITE_USE_EMULATOR` here. Saving stays off until all five are set.
 Then:
 1. **reCAPTCHA Enterprise key domains:** add `app.satretake.workers.dev`.
 2. **Web Analytics:** a `workers.dev` address isn't on a Cloudflare zone, so analytics can't be switched on automatically. Either add a custom domain (below) and enable Web Analytics for it, or add the site under **Analytics → Web analytics → Add a site**. That gives a small script tag with a token, which I add to `index.html`; the CSP already allows `static.cloudflareinsights.com`.
-3. **Custom domain** (optional, once the name is decided): **Domains** tab → **Add custom domain**. Add the domain to the reCAPTCHA Enterprise key too.
+3. **Custom domain** (planned for v2.1: some testers' devices showed a "privacy error" on the workers.dev address). Once Bibek has bought the domain:
+   1. If it's registered elsewhere, add it to Cloudflare as a zone first (**Add a domain**, then change the nameservers at the registrar).
+   2. Worker **app** → **Settings → Domains & Routes → Add → Custom domain** (for example `satretake.com` and `www.satretake.com`). Cloudflare issues the certificate.
+   3. Google Cloud → **Security → reCAPTCHA** → the App Check key → add the new domain(s). Keep `app.satretake.workers.dev` until everyone has moved.
+   4. Firebase → **Authentication → Settings → Authorized domains** is not used (no login), so nothing to change there.
+   5. `public/_headers` needs no change (the CSP lists outside hosts, not the site's own address).
+   6. Update the links in `README.md`, the `index.html` canonical/OG tags if added, and the group posts. Optionally redirect workers.dev to the new domain later.
+   7. Enable **Web Analytics** for the new zone (step 2 above).
 
 For local development against the real project, copy `.env.example` to `.env.local` and fill in the same values. `.env.local` is gitignored.
 
