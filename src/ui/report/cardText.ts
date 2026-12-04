@@ -72,7 +72,29 @@ export function scoreSendingText(v: AppSchool['scoreSending']): string | null {
 export function admitRateText(s: AppSchool): string {
   const r = s.admissions.admitRate;
   if (r === null) return 'Admit rate: not published';
-  return `Admit rate ${(r * 100).toFixed(1)}%${s.dataYear ? ` (${s.dataYear})` : ''}`;
+  const rate = `Admit rate ${(r * 100).toFixed(1)}%`;
+  const tp = s.sources.thirdParty;
+  if (tp?.fields.includes('admissions')) return `${rate}, from ${tp.name}, read ${formatDate(tp.readOn)}`;
+  return `${rate}${s.dataYear ? ` (${s.dataYear})` : ''}`;
+}
+
+const TP_FIELD_TEXT = {
+  'sat.total': 'total SAT range',
+  'sat.rw': 'Reading and Writing range',
+  'sat.math': 'Math range',
+  admissions: 'admissions figures',
+} as const;
+
+/**
+ * Footer note for values taken from a widely used site because the school's own site and
+ * Common Data Set had none we could find. Null when every value is from the school.
+ */
+export function thirdPartyText(s: AppSchool): string | null {
+  const tp = s.sources.thirdParty;
+  if (!tp) return null;
+  const what = tp.fields.map((f) => TP_FIELD_TEXT[f]);
+  const list = what.length > 1 ? `${what.slice(0, -1).join(', ')} and ${what[what.length - 1]}` : what[0];
+  return `Not found on the school's own site: ${list} from ${tp.name}, read ${formatDate(tp.readOn)}. The site does not say which year these figures describe.`;
 }
 
 /**

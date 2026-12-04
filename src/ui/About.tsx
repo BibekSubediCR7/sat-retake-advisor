@@ -114,6 +114,13 @@ export function About() {
               against the school&rsquo;s own file, and each card links its source.
             </li>
             <li>
+              <strong className="text-ink">When a school&rsquo;s own site has no numbers:</strong> for schools whose
+              own website and Common Data Set had no SAT range or admissions figures we could find, we used College
+              Board&rsquo;s BigFuture, a widely used college search whose figures are supplied by the colleges
+              themselves. Those cards say which values came from it and the date we read it. BigFuture doesn&rsquo;t
+              say which year its figures describe.
+            </li>
+            <li>
               <strong className="text-ink">Deadlines, test policy, superscoring and score sending:</strong> the
               school&rsquo;s official admissions website. Deadlines were checked for the 2026–27 cycle.
             </li>
@@ -121,7 +128,7 @@ export function About() {
               <strong className="text-ink">SAT dates and score release dates:</strong> College Board. Dates it
               hasn&rsquo;t published yet show as &ldquo;TBD&rdquo;.
             </li>
-            <li>Every number shows its source link and data year, so you can check it yourself.</li>
+            <li>Every number shows its source link, and its data year or the date we read it, so you can check it yourself.</li>
             <li>
               Nothing is guessed. If a school doesn&rsquo;t publish a value, the site says
               &ldquo;Not published&rdquo; or &ldquo;Data not yet verified&rdquo;. If it publishes no median, the

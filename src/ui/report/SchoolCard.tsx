@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Flag, Printer } from 'lucide-react';
 import type { AppSchool, PercentileRange } from '../../data/schema';
-import { type SchoolResult } from '../../logic';
+import { formatDate, type SchoolResult } from '../../logic';
 import { ExternalLink } from '../parts/ExternalLink';
 import { SourceLine } from '../parts/SourceLine';
 import { Stamp } from '../parts/Stamp';
@@ -21,6 +21,7 @@ import {
   submittingText,
   superscoreText,
   testImportanceText,
+  thirdPartyText,
   timelineStatusText,
 } from './cardText';
 import { RangeChart } from './RangeChart';
@@ -78,6 +79,9 @@ export function SchoolCard({
   const importance = testImportanceText(school);
   const status = timelineStatusText(r.timeline);
   const optionalNote = optionalRangeNote(r, school);
+  const tp = school.sources.thirdParty;
+  // A school-side source still applies when some values came from its CDS (or the tutor sheet).
+  const schoolSource = school.sources.cds ?? school.sources.other?.[0] ?? null;
 
   return (
     <article aria-labelledby={headingId} data-school-card={r.schoolId} className="flex min-w-0 flex-col border border-rule bg-paper-light">
@@ -191,14 +195,21 @@ export function SchoolCard({
         {r.status === 'unverified' ? (
           <SourceLine label="Data not yet verified — Common Data Set" url={school.sources.cds} />
         ) : (
-          sat && (
+          sat &&
+          schoolSource && (
             <SourceLine
               label={school.sources.cds ? 'Common Data Set' : 'Score data source'}
-              url={school.sources.cds ?? school.sources.other?.[0] ?? null}
+              url={schoolSource}
               dataYear={school.dataYear}
               detail={school.entryTerm ? `Class: ${school.entryTerm}` : null}
             />
           )
+        )}
+        {tp && r.status !== 'unverified' && (
+          <>
+            <SourceLine label={tp.name} url={tp.url} detail={`read ${formatDate(tp.readOn)}`} />
+            <p className="text-sm italic text-ink-muted">{thirdPartyText(school)}</p>
+          </>
         )}
         <div className="flex flex-wrap gap-x-5 print:hidden">
           <button type="button" className={linkButton} onClick={() => onReportError(r.schoolId)}>

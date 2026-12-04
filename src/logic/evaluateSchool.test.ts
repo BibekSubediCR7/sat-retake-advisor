@@ -87,8 +87,15 @@ describe('evaluateSchool: adjustments in order', () => {
   });
 
   it('unverified scores: "Data not yet verified", no label', () => {
-    const r = evaluateSchool(real('ut-austin'), withScore(700, 700), realDates, TODAY);
+    const unverified = makeSchool({ status: { scores: 'needs-official-check', policy: 'official-site-read' } });
+    const r = evaluateSchool(unverified, withScore(700, 700), realDates, TODAY);
     expect(r).toMatchObject({ status: 'unverified', statusText: 'Data not yet verified.', retakeLabel: null });
+  });
+
+  it('third-party ranges (BigFuture) are labeled like official ones, with an estimated median', () => {
+    const r = evaluateSchool(real('ut-austin'), withScore(700, 700), realDates, TODAY);
+    expect(r.status).toBe('labeled');
+    expect(r.totalRange?.median).toEqual({ value: 1365, estimated: true });
   });
 
   it('no published total (Harvard): no label, section gaps still shown', () => {
