@@ -3,6 +3,7 @@
 // the types (type-only imports are erased), so zod never ships in the bundle.
 
 import { z } from 'zod';
+import { STATES } from './geo';
 
 /**
  * Printed values (CDS, or the listed third-party site) that are not multiples of 10. Kept exactly as printed and
@@ -75,6 +76,11 @@ export const schoolSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string().min(1),
   category: z.enum(['national-university', 'liberal-arts-college', 'regional-university']),
+  /** Main campus, as listed on the school's BigFuture page (sources.location), read 2026-12-04. */
+  location: z.object({
+    city: z.string().min(1),
+    state: z.string().refine((v) => v in STATES, 'must be a US state code or DC'),
+  }),
   /** Rank in its US News 2027 list (category). null = not looked up yet; never guessed. */
   usNewsRank2027: z.number().int().positive().nullable(),
   admissions: z.object({
@@ -107,6 +113,8 @@ export const schoolSchema = z.object({
     policy: z.array(z.object({ url: httpsUrl, appliesTo: z.string() })).min(1),
     /** Further sources the values came from (e.g. the tutor sheet's "Other sources"). */
     other: z.array(httpsUrl).optional(),
+    /** Where city and state were read (the school's BigFuture page). */
+    location: httpsUrl,
     /**
      * A widely used site (not the school's own) that supplied values the school's site and CDS
      * didn't (Bibek's decision, 2026-12-04). `fields` lists exactly which values came from it.

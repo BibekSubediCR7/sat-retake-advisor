@@ -276,3 +276,51 @@ describe('school finder', () => {
     expect(await runAxe(container)).toEqual([]);
   });
 });
+
+describe('no-login features', () => {
+  it('filters the finder by region and state', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    const f = form();
+    await user.type(f.getByLabelText('R&W'), '650');
+    await user.type(f.getAllByLabelText('Math')[0]!, '650');
+    await user.selectOptions(f.getByLabelText('Start college in'), '2028');
+    await user.selectOptions(f.getByLabelText('Applicant type'), 'domestic');
+    await user.click(f.getByRole('button', { name: /Find schools for my score/ }));
+    const finder = within(document.querySelector<HTMLElement>('#finder')!);
+    expect(finder.getAllByText(/Baltimore, MD/).length).toBeGreaterThan(0);
+    await user.selectOptions(finder.getByLabelText('Region (US Census)'), 'West');
+    expect(finder.queryAllByText(/Baltimore, MD/)).toHaveLength(0);
+    // The state list follows the region.
+    const stateBox = finder.getByLabelText('State');
+    expect(within(stateBox).queryByRole('option', { name: 'Maryland' })).toBeNull();
+    await user.selectOptions(finder.getByLabelText('Region (US Census)'), 'South');
+    await user.selectOptions(stateBox, 'MD');
+    const metas = [...document.querySelectorAll('#finder li p.text-sm')].map((p) => p.textContent ?? '');
+    expect(metas.filter((m) => m.includes(', ')).every((m) => /, MD ·/.test(m))).toBe(true);
+  });
+
+  it('remembers the form on this device only when asked, and forgets it', async () => {
+    const user = userEvent.setup();
+    const first = render(<App />);
+    await user.type(form().getByLabelText('R&W'), '700');
+    expect(localStorage.getItem('sra.saved.v1')).toBeNull();
+    await user.click(form().getByLabelText('Remember my scores and schools on this device'));
+    await user.type(form().getAllByLabelText('Math')[0]!, '750');
+    expect(JSON.parse(localStorage.getItem('sra.saved.v1')!).form).toMatchObject({ rw: '700', math: '750' });
+    first.unmount();
+
+    render(<App />);
+    expect((form().getByLabelText('R&W') as HTMLInputElement).value).toBe('700');
+    expect(form().getByText(/restored from this device/)).toBeTruthy();
+    await user.click(form().getByRole('button', { name: 'Forget my details' }));
+    expect(localStorage.getItem('sra.saved.v1')).toBeNull();
+    expect((form().getByLabelText('R&W') as HTMLInputElement).value).toBe('');
+  });
+
+  it('says so when a share link is broken', () => {
+    window.history.replaceState(null, '', '/#r=broken');
+    render(<App />);
+    expect(screen.getByText(/This share link is not valid/)).toBeTruthy();
+  });
+});

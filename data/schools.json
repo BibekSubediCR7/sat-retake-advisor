@@ -3,6 +3,10 @@
     "id": "mit",
     "name": "Massachusetts Institute of Technology",
     "category": "national-university",
+    "location": {
+      "city": "Cambridge",
+      "state": "MA"
+    },
     "usNewsRank2027": 1,
     "admissions": {
       "applied": 29281,
@@ -54,7 +58,8 @@
           "url": "https://mitadmissions.org/apply/firstyear/tests-scores/",
           "appliesTo": "No cycle named on page; current first-year testing page (EA/RA test deadlines Nov 30 / Dec 31)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/massachusetts-institute-of-technology"
     },
     "status": {
       "scores": "official-cds-read",
@@ -78,6 +83,10 @@
     "id": "princeton",
     "name": "Princeton University",
     "category": "national-university",
+    "location": {
+      "city": "Princeton",
+      "state": "NJ"
+    },
     "usNewsRank2027": 2,
     "admissions": {
       "applied": 42303,
@@ -139,7 +148,8 @@
           "url": "https://admission.princeton.edu/taxonomy/term/1011",
           "appliesTo": "Testing FAQ: fall 2026/fall 2027 test-optional; score choice + section superscore"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/princeton-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -164,6 +174,10 @@
     "id": "harvard",
     "name": "Harvard University",
     "category": "national-university",
+    "location": {
+      "city": "Cambridge",
+      "state": "MA"
+    },
     "usNewsRank2027": 3,
     "admissions": {
       "applied": 47893,
@@ -219,7 +233,8 @@
           "url": "https://college.harvard.edu/resources/faq/can-i-self-report-my-test-scores",
           "appliesTo": "Current FAQ; no cycle named"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/harvard-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -244,6 +259,10 @@
     "id": "yale",
     "name": "Yale University",
     "category": "national-university",
+    "location": {
+      "city": "New Haven",
+      "state": "CT"
+    },
     "usNewsRank2027": 4,
     "admissions": {
       "applied": 50264,
@@ -299,7 +318,8 @@
           "url": "https://news.yale.edu/2026/05/27/undergraduate-admissions-updates-testing-policy",
           "appliesTo": "Announcement of policy for 2026-27 cycle onward"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/yale-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -324,6 +344,10 @@
     "id": "caltech",
     "name": "California Institute of Technology",
     "category": "national-university",
+    "location": {
+      "city": "Pasadena",
+      "state": "CA"
+    },
     "usNewsRank2027": 5,
     "admissions": {
       "applied": 11285,
@@ -380,7 +404,8 @@
           "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
           "appliesTo": "Current; no cycle named"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/california-institute-of-technology"
     },
     "status": {
       "scores": "official-cds-read",
@@ -405,6 +430,10 @@
     "id": "stanford",
     "name": "Stanford University",
     "category": "national-university",
+    "location": {
+      "city": "Stanford",
+      "state": "CA"
+    },
     "usNewsRank2027": 5,
     "admissions": {
       "applied": 60646,
@@ -456,7 +485,8 @@
           "url": "https://admission.stanford.edu/apply/first-year/testing.html",
           "appliesTo": "Page updated 2026-11-16; no cycle named; notes scores were optional for Class of 2029 and are now required"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/stanford-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -480,6 +510,10 @@
     "id": "penn",
     "name": "University of Pennsylvania",
     "category": "national-university",
+    "location": {
+      "city": "Philadelphia",
+      "state": "PA"
+    },
     "usNewsRank2027": 7,
     "admissions": {
       "applied": 72544,
@@ -533,7 +567,8 @@
           "url": "https://penntoday.upenn.edu/announcements/penn-reinstates-standardized-testing-undergraduate-admissions",
           "appliesTo": "Announcement for 2025-26 cycle onward"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pennsylvania"
     },
     "status": {
       "scores": "official-cds-read",
@@ -558,6 +593,10 @@
     "id": "duke",
     "name": "Duke University",
     "category": "national-university",
+    "location": {
+      "city": "Durham",
+      "state": "NC"
+    },
     "usNewsRank2027": 8,
     "admissions": {
       "applied": 55541,
@@ -611,7 +650,8 @@
           "url": "https://admissions.duke.edu/resources/",
           "appliesTo": "2026-2027 admissions cycle"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/duke-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -636,6 +676,10 @@
     "id": "jhu",
     "name": "Johns Hopkins University",
     "category": "national-university",
+    "location": {
+      "city": "Baltimore",
+      "state": "MD"
+    },
     "usNewsRank2027": 9,
     "admissions": {
       "applied": 50259,
@@ -694,7 +738,8 @@
           "url": "https://apply.jhu.edu/apply/exams/",
           "appliesTo": "Same content; no entry term named"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/johns-hopkins-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -720,6 +765,10 @@
     "id": "northwestern",
     "name": "Northwestern University",
     "category": "national-university",
+    "location": {
+      "city": "Evanston",
+      "state": "IL"
+    },
     "usNewsRank2027": 9,
     "admissions": {
       "applied": 52676,
@@ -773,7 +822,8 @@
           "url": "https://admissions.northwestern.edu/faqs/standardized-testing-policy",
           "appliesTo": "References Nov 1, 2026 ED and Jan 4, 2027 deadlines (2026-27 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/northwestern-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -797,6 +847,10 @@
     "id": "uchicago",
     "name": "University of Chicago",
     "category": "national-university",
+    "location": {
+      "city": "Chicago",
+      "state": "IL"
+    },
     "usNewsRank2027": 9,
     "admissions": {
       "applied": 45533,
@@ -855,7 +909,8 @@
           "url": "https://collegeadmissions.uchicago.edu/counselors-educators/educator-faq",
           "appliesTo": "Current; no cycle named"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-chicago"
     },
     "status": {
       "scores": "official-cds-read",
@@ -883,6 +938,10 @@
     "id": "columbia",
     "name": "Columbia University",
     "category": "national-university",
+    "location": {
+      "city": "New York",
+      "state": "NY"
+    },
     "usNewsRank2027": 12,
     "admissions": {
       "applied": 59611,
@@ -947,7 +1006,8 @@
           "url": "https://undergrad.admissions.columbia.edu/testing-policy-update",
           "appliesTo": "Published 2026-06-12; 2027-28 cycle onward"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/columbia-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -972,6 +1032,10 @@
     "id": "dartmouth",
     "name": "Dartmouth College",
     "category": "national-university",
+    "location": {
+      "city": "Hanover",
+      "state": "NH"
+    },
     "usNewsRank2027": 12,
     "admissions": {
       "applied": 28230,
@@ -1033,7 +1097,8 @@
           "url": "https://admissions.dartmouth.edu/node/1876",
           "appliesTo": "Score Choice FAQ, labeled Class of 2029/2028"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/dartmouth-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1058,6 +1123,10 @@
     "id": "cmu",
     "name": "Carnegie Mellon University",
     "category": "national-university",
+    "location": {
+      "city": "Pittsburgh",
+      "state": "PA"
+    },
     "usNewsRank2027": 14,
     "admissions": {
       "applied": 34867,
@@ -1111,7 +1180,8 @@
           "url": "https://www.cmu.edu/admission/admission/standardized-testing",
           "appliesTo": "No cycle named; page last modified 2026-10-08 (current)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/carnegie-mellon-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1135,6 +1205,10 @@
     "id": "cornell",
     "name": "Cornell University",
     "category": "national-university",
+    "location": {
+      "city": "Ithaca",
+      "state": "NY"
+    },
     "usNewsRank2027": 14,
     "admissions": {
       "applied": 72523,
@@ -1192,7 +1266,8 @@
           "url": "https://admissions.cornell.edu/node/1423",
           "appliesTo": "Same policy page (alternate path)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/cornell-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1216,6 +1291,10 @@
     "id": "vanderbilt",
     "name": "Vanderbilt University",
     "category": "national-university",
+    "location": {
+      "city": "Nashville",
+      "state": "TN"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 48196,
@@ -1280,7 +1359,8 @@
           "url": "https://admissions.vanderbilt.edu/vandybloggers/2026/07/",
           "appliesTo": "Announcement 2026-07-23"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/vanderbilt-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1307,6 +1387,10 @@
     "id": "brown",
     "name": "Brown University",
     "category": "national-university",
+    "location": {
+      "city": "Providence",
+      "state": "RI"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 42774,
@@ -1364,7 +1448,8 @@
           "url": "https://admission.brown.edu/ask/standardized-tests",
           "appliesTo": "Current FAQ (answer text taken from search-index copy; direct fetch returned headings only)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/brown-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1390,6 +1475,10 @@
     "id": "rice",
     "name": "Rice University",
     "category": "national-university",
+    "location": {
+      "city": "Houston",
+      "state": "TX"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 36791,
@@ -1452,7 +1541,8 @@
           "url": "https://admission.rice.edu/frequently-asked-questions",
           "appliesTo": "Current FAQ"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/rice-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1476,6 +1566,10 @@
     "id": "washu",
     "name": "Washington University in St. Louis",
     "category": "national-university",
+    "location": {
+      "city": "Saint Louis",
+      "state": "MO"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 33283,
@@ -1538,7 +1632,8 @@
           "url": "https://source.washu.edu/2026/08/washu-admissions-strategy-is-working-and-evolving/",
           "appliesTo": "Aug 2026 interview on future testing policy"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/washington-university-in-st-louis"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1562,6 +1657,10 @@
     "id": "uc-berkeley",
     "name": "University of California, Berkeley",
     "category": "national-university",
+    "location": {
+      "city": "Berkeley",
+      "state": "CA"
+    },
     "usNewsRank2027": 20,
     "admissions": {
       "applied": 126864,
@@ -1614,7 +1713,8 @@
           "url": "https://admission.universityofcalifornia.edu/elwr/",
           "appliesTo": "Entry Level Writing Requirement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-berkeley"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1639,6 +1739,10 @@
     "id": "ucla",
     "name": "University of California, Los Angeles",
     "category": "national-university",
+    "location": {
+      "city": "Los Angeles",
+      "state": "CA"
+    },
     "usNewsRank2027": 20,
     "admissions": {
       "applied": 145086,
@@ -1691,7 +1795,8 @@
           "url": "https://admission.universityofcalifornia.edu/elwr/",
           "appliesTo": "Entry Level Writing Requirement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-los-angeles"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1716,6 +1821,10 @@
     "id": "notre-dame",
     "name": "University of Notre Dame",
     "category": "national-university",
+    "location": {
+      "city": "Notre Dame",
+      "state": "IN"
+    },
     "usNewsRank2027": 20,
     "admissions": {
       "applied": 35401,
@@ -1781,7 +1890,8 @@
           "url": "https://admissions.nd.edu/apply/faqs/",
           "appliesTo": "Test-optional through 2026-2027"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-notre-dame"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1806,6 +1916,10 @@
     "id": "emory",
     "name": "Emory University",
     "category": "national-university",
+    "location": {
+      "city": "Atlanta",
+      "state": "GA"
+    },
     "usNewsRank2027": 23,
     "admissions": {
       "applied": 37561,
@@ -1871,7 +1985,8 @@
           "url": "https://blog.emoryadmission.com/2025/12/emory-university-remains-test-optional-for-2026-2027/",
           "appliesTo": "Fall 2027 entry"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/emory-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1895,6 +2010,10 @@
     "id": "georgetown",
     "name": "Georgetown University",
     "category": "national-university",
+    "location": {
+      "city": "Washington",
+      "state": "DC"
+    },
     "usNewsRank2027": 23,
     "admissions": {
       "applied": 26822,
@@ -1954,7 +2073,8 @@
           "url": "https://uadmissions.georgetown.edu/applying/international-applicants/",
           "appliesTo": "No cycle stated; modified Aug 3, 2026"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/georgetown-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -1979,6 +2099,10 @@
     "id": "michigan",
     "name": "University of Michigan",
     "category": "national-university",
+    "location": {
+      "city": "Ann Arbor",
+      "state": "MI"
+    },
     "usNewsRank2027": 25,
     "admissions": {
       "applied": 109112,
@@ -2036,7 +2160,8 @@
           "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7490/Test-optional-Policy-for-SAT-and-ACT",
           "appliesTo": "2027 application cycle"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-michigan"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2061,6 +2186,10 @@
     "id": "uva",
     "name": "University of Virginia",
     "category": "national-university",
+    "location": {
+      "city": "Charlottesville",
+      "state": "VA"
+    },
     "usNewsRank2027": 26,
     "admissions": {
       "applied": 64457,
@@ -2118,7 +2247,8 @@
           "url": "https://qlksnpn-apprd01.eservices.virginia.edu/extensions/CDS_SectionC/CDS_SectionC.html",
           "appliesTo": "UVA Common Data Set C8: 'students applying for Fall 2027': SAT/ACT 'Not required for admission, but considered if submitted'"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-virginia"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2143,6 +2273,10 @@
     "id": "unc",
     "name": "University of North Carolina at Chapel Hill",
     "category": "national-university",
+    "location": {
+      "city": "Chapel Hill",
+      "state": "NC"
+    },
     "usNewsRank2027": 27,
     "admissions": {
       "applied": 76247,
@@ -2199,7 +2333,8 @@
           "url": "https://policies.unc.edu/TDClient/2833/Portal/KB/Article/161095/Testing-Policy",
           "appliesTo": "UNC-Chapel Hill testing policy (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-north-carolina-at-chapel-hill"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2224,6 +2359,10 @@
     "id": "usc",
     "name": "University of Southern California",
     "category": "national-university",
+    "location": {
+      "city": "Los Angeles",
+      "state": "CA"
+    },
     "usNewsRank2027": 27,
     "admissions": {
       "applied": 83488,
@@ -2285,7 +2424,8 @@
           "url": "https://dornsife.usc.edu/admission/apply/",
           "appliesTo": "'USC has adopted a test-optional policy for first-year students applying for admission for Fall 2027.'"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-southern-california"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2310,6 +2450,10 @@
     "id": "gatech",
     "name": "Georgia Institute of Technology",
     "category": "national-university",
+    "location": {
+      "city": "Atlanta",
+      "state": "GA"
+    },
     "usNewsRank2027": 29,
     "admissions": {
       "applied": 66881,
@@ -2365,7 +2509,8 @@
           "url": "https://admission.gatech.edu/first-year/deadlines",
           "appliesTo": "Current cycle"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/georgia-institute-of-technology"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2391,6 +2536,10 @@
     "id": "uc-san-diego",
     "name": "University of California, San Diego",
     "category": "national-university",
+    "location": {
+      "city": "La Jolla",
+      "state": "CA"
+    },
     "usNewsRank2027": 29,
     "admissions": {
       "applied": 136750,
@@ -2447,7 +2596,8 @@
           "url": "https://awp.ucsd.edu/elwr/qualifyingscores-drawer.html",
           "appliesTo": "UCSD ELWR qualifying scores (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-san-diego"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2472,6 +2622,10 @@
     "id": "boston-college",
     "name": "Boston College",
     "category": "national-university",
+    "location": {
+      "city": "Chestnut Hill",
+      "state": "MA"
+    },
     "usNewsRank2027": 31,
     "admissions": {
       "applied": 38658,
@@ -2530,7 +2684,8 @@
           "url": "https://www.bc.edu/admission/apply/",
           "appliesTo": "2026-27 (page lists 'Supplemental Questions 2026-27')"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/boston-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2555,6 +2710,10 @@
     "id": "nyu",
     "name": "New York University",
     "category": "national-university",
+    "location": {
+      "city": "New York",
+      "state": "NY"
+    },
     "usNewsRank2027": 31,
     "admissions": {
       "applied": 114125,
@@ -2616,7 +2775,8 @@
           "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
           "appliesTo": "'NYU will continue to remain test-optional through the 2027-2028 application cycle.' (covers 2026-27)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/new-york-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2641,6 +2801,10 @@
     "id": "tufts",
     "name": "Tufts University",
     "category": "national-university",
+    "location": {
+      "city": "Medford",
+      "state": "MA"
+    },
     "usNewsRank2027": 31,
     "admissions": {
       "applied": 33395,
@@ -2699,7 +2863,8 @@
           "url": "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/",
           "appliesTo": "2026-27 cycle (self-reported test scores optional; deadlines Nov 20, 2026 / Jan 11 / Jan 17, 2027)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/tufts-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2724,6 +2889,10 @@
     "id": "bu",
     "name": "Boston University",
     "category": "national-university",
+    "location": {
+      "city": "Boston",
+      "state": "MA"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 76776,
@@ -2789,7 +2958,8 @@
           "url": "https://www.bu.edu/admissions/welcome-counselors/",
           "appliesTo": "Through fall 2028/spring 2029"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/boston-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2813,6 +2983,10 @@
     "id": "uc-davis",
     "name": "University of California, Davis",
     "category": "national-university",
+    "location": {
+      "city": "Davis",
+      "state": "CA"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 102988,
@@ -2865,7 +3039,8 @@
           "url": "https://admission.universityofcalifornia.edu/elwr/",
           "appliesTo": "Entry Level Writing Requirement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-davis"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2890,6 +3065,10 @@
     "id": "uc-irvine",
     "name": "University of California, Irvine",
     "category": "national-university",
+    "location": {
+      "city": "Irvine",
+      "state": "CA"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 124231,
@@ -2942,7 +3121,8 @@
           "url": "https://admission.universityofcalifornia.edu/elwr/",
           "appliesTo": "Entry Level Writing Requirement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-irvine"
     },
     "status": {
       "scores": "official-cds-read",
@@ -2967,6 +3147,10 @@
     "id": "florida",
     "name": "University of Florida",
     "category": "national-university",
+    "location": {
+      "city": "Gainesville",
+      "state": "FL"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 90523,
@@ -3024,7 +3208,8 @@
           "url": "https://admissions.ufl.edu/apply/freshman/",
           "appliesTo": "Current (fall 2027)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-florida"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3048,6 +3233,10 @@
     "id": "uiuc",
     "name": "University of Illinois Urbana-Champaign",
     "category": "national-university",
+    "location": {
+      "city": "Champaign",
+      "state": "IL"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 83045,
@@ -3099,7 +3288,8 @@
           "url": "https://admissions.illinois.edu/first-year-apply/",
           "appliesTo": "No cycle stated; page mentions fall 2027 (TOEFL Home Edition accepted 'for fall 2027 only')"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-illinois-at-urbana-champaign"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3125,6 +3315,10 @@
     "id": "ut-austin",
     "name": "University of Texas at Austin",
     "category": "national-university",
+    "location": {
+      "city": "Austin",
+      "state": "TX"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 90690,
@@ -3194,7 +3388,8 @@
           "sat.rw",
           "sat.math"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-texas-at-austin"
     },
     "status": {
       "scores": "third-party",
@@ -3221,6 +3416,10 @@
     "id": "wisconsin",
     "name": "University of Wisconsin-Madison",
     "category": "national-university",
+    "location": {
+      "city": "Madison",
+      "state": "WI"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 73912,
@@ -3283,7 +3482,8 @@
           "url": "https://www.wisconsin.edu/regents/policies/university-of-wisconsin-system-freshman-admissions-policy/",
           "appliesTo": "Through 2027-28 academic year"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-wisconsin-madison"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3310,6 +3510,10 @@
     "id": "wake-forest",
     "name": "Wake Forest University",
     "category": "national-university",
+    "location": {
+      "city": "Winston-Salem",
+      "state": "NC"
+    },
     "usNewsRank2027": 34,
     "admissions": {
       "applied": 19600,
@@ -3368,7 +3572,8 @@
           "url": "https://prod.wp.cdn.aws.wfu.edu/sites/203/2026/08/2026-27-Undergraduate-Admissions-Application-Wake-Forest-University.pdf",
           "appliesTo": "2026-27 application"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/wake-forest-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3392,6 +3597,10 @@
     "id": "northeastern",
     "name": "Northeastern University",
     "category": "national-university",
+    "location": {
+      "city": "Boston",
+      "state": "MA"
+    },
     "usNewsRank2027": 42,
     "admissions": {
       "applied": 105256,
@@ -3454,7 +3663,8 @@
           "url": "https://admissions.northeastern.edu/apply/first-year/",
           "appliesTo": "Current"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/northeastern-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3478,6 +3688,10 @@
     "id": "villanova",
     "name": "Villanova University",
     "category": "national-university",
+    "location": {
+      "city": "Villanova",
+      "state": "PA"
+    },
     "usNewsRank2027": 42,
     "admissions": {
       "applied": 25841,
@@ -3536,7 +3750,8 @@
           "url": "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html",
           "appliesTo": "2026-27 (Class of 2031)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/villanova-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3560,6 +3775,10 @@
     "id": "case-western",
     "name": "Case Western Reserve University",
     "category": "national-university",
+    "location": {
+      "city": "Cleveland",
+      "state": "OH"
+    },
     "usNewsRank2027": 44,
     "admissions": {
       "applied": 39332,
@@ -3618,7 +3837,8 @@
           "url": "https://case.edu/admission/apply/requirements-enhancements",
           "appliesTo": "No cycle stated (superscore statement)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/case-western-reserve-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3642,6 +3862,10 @@
     "id": "lehigh",
     "name": "Lehigh University",
     "category": "national-university",
+    "location": {
+      "city": "Bethlehem",
+      "state": "PA"
+    },
     "usNewsRank2027": 44,
     "admissions": {
       "applied": 19342,
@@ -3696,7 +3920,8 @@
           "url": "https://www2.lehigh.edu/admissions/apply",
           "appliesTo": "'Lehigh is test-optional. We have extended this policy indefinitely.'"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/lehigh-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3720,6 +3945,10 @@
     "id": "ohio-state",
     "name": "The Ohio State University",
     "category": "national-university",
+    "location": {
+      "city": "Columbus",
+      "state": "OH"
+    },
     "usNewsRank2027": 44,
     "admissions": {
       "applied": 81392,
@@ -3779,7 +4008,8 @@
           "url": "https://news.osu.edu/ohio-state-shares-decision-on-test-requirements/",
           "appliesTo": "2026 admissions cycle and beyond"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/ohio-state-university-columbus-campus"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3804,6 +4034,10 @@
     "id": "rutgers",
     "name": "Rutgers University-New Brunswick",
     "category": "national-university",
+    "location": {
+      "city": "New Brunswick",
+      "state": "NJ"
+    },
     "usNewsRank2027": 44,
     "admissions": {
       "applied": 78122,
@@ -3855,7 +4089,8 @@
           "url": "https://admissions.rutgers.edu/sites/default/files/2026-08/2026%20Admissions%20Profile.pdf",
           "appliesTo": "2026 admissions profile (NB and Camden test-optional)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3881,6 +4116,10 @@
     "id": "uc-santa-barbara",
     "name": "University of California, Santa Barbara",
     "category": "national-university",
+    "location": {
+      "city": "Santa Barbara",
+      "state": "CA"
+    },
     "usNewsRank2027": 44,
     "admissions": {
       "applied": 110187,
@@ -3933,7 +4172,8 @@
           "url": "https://admission.universityofcalifornia.edu/elwr/",
           "appliesTo": "Entry Level Writing Requirement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-santa-barbara"
     },
     "status": {
       "scores": "official-cds-read",
@@ -3958,6 +4198,10 @@
     "id": "maryland",
     "name": "University of Maryland, College Park",
     "category": "national-university",
+    "location": {
+      "city": "College Park",
+      "state": "MD"
+    },
     "usNewsRank2027": 49,
     "admissions": {
       "applied": 67101,
@@ -4020,7 +4264,8 @@
           "url": "https://admissions.umd.edu/apply/submitting-documents",
           "appliesTo": "current (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-maryland-college-park"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4046,6 +4291,10 @@
     "id": "rochester",
     "name": "University of Rochester",
     "category": "national-university",
+    "location": {
+      "city": "Rochester",
+      "state": "NY"
+    },
     "usNewsRank2027": 49,
     "admissions": {
       "applied": 21609,
@@ -4104,7 +4353,8 @@
           "url": "https://admissions.rochester.edu/applying/first-year-students/",
           "appliesTo": "current first-year application (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-rochester"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4128,6 +4378,10 @@
     "id": "uw",
     "name": "University of Washington",
     "category": "national-university",
+    "location": {
+      "city": "Seattle",
+      "state": "WA"
+    },
     "usNewsRank2027": 49,
     "admissions": {
       "applied": 72933,
@@ -4179,7 +4433,8 @@
           "url": "https://admit.washington.edu/apply/first-year/how-to-apply/test-scores",
           "appliesTo": "permanent policy since June 2020 announcement (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-washington"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4204,6 +4459,10 @@
     "id": "williams",
     "name": "Williams College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Williamstown",
+      "state": "MA"
+    },
     "usNewsRank2027": 1,
     "admissions": {
       "applied": 15520,
@@ -4261,7 +4520,8 @@
           "url": "https://williams.edu/admission-aid/apply",
           "appliesTo": "current (no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/williams-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4286,6 +4546,10 @@
     "id": "amherst",
     "name": "Amherst College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Amherst",
+      "state": "MA"
+    },
     "usNewsRank2027": 2,
     "admissions": {
       "applied": 15819,
@@ -4343,7 +4607,8 @@
           "url": "https://www.amherst.edu/admission/apply/firstyear/testing",
           "appliesTo": "Testing policy page (re-checked 2026-11-26): optional for all first-year and transfer applicants, domestic and international"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/amherst-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4369,6 +4634,10 @@
     "id": "bowdoin",
     "name": "Bowdoin College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Brunswick",
+      "state": "ME"
+    },
     "usNewsRank2027": 3,
     "admissions": {
       "applied": 14045,
@@ -4423,7 +4692,8 @@
           "url": "https://www.bowdoin.edu/admissions/apply/testing-policy.html",
           "appliesTo": "long-standing policy (test-optional since 1969; no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/bowdoin-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4447,6 +4717,10 @@
     "id": "claremont-mckenna",
     "name": "Claremont McKenna College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Claremont",
+      "state": "CA"
+    },
     "usNewsRank2027": 3,
     "admissions": {
       "applied": 6939,
@@ -4511,7 +4785,8 @@
           "url": "https://claremontmckenna.edu/admission/first-year-application-instructions/test-optional-policy-faq",
           "appliesTo": "Fall 2027 cycle (optional); Fall 2028 cycle (required)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/claremont-mckenna-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4536,6 +4811,10 @@
     "id": "pomona",
     "name": "Pomona College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Claremont",
+      "state": "CA"
+    },
     "usNewsRank2027": 3,
     "admissions": {
       "applied": 12470,
@@ -4594,7 +4873,8 @@
           "url": "https://www.pomona.edu/node/7203",
           "appliesTo": "permanent test-optional (announced 2023; to be revisited 2028-29)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/pomona-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4619,6 +4899,10 @@
     "id": "swarthmore",
     "name": "Swarthmore College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Swarthmore",
+      "state": "PA"
+    },
     "usNewsRank2027": 3,
     "admissions": {
       "applied": 12995,
@@ -4678,7 +4962,8 @@
           "url": "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines",
           "appliesTo": "2026-2027 admissions cycle"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/swarthmore-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4702,6 +4987,10 @@
     "id": "harvey-mudd",
     "name": "Harvey Mudd College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Claremont",
+      "state": "CA"
+    },
     "usNewsRank2027": 8,
     "admissions": {
       "applied": 5217,
@@ -4766,7 +5055,8 @@
           "url": "https://www.hmc.edu/admission/2025/11/05/self-reported-test-scores/",
           "appliesTo": "self-reported scores FAQ (posted 2025-11-05; no cycle stated)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/harvey-mudd-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4791,6 +5081,10 @@
     "id": "wellesley",
     "name": "Wellesley College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Wellesley",
+      "state": "MA"
+    },
     "usNewsRank2027": 10,
     "admissions": {
       "applied": 8506,
@@ -4860,7 +5154,8 @@
           "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
           "appliesTo": "fall 2027 entry"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/wellesley-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4884,6 +5179,10 @@
     "id": "vassar",
     "name": "Vassar College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Poughkeepsie",
+      "state": "NY"
+    },
     "usNewsRank2027": 12,
     "admissions": {
       "applied": 11118,
@@ -4942,7 +5241,8 @@
           "url": "https://www.vassar.edu/news/vassar-makes-test-optional-policy-permanent-applicants",
           "appliesTo": "permanent test-optional policy"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/vassar-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -4967,6 +5267,10 @@
     "id": "washington-and-lee",
     "name": "Washington and Lee University",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Lexington",
+      "state": "VA"
+    },
     "usNewsRank2027": 12,
     "admissions": {
       "applied": 8963,
@@ -5032,7 +5336,8 @@
           "url": "https://www.wlu.edu/admissions/apply/international-applicants",
           "appliesTo": "Class of 2030/2031 international guidance (page wording)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/washington-and-lee-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -5056,6 +5361,10 @@
     "id": "st-marys-maryland",
     "name": "St. Mary's College of Maryland",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Saint Marys City",
+      "state": "MD"
+    },
     "usNewsRank2027": 106,
     "admissions": {
       "applied": null,
@@ -5114,7 +5423,8 @@
       "other": [
         "https://www.smcm.edu/ir/data/cds/",
         "https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/st-marys-college-of-maryland"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5138,6 +5448,10 @@
     "id": "umbc",
     "name": "University of Maryland, Baltimore County (UMBC)",
     "category": "national-university",
+    "location": {
+      "city": "Baltimore",
+      "state": "MD"
+    },
     "usNewsRank2027": 137,
     "admissions": {
       "applied": null,
@@ -5193,7 +5507,8 @@
       "other": [
         "https://umbc.box.com/shared/static/zh0iavb1yvvxd9na0oh8ly2u1ygljgrk.pdf",
         "https://scholarships.umbc.edu/freshmen/"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-maryland-baltimore-county"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5218,6 +5533,10 @@
     "id": "loyola-maryland",
     "name": "Loyola University Maryland",
     "category": "regional-university",
+    "location": {
+      "city": "Baltimore",
+      "state": "MD"
+    },
     "usNewsRank2027": 6,
     "admissions": {
       "applied": null,
@@ -5275,7 +5594,8 @@
       ],
       "other": [
         "https://www.commonapp.org/explore/loyola-university-maryland/"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/loyola-university-maryland"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5298,6 +5618,10 @@
     "id": "american",
     "name": "American University",
     "category": "national-university",
+    "location": {
+      "city": "Washington",
+      "state": "DC"
+    },
     "usNewsRank2027": 95,
     "admissions": {
       "applied": null,
@@ -5356,7 +5680,8 @@
       "other": [
         "https://www-cdn.american.edu/admissions/first-year/checklist.cfm",
         "https://admitstack.com/colleges/american-university"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/american-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5378,6 +5703,10 @@
     "id": "william-and-mary",
     "name": "William & Mary",
     "category": "national-university",
+    "location": {
+      "city": "Williamsburg",
+      "state": "VA"
+    },
     "usNewsRank2027": 52,
     "admissions": {
       "applied": null,
@@ -5436,7 +5765,8 @@
       "other": [
         "https://collegenumbers.com/school/college-of-william-and-mary",
         "https://joinclarityprep.com/how-to-get-into/william-and-mary"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/college-of-william-and-mary"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5458,6 +5788,10 @@
     "id": "delaware",
     "name": "University of Delaware",
     "category": "national-university",
+    "location": {
+      "city": "Newark",
+      "state": "DE"
+    },
     "usNewsRank2027": 85,
     "admissions": {
       "applied": null,
@@ -5505,7 +5839,8 @@
       "other": [
         "https://admitstack.com/colleges/university-of-delaware",
         "https://www.esslo.org/colleges/university-of-delaware"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-delaware"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5528,6 +5863,10 @@
     "id": "richmond",
     "name": "University of Richmond",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Richmond",
+      "state": "VA"
+    },
     "usNewsRank2027": 21,
     "admissions": {
       "applied": null,
@@ -5586,7 +5925,8 @@
       "other": [
         "https://admission.richmond.edu//process/materials/test-optional.html",
         "https://admitstack.com/colleges/university-of-richmond"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-richmond"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5608,6 +5948,10 @@
     "id": "virginia-tech",
     "name": "Virginia Tech",
     "category": "national-university",
+    "location": {
+      "city": "Blacksburg",
+      "state": "VA"
+    },
     "usNewsRank2027": 52,
     "admissions": {
       "applied": null,
@@ -5659,7 +6003,8 @@
       "other": [
         "https://catalog.vt.edu/undergraduate/admissions-information/",
         "https://www.collegefactcheck.com/schools/virginia-tech?from=%2Fschools"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/virginia-polytechnic-institute-and-state-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5682,6 +6027,10 @@
     "id": "bucknell",
     "name": "Bucknell University",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Lewisburg",
+      "state": "PA"
+    },
     "usNewsRank2027": 29,
     "admissions": {
       "applied": null,
@@ -5740,7 +6089,8 @@
       "other": [
         "https://opencollegedata.org/colleges/bucknell-university/",
         "https://nextgenadmit.com/bucknell-university-admission-statistics/"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/bucknell-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5762,6 +6112,10 @@
     "id": "drexel",
     "name": "Drexel University",
     "category": "national-university",
+    "location": {
+      "city": "Philadelphia",
+      "state": "PA"
+    },
     "usNewsRank2027": 80,
     "admissions": {
       "applied": null,
@@ -5819,7 +6173,8 @@
       "other": [
         "https://www.esslo.org/colleges/drexel",
         "https://admitstack.com/colleges/drexel-university"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/drexel-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5841,6 +6196,10 @@
     "id": "lafayette",
     "name": "Lafayette College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Easton",
+      "state": "PA"
+    },
     "usNewsRank2027": 30,
     "admissions": {
       "applied": null,
@@ -5899,7 +6258,8 @@
       "other": [
         "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/05/SCDS2025-2026.pdf",
         "https://www.esslo.org/colleges/lafayette"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/lafayette-college"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -5921,6 +6281,10 @@
     "id": "njit",
     "name": "New Jersey Institute of Technology (NJIT)",
     "category": "national-university",
+    "location": {
+      "city": "Newark",
+      "state": "NJ"
+    },
     "usNewsRank2027": 85,
     "admissions": {
       "applied": null,
@@ -5976,7 +6340,8 @@
       "other": [
         "https://www.esslo.org/colleges/njit",
         "https://www.westchesterprep.com/college-lookup/schools/new-jersey-institute-of-technology"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/new-jersey-institute-of-technology"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6000,6 +6365,10 @@
     "id": "penn-state",
     "name": "Penn State University Park",
     "category": "national-university",
+    "location": {
+      "city": "University Park",
+      "state": "PA"
+    },
     "usNewsRank2027": 55,
     "admissions": {
       "applied": null,
@@ -6055,7 +6424,8 @@
       "other": [
         "https://www.collegedata.fyi/schools/penn-state/2025-26",
         "https://www.esslo.org/colleges/penn-state"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/penn-state-university-park"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6079,6 +6449,10 @@
     "id": "pitt",
     "name": "University of Pittsburgh",
     "category": "national-university",
+    "location": {
+      "city": "Pittsburgh",
+      "state": "PA"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": null,
@@ -6129,7 +6503,8 @@
       ],
       "other": [
         "https://www.esslo.org/colleges/pittsburgh"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pittsburgh"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6153,6 +6528,10 @@
     "id": "colgate",
     "name": "Colgate University",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Hamilton",
+      "state": "NY"
+    },
     "usNewsRank2027": 22,
     "admissions": {
       "applied": null,
@@ -6207,7 +6586,8 @@
           "url": "https://www.colgate.edu/admission-aid/apply/early-decision",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/colgate-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6229,6 +6609,10 @@
     "id": "fordham",
     "name": "Fordham University",
     "category": "national-university",
+    "location": {
+      "city": "Bronx",
+      "state": "NY"
+    },
     "usNewsRank2027": 85,
     "admissions": {
       "applied": null,
@@ -6283,7 +6667,8 @@
           "url": "https://test.fordham.edu/undergraduate-admission/apply/how-to-apply/",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/fordham-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6305,6 +6690,10 @@
     "id": "binghamton",
     "name": "Binghamton University (SUNY)",
     "category": "national-university",
+    "location": {
+      "city": "Binghamton",
+      "state": "NY"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": null,
@@ -6356,7 +6745,8 @@
           "url": "https://www.binghamton.edu/admissions/undergraduate/",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/suny-at-binghamton"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6379,6 +6769,10 @@
     "id": "stony-brook",
     "name": "Stony Brook University (SUNY)",
     "category": "national-university",
+    "location": {
+      "city": "Stony Brook",
+      "state": "NY"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": null,
@@ -6430,7 +6824,8 @@
           "url": "https://www.stonybrook.edu/undergraduate-admissions/first-year/",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/suny-university-at-stony-brook"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6453,6 +6848,10 @@
     "id": "syracuse",
     "name": "Syracuse University",
     "category": "national-university",
+    "location": {
+      "city": "Syracuse",
+      "state": "NY"
+    },
     "usNewsRank2027": 72,
     "admissions": {
       "applied": null,
@@ -6507,7 +6906,8 @@
           "url": "https://www.syracuse.edu/admissions-aid/application-process/undergraduate/first-year/requirements/",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/syracuse-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6529,6 +6929,10 @@
     "id": "clemson",
     "name": "Clemson University",
     "category": "national-university",
+    "location": {
+      "city": "Clemson",
+      "state": "SC"
+    },
     "usNewsRank2027": 80,
     "admissions": {
       "applied": null,
@@ -6580,7 +6984,8 @@
           "url": "https://open.clemson.edu/cds/18",
           "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/clemson-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6603,6 +7008,10 @@
     "id": "purdue",
     "name": "Purdue University",
     "category": "national-university",
+    "location": {
+      "city": "West Lafayette",
+      "state": "IN"
+    },
     "usNewsRank2027": 55,
     "admissions": {
       "applied": null,
@@ -6654,7 +7063,8 @@
           "url": "https://www.purdue.edu/idata/products-services/common-data-set/",
           "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/purdue-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6677,6 +7087,10 @@
     "id": "tulane",
     "name": "Tulane University",
     "category": "national-university",
+    "location": {
+      "city": "New Orleans",
+      "state": "LA"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": null,
@@ -6734,7 +7148,8 @@
       ],
       "other": [
         "https://admission.tulane.edu/tuition-aid/merit-scholarships"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/tulane-university"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6756,6 +7171,10 @@
     "id": "south-carolina",
     "name": "University of South Carolina",
     "category": "national-university",
+    "location": {
+      "city": "Columbia",
+      "state": "SC"
+    },
     "usNewsRank2027": 121,
     "admissions": {
       "applied": null,
@@ -6807,7 +7226,8 @@
           "url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/documents/2026-2027_application_guide.pdf",
           "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
         }
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-south-carolina-columbia"
     },
     "status": {
       "scores": "tutor-sheet",
@@ -6831,6 +7251,10 @@
     "id": "georgia",
     "name": "University of Georgia",
     "category": "national-university",
+    "location": {
+      "city": "Athens",
+      "state": "GA"
+    },
     "usNewsRank2027": 52,
     "admissions": {
       "applied": 47464,
@@ -6889,7 +7313,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/uga/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-georgia"
     },
     "status": {
       "scores": "official-cds-read",
@@ -6913,6 +7338,10 @@
     "id": "santa-clara",
     "name": "Santa Clara University",
     "category": "national-university",
+    "location": {
+      "city": "Santa Clara",
+      "state": "CA"
+    },
     "usNewsRank2027": 55,
     "admissions": {
       "applied": 20032,
@@ -6974,7 +7403,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/santa-clara-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/santa-clara-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -6998,6 +7428,10 @@
     "id": "miami",
     "name": "University of Miami",
     "category": "national-university",
+    "location": {
+      "city": "Coral Gables",
+      "state": "FL"
+    },
     "usNewsRank2027": 55,
     "admissions": {
       "applied": 58167,
@@ -7059,7 +7493,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-miami/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-miami"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7083,6 +7518,10 @@
     "id": "brandeis",
     "name": "Brandeis University",
     "category": "national-university",
+    "location": {
+      "city": "Waltham",
+      "state": "MA"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 9756,
@@ -7144,7 +7583,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/brandeis/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/brandeis-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7168,6 +7608,10 @@
     "id": "florida-state",
     "name": "Florida State University",
     "category": "national-university",
+    "location": {
+      "city": "Tallahassee",
+      "state": "FL"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 78272,
@@ -7232,7 +7676,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/florida-state-university"
     },
     "status": {
       "scores": "third-party",
@@ -7256,6 +7701,10 @@
     "id": "gwu",
     "name": "George Washington University",
     "category": "national-university",
+    "location": {
+      "city": "Washington",
+      "state": "DC"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 27034,
@@ -7317,7 +7766,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/gwu/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/george-washington-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7341,6 +7791,10 @@
     "id": "stevens",
     "name": "Stevens Institute of Technology",
     "category": "national-university",
+    "location": {
+      "city": "Hoboken",
+      "state": "NJ"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 10499,
@@ -7402,7 +7856,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/stevens-institute-of-technology/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/stevens-institute-of-technology"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7426,6 +7881,10 @@
     "id": "texas-am",
     "name": "Texas A&M University",
     "category": "national-university",
+    "location": {
+      "city": "College Station",
+      "state": "TX"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 62967,
@@ -7491,7 +7950,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/texas-am/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/texas-am-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7515,6 +7975,10 @@
     "id": "umass-amherst",
     "name": "University of Massachusetts Amherst",
     "category": "national-university",
+    "location": {
+      "city": "Amherst",
+      "state": "MA"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 53117,
@@ -7573,7 +8037,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-massachusetts-amherst/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-massachusetts-amherst"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7597,6 +8062,10 @@
     "id": "minnesota",
     "name": "University of Minnesota Twin Cities",
     "category": "national-university",
+    "location": {
+      "city": "Minneapolis",
+      "state": "MN"
+    },
     "usNewsRank2027": 59,
     "admissions": {
       "applied": 41496,
@@ -7671,7 +8140,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-minnesota-twin-cities"
     },
     "status": {
       "scores": "third-party",
@@ -7695,6 +8165,10 @@
     "id": "michigan-state",
     "name": "Michigan State University",
     "category": "national-university",
+    "location": {
+      "city": "East Lansing",
+      "state": "MI"
+    },
     "usNewsRank2027": 69,
     "admissions": {
       "applied": 62965,
@@ -7753,7 +8227,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/michigan-state-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/michigan-state-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7777,6 +8252,10 @@
     "id": "rpi",
     "name": "Rensselaer Polytechnic Institute (RPI)",
     "category": "national-university",
+    "location": {
+      "city": "Troy",
+      "state": "NY"
+    },
     "usNewsRank2027": 69,
     "admissions": {
       "applied": 14356,
@@ -7834,7 +8313,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/rpi/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/rensselaer-polytechnic-institute"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7858,6 +8338,10 @@
     "id": "uc-merced",
     "name": "University of California, Merced",
     "category": "national-university",
+    "location": {
+      "city": "Merced",
+      "state": "CA"
+    },
     "usNewsRank2027": 69,
     "admissions": {
       "applied": 67891,
@@ -7913,7 +8397,8 @@
         "fields": [
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-merced"
     },
     "status": {
       "scores": "official-cds-read",
@@ -7938,6 +8423,10 @@
     "id": "howard",
     "name": "Howard University",
     "category": "national-university",
+    "location": {
+      "city": "Washington",
+      "state": "DC"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 37270,
@@ -7998,7 +8487,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/howard-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/howard-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8022,6 +8512,10 @@
     "id": "indiana",
     "name": "Indiana University Bloomington",
     "category": "national-university",
+    "location": {
+      "city": "Bloomington",
+      "state": "IN"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 67658,
@@ -8088,7 +8582,8 @@
         "fields": [
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/indiana-university-bloomington"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8114,6 +8609,10 @@
     "id": "nc-state",
     "name": "North Carolina State University",
     "category": "national-university",
+    "location": {
+      "city": "Raleigh",
+      "state": "NC"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 49351,
@@ -8172,7 +8671,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/north-carolina-state-university-at-raleigh/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/north-carolina-state-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8197,6 +8697,10 @@
     "id": "rutgers-newark",
     "name": "Rutgers University–Newark",
     "category": "national-university",
+    "location": {
+      "city": "Newark",
+      "state": "NJ"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 36793,
@@ -8263,7 +8767,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey-newark-campus"
     },
     "status": {
       "scores": "third-party",
@@ -8287,6 +8792,10 @@
     "id": "uconn",
     "name": "University of Connecticut (UConn)",
     "category": "national-university",
+    "location": {
+      "city": "Storrs Mansfield",
+      "state": "CT"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 59553,
@@ -8347,7 +8856,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-connecticut/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-connecticut"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8371,6 +8881,10 @@
     "id": "wpi",
     "name": "Worcester Polytechnic Institute (WPI)",
     "category": "national-university",
+    "location": {
+      "city": "Worcester",
+      "state": "MA"
+    },
     "usNewsRank2027": 73,
     "admissions": {
       "applied": 12355,
@@ -8420,7 +8934,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/worcester-polytechnic-institute/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/worcester-polytechnic-institute"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8444,6 +8959,10 @@
     "id": "colorado-mines",
     "name": "Colorado School of Mines",
     "category": "national-university",
+    "location": {
+      "city": "Golden",
+      "state": "CO"
+    },
     "usNewsRank2027": 80,
     "admissions": {
       "applied": 12557,
@@ -8498,7 +9017,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/colorado-school-of-mines/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/colorado-school-of-mines"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8522,6 +9042,10 @@
     "id": "pepperdine",
     "name": "Pepperdine University",
     "category": "national-university",
+    "location": {
+      "city": "Malibu",
+      "state": "CA"
+    },
     "usNewsRank2027": 80,
     "admissions": {
       "applied": 13445,
@@ -8579,7 +9103,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/pepperdine-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/pepperdine-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8603,6 +9128,10 @@
     "id": "uc-riverside",
     "name": "University of California, Riverside",
     "category": "national-university",
+    "location": {
+      "city": "Riverside",
+      "state": "CA"
+    },
     "usNewsRank2027": 80,
     "admissions": {
       "applied": 61184,
@@ -8650,7 +9179,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-california-riverside/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-california-riverside"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8675,6 +9205,10 @@
     "id": "smu",
     "name": "Southern Methodist University (SMU)",
     "category": "national-university",
+    "location": {
+      "city": "Dallas",
+      "state": "TX"
+    },
     "usNewsRank2027": 85,
     "admissions": {
       "applied": 24053,
@@ -8736,7 +9270,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/southern-methodist-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/southern-methodist-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8760,6 +9295,10 @@
     "id": "buffalo",
     "name": "University at Buffalo (SUNY)",
     "category": "national-university",
+    "location": {
+      "city": "Buffalo",
+      "state": "NY"
+    },
     "usNewsRank2027": 85,
     "admissions": {
       "applied": 45637,
@@ -8822,7 +9361,8 @@
         "fields": [
           "sat.total"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/suny-university-at-buffalo"
     },
     "status": {
       "scores": "third-party",
@@ -8847,6 +9387,10 @@
     "id": "baylor",
     "name": "Baylor University",
     "category": "national-university",
+    "location": {
+      "city": "Waco",
+      "state": "TX"
+    },
     "usNewsRank2027": 90,
     "admissions": {
       "applied": 44924,
@@ -8907,7 +9451,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/baylor-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/baylor-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -8931,6 +9476,10 @@
     "id": "gonzaga",
     "name": "Gonzaga University",
     "category": "national-university",
+    "location": {
+      "city": "Spokane",
+      "state": "WA"
+    },
     "usNewsRank2027": 90,
     "admissions": {
       "applied": 8906,
@@ -8989,7 +9538,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/gonzaga-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/gonzaga-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9013,6 +9563,10 @@
     "id": "marquette",
     "name": "Marquette University",
     "category": "national-university",
+    "location": {
+      "city": "Milwaukee",
+      "state": "WI"
+    },
     "usNewsRank2027": 90,
     "admissions": {
       "applied": 20000,
@@ -9071,7 +9625,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/marquette-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/marquette-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9095,6 +9650,10 @@
     "id": "tcu",
     "name": "Texas Christian University (TCU)",
     "category": "national-university",
+    "location": {
+      "city": "Fort Worth",
+      "state": "TX"
+    },
     "usNewsRank2027": 90,
     "admissions": {
       "applied": 22680,
@@ -9156,7 +9715,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/texas-christian-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/texas-christian-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9180,6 +9740,10 @@
     "id": "yeshiva",
     "name": "Yeshiva University",
     "category": "national-university",
+    "location": {
+      "city": "New York",
+      "state": "NY"
+    },
     "usNewsRank2027": 90,
     "admissions": {
       "applied": 1615,
@@ -9248,7 +9812,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/yeshiva-university"
     },
     "status": {
       "scores": "third-party",
@@ -9272,6 +9837,10 @@
     "id": "rit",
     "name": "Rochester Institute of Technology (RIT)",
     "category": "national-university",
+    "location": {
+      "city": "Rochester",
+      "state": "NY"
+    },
     "usNewsRank2027": 95,
     "admissions": {
       "applied": 31565,
@@ -9329,7 +9898,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/rochester-institute-of-technology/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/rochester-institute-of-technology"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9353,6 +9923,10 @@
     "id": "rutgers-camden",
     "name": "Rutgers University–Camden",
     "category": "national-university",
+    "location": {
+      "city": "Camden",
+      "state": "NJ"
+    },
     "usNewsRank2027": 95,
     "admissions": {
       "applied": 11951,
@@ -9419,7 +9993,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey-camden-campus"
     },
     "status": {
       "scores": "third-party",
@@ -9443,6 +10018,10 @@
     "id": "uic",
     "name": "University of Illinois Chicago (UIC)",
     "category": "national-university",
+    "location": {
+      "city": "Chicago",
+      "state": "IL"
+    },
     "usNewsRank2027": 95,
     "admissions": {
       "applied": 29929,
@@ -9501,7 +10080,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-illinois-chicago/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-illinois-at-chicago"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9525,6 +10105,10 @@
     "id": "missouri",
     "name": "University of Missouri",
     "category": "national-university",
+    "location": {
+      "city": "Columbia",
+      "state": "MO"
+    },
     "usNewsRank2027": 95,
     "admissions": {
       "applied": 24490,
@@ -9592,7 +10176,8 @@
           "sat.total",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-missouri-columbia"
     },
     "status": {
       "scores": "third-party",
@@ -9618,6 +10203,10 @@
     "id": "auburn",
     "name": "Auburn University",
     "category": "national-university",
+    "location": {
+      "city": "Auburn University",
+      "state": "AL"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 55056,
@@ -9680,7 +10269,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/auburn-university"
     },
     "status": {
       "scores": "third-party",
@@ -9704,6 +10294,10 @@
     "id": "chapman",
     "name": "Chapman University",
     "category": "national-university",
+    "location": {
+      "city": "Orange",
+      "state": "CA"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 14760,
@@ -9761,7 +10355,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/chapman-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/chapman-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9785,6 +10380,10 @@
     "id": "creighton",
     "name": "Creighton University",
     "category": "national-university",
+    "location": {
+      "city": "Omaha",
+      "state": "NE"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 6389,
@@ -9843,7 +10442,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/creighton-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/creighton-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9868,6 +10468,10 @@
     "id": "elon",
     "name": "Elon University",
     "category": "national-university",
+    "location": {
+      "city": "Elon",
+      "state": "NC"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 18557,
@@ -9928,7 +10532,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/elon-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/elon-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -9953,6 +10558,10 @@
     "id": "fiu",
     "name": "Florida International University (FIU)",
     "category": "national-university",
+    "location": {
+      "city": "Miami",
+      "state": "FL"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 36113,
@@ -10007,7 +10616,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/florida-international-university/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/florida-international-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10031,6 +10641,10 @@
     "id": "slu",
     "name": "Saint Louis University (SLU)",
     "category": "national-university",
+    "location": {
+      "city": "Saint Louis",
+      "state": "MO"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 15533,
@@ -10100,7 +10714,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/saint-louis-university"
     },
     "status": {
       "scores": "third-party",
@@ -10124,6 +10739,10 @@
     "id": "iowa",
     "name": "University of Iowa",
     "category": "national-university",
+    "location": {
+      "city": "Iowa City",
+      "state": "IA"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 31454,
@@ -10178,7 +10797,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-iowa/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-iowa"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10202,6 +10822,10 @@
     "id": "san-diego",
     "name": "University of San Diego",
     "category": "national-university",
+    "location": {
+      "city": "San Diego",
+      "state": "CA"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 17463,
@@ -10251,7 +10875,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-san-diego/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-san-diego"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10275,6 +10900,10 @@
     "id": "usf",
     "name": "University of South Florida (USF)",
     "category": "national-university",
+    "location": {
+      "city": "Tampa",
+      "state": "FL"
+    },
     "usNewsRank2027": 100,
     "admissions": {
       "applied": 71722,
@@ -10333,7 +10962,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-south-florida/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-south-florida"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10357,6 +10987,10 @@
     "id": "hamilton",
     "name": "Hamilton College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Clinton",
+      "state": "NY"
+    },
     "usNewsRank2027": 14,
     "admissions": {
       "applied": 8904,
@@ -10418,7 +11052,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/hamilton/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/hamilton-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10442,6 +11077,10 @@
     "id": "wesleyan",
     "name": "Wesleyan University",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Middletown",
+      "state": "CT"
+    },
     "usNewsRank2027": 14,
     "admissions": {
       "applied": 14389,
@@ -10507,7 +11146,8 @@
         "fields": [
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/wesleyan-university"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10533,6 +11173,10 @@
     "id": "carleton",
     "name": "Carleton College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Northfield",
+      "state": "MN"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 6796,
@@ -10594,7 +11238,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/carleton-college/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/carleton-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10618,6 +11263,10 @@
     "id": "davidson",
     "name": "Davidson College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Davidson",
+      "state": "NC"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 8933,
@@ -10679,7 +11328,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/davidson-college/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/davidson-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10703,6 +11353,10 @@
     "id": "grinnell",
     "name": "Grinnell College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Grinnell",
+      "state": "IA"
+    },
     "usNewsRank2027": 16,
     "admissions": {
       "applied": 11557,
@@ -10768,7 +11422,8 @@
         "fields": [
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/grinnell-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10794,6 +11449,10 @@
     "id": "barnard",
     "name": "Barnard College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "New York",
+      "state": "NY"
+    },
     "usNewsRank2027": 19,
     "admissions": {
       "applied": 11836,
@@ -10858,7 +11517,8 @@
         "fields": [
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/barnard-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10884,6 +11544,10 @@
     "id": "middlebury",
     "name": "Middlebury College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Middlebury",
+      "state": "VT"
+    },
     "usNewsRank2027": 19,
     "admissions": {
       "applied": 11831,
@@ -10941,7 +11605,8 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/middlebury-college/2025-26"
-      ]
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/middlebury-college"
     },
     "status": {
       "scores": "official-cds-read",
@@ -10965,6 +11630,10 @@
     "id": "colby",
     "name": "Colby College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Waterville",
+      "state": "ME"
+    },
     "usNewsRank2027": 22,
     "admissions": {
       "applied": 19187,
@@ -11034,7 +11703,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/colby-college"
     },
     "status": {
       "scores": "third-party",
@@ -11058,6 +11728,10 @@
     "id": "holy-cross",
     "name": "College of the Holy Cross",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Worcester",
+      "state": "MA"
+    },
     "usNewsRank2027": 22,
     "admissions": {
       "applied": 10600,
@@ -11123,7 +11797,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/college-of-the-holy-cross"
     },
     "status": {
       "scores": "third-party",
@@ -11147,6 +11822,10 @@
     "id": "smith",
     "name": "Smith College",
     "category": "liberal-arts-college",
+    "location": {
+      "city": "Northampton",
+      "state": "MA"
+    },
     "usNewsRank2027": 22,
     "admissions": {
       "applied": 9869,
@@ -11212,7 +11891,8 @@
           "sat.math",
           "admissions"
         ]
-      }
+      },
+      "location": "https://bigfuture.collegeboard.org/colleges/smith-college"
     },
     "status": {
       "scores": "third-party",

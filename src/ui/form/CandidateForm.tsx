@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent } from 'react';
+import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { Plus, Search } from 'lucide-react';
 import { countries } from '../../data/countries';
 import type { AppSchool } from '../../data/schema';
@@ -32,6 +32,17 @@ interface CandidateFormProps {
   onFind: (input: FinderInput) => void;
   /** Shown under the submit button (e.g. the anonymous-saving notice in M4). */
   notice?: string | null;
+  /** Starting values: restored from this device or opened from a share link. */
+  initial?: FormState;
+  /** Every edit, so App can remember the form on this device when asked to. */
+  onFormChange?: (form: FormState) => void;
+  /** "Remember my scores and schools on this device" (opt-in). */
+  remember: boolean;
+  onRememberChange: (on: boolean) => void;
+  /** Shown at the top when the form was filled from this device or a share link. */
+  restoredFrom?: 'device' | 'share' | null;
+  /** Clears what this device remembers and empties the form. */
+  onForget: () => void;
 }
 
 const ENTRY_OPTIONS = [
@@ -89,10 +100,20 @@ export function CandidateForm({
   onSchoolIdsChange,
   onFind,
   notice,
+  initial,
+  onFormChange,
+  remember,
+  onRememberChange,
+  restoredFrom,
+  onForget,
 }: CandidateFormProps) {
-  const [form, setForm] = useState<FormState>(emptyForm);
+  const [form, setForm] = useState<FormState>(initial ?? emptyForm);
   const [errors, setErrors] = useState<FieldError[]>([]);
-  const nextKey = useRef(1);
+  const nextKey = useRef(Math.max(0, ...(initial?.attempts ?? []).map((a) => a.key)) + 1);
+  const rememberId = useId();
+  useEffect(() => {
+    onFormChange?.(form);
+  }, [form, onFormChange]);
   const formRef = useRef<HTMLFormElement>(null);
   const summaryRef = useRef<HTMLDivElement>(null);
 
@@ -156,6 +177,21 @@ export function CandidateForm({
   return (
     <Section id="candidate" numeral="I" title="Candidate details" kicker="Form SRA-1 · Should I retake?">
       <form ref={formRef} onSubmit={submit} noValidate className="space-y-7">
+        {restoredFrom && (
+          <p className="border border-dashed border-rule bg-paper-light px-3 py-2 text-sm text-ink-soft" role="status">
+            {restoredFrom === 'device'
+              ? 'Your details were restored from this device.'
+              : 'Filled in from a share link. Nothing from it is saved.'}
+            {restoredFrom === 'device' && (
+              <>
+                {' '}
+                <button type="button" className={linkButton} onClick={onForget}>
+                  Forget my details
+                </button>
+              </>
+            )}
+          </p>
+        )}
         {errors.length > 0 && (
           <div
             ref={summaryRef}
@@ -439,6 +475,24 @@ export function CandidateForm({
           <p className="mt-2 text-center text-sm text-ink-muted">
             You pick Early Decision, Early Action or Regular Decision in the report.
           </p>
+          <div className="mt-3 flex items-start gap-2">
+            <input
+              id={rememberId}
+              type="checkbox"
+              checked={remember}
+              onChange={(e) => onRememberChange(e.target.checked)}
+              aria-describedby={`${rememberId}-help`}
+              className="mt-1 h-4 w-4 shrink-0 accent-seal-red"
+            />
+            <div>
+              <label htmlFor={rememberId} className="text-base text-ink">
+                Remember my scores and schools on this device
+              </label>
+              <p id={`${rememberId}-help`} className="text-sm text-ink-muted">
+                Saved only in this browser, never sent anywhere. Don&rsquo;t use it on a shared computer.
+              </p>
+            </div>
+          </div>
           {notice && <p className="mt-2 text-center text-sm text-ink-muted">{notice}</p>}
         </div>
       </form>

@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { countCheck, saveSubmission } from './backend';
 import { SAVING_ENABLED, site } from './config/site';
 import { satDates, schoolById, schoolIds, schools } from './data/appData';
@@ -6,6 +6,7 @@ import {
   buildReport,
   findSchools,
   MAX_SCHOOLS,
+  validateInput,
   type FinderResult,
   type Report as ReportData,
   type Round,
@@ -13,6 +14,9 @@ import {
 } from './logic';
 import { About, DISCLAIMER } from './ui/About';
 import { CandidateForm } from './ui/form/CandidateForm';
+import { emptyForm, type FormState } from './ui/form/formState';
+import { clearSaved, loadSaved, saveInputs } from './ui/savedInputs';
+import { decodeShare, inputToForm } from './ui/shareLink';
 import { SchoolFinder } from './ui/finder/SchoolFinder';
 import { monoLabel } from './ui/parts/styles';
 import { Report } from './ui/report/Report';
@@ -31,6 +35,30 @@ interface Result {
   report: ReportData;
 }
 
+interface Start {
+  form: FormState;
+  schoolIds: string[];
+  round: Round;
+  from: 'device' | 'share' | null;
+  /** A share link opens straight on its report. */
+  input: StudentInput | null;
+  badShareLink: boolean;
+}
+
+/** What the page opens with: a share link (#r=…), else what this device remembers, else empty. */
+export function startState(hash: string, today: string): Start {
+  const empty: Start = { form: emptyForm, schoolIds: [], round: 'RD', from: null, input: null, badShareLink: false };
+  if (hash.startsWith('#r=')) {
+    const decoded = decodeShare(hash);
+    const input = decoded && { ...decoded, schoolIds: decoded.schoolIds.filter((id) => schoolIds.has(id)) };
+    if (!input || validateInput(input, schoolIds, today).length) return { ...empty, badShareLink: true };
+    return { form: inputToForm(input), schoolIds: input.schoolIds, round: input.round, from: 'share', input, badShareLink: false };
+  }
+  const saved = loadSaved();
+  if (!saved) return empty;
+  return { ...saved, schoolIds: saved.schoolIds.filter((id) => schoolIds.has(id)), from: 'device', input: null, badShareLink: false };
+}
+
 function scrollAndFocus(id: string) {
   const el = document.getElementById(id);
   if (!el) return;
@@ -40,16 +68,53 @@ function scrollAndFocus(id: string) {
 }
 
 export default function App() {
-  const [result, setResult] = useState<Result | null>(null);
+  const today = useRef(todayLocal()).current;
+  const [start, setStart] = useState(() => startState(window.location.hash, today));
+  const evaluate = (input: StudentInput) => ({ input, report: buildReport(input, schools, satDates.dates, today) });
+  // A share link opens on its report; nothing from it is saved or counted.
+  const [result, setResult] = useState<Result | null>(() => (start.input ? evaluate(start.input) : null));
   const [errorSchool, setErrorSchool] = useState<string | null>(null);
   // Picked with the ED / EA / RD switch in the report; kept when the form is submitted again.
-  const [round, setRound] = useState<Round>('RD');
+  const [round, setRound] = useState<Round>(start.round);
   // Kept here (not in the form) so the school finder can add to the list.
-  const [chosenIds, setChosenIds] = useState<string[]>([]);
+  const [chosenIds, setChosenIds] = useState<string[]>(start.schoolIds);
   const [finder, setFinder] = useState<FinderResult | null>(null);
-  const today = useRef(todayLocal()).current;
+  // "Remember on this device": on only if the student turned it on before.
+  const [remember, setRemember] = useState(start.from === 'device');
+  const [draft, setDraft] = useState<FormState>(start.form);
+  // Bumped by "Forget my details" so the form starts empty again.
+  const [formKey, setFormKey] = useState(0);
 
-  const evaluate = (input: StudentInput) => ({ input, report: buildReport(input, schools, satDates.dates, today) });
+  useEffect(() => {
+    // Drop the share data from the address bar once it has been read.
+    if (window.location.hash.startsWith('#r=')) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (remember) saveInputs({ form: draft, schoolIds: chosenIds, round });
+  }, [remember, draft, chosenIds, round]);
+
+  const onFormChange = useCallback((f: FormState) => setDraft(f), []);
+
+  function onRememberChange(on: boolean) {
+    setRemember(on);
+    if (!on) clearSaved();
+  }
+
+  function onForget() {
+    clearSaved();
+    setRemember(false);
+    setChosenIds([]);
+    setRound('RD');
+    setResult(null);
+    setFinder(null);
+    setStart({ ...start, form: emptyForm, schoolIds: [], round: 'RD', from: null, input: null });
+    setFormKey((k) => k + 1);
+    // The button is gone after the reset, so move focus to the first score field.
+    requestAnimationFrame(() => document.querySelector<HTMLElement>('#candidate input')?.focus());
+  }
 
   function onRoundChange(next: Round) {
     setRound(next);
@@ -102,7 +167,19 @@ export default function App() {
 
       <main className="mx-auto grid max-w-[1200px] gap-8 px-4 pb-10 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:items-start print:block print:max-w-none print:p-0">
         <div className="lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto print:hidden">
+          {start.badShareLink && (
+            <p role="alert" className="mb-4 border-2 border-seal-red bg-paper-light p-3 text-base text-ink">
+              This share link is not valid or is from an older version. Enter the scores below instead.
+            </p>
+          )}
           <CandidateForm
+            key={formKey}
+            initial={start.form}
+            onFormChange={onFormChange}
+            remember={remember}
+            onRememberChange={onRememberChange}
+            restoredFrom={start.from}
+            onForget={onForget}
             schools={schools}
             knownIds={schoolIds}
             today={today}

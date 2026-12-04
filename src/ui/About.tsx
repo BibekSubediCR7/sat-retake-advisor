@@ -140,7 +140,9 @@ export function About() {
         <p className="text-sm text-ink-muted">
           {SAVING_ENABLED
             ? 'We keep an anonymous count of checks (scores and chosen schools, no names or emails) to improve the tool.'
-            : 'Nothing you enter is stored. Your report is worked out in your browser.'}
+            : 'Nothing you enter is stored. Your report is worked out in your browser.'}{' '}
+          &ldquo;Remember on this device&rdquo; keeps your scores and schools only in your own browser, and only if
+          you tick it. Share links carry the scores in the link itself, never on our side.
         </p>
         <Tutors />
         <div>

@@ -18,6 +18,8 @@ vi.mock('./config/site', async (importOriginal) => {
 });
 
 import App from './App';
+import { encodeShare } from './ui/shareLink';
+import { makeInput } from './logic/fixtures';
 
 type User = ReturnType<typeof userEvent.setup>;
 const form = () => within(document.querySelector<HTMLElement>('#candidate form')!);
@@ -181,4 +183,31 @@ describe('App with saving on', () => {
       expect(screen.getByText('150 score checks · 90 students')).toBeTruthy();
     });
   });
+
+  it('a share link opens the report without saving or counting anything', async () => {
+    const input = makeInput({ schoolIds: ['mit', 'duke'], round: 'ED', sittings: 2 });
+    window.history.replaceState(null, '', '/' + encodeShare(input));
+    render(<App />);
+    expect(document.querySelectorAll('[data-school-card]')).toHaveLength(2);
+    expect(screen.getByText(/Filled in from a share link/)).toBeTruthy();
+    expect(window.location.hash).toBe('');
+    expect(backend.saveSubmission).not.toHaveBeenCalled();
+    expect(backend.countCheck).not.toHaveBeenCalled();
+    expect(localStorage.getItem('sra.saved.v1')).toBeNull();
+    expect((screen.getByLabelText(/Early Decision/) as HTMLInputElement).checked).toBe(true);
+  });
+
+  it('copies a share link that opens the same inputs', async () => {
+    const user = userEvent.setup();
+    const writeText = vi.fn(() => Promise.resolve());
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+    render(<App />);
+    await fillAndSubmit(user);
+    await user.click(screen.getByRole('button', { name: /Copy share link/ }));
+    expect(screen.getByText('Link copied.')).toBeTruthy();
+    const url = (writeText.mock.calls[0] as unknown as [string])[0];
+    expect(url).toMatch(/#r=/);
+    expect(url).not.toMatch(/700/); // encoded, not readable query text
+  });
 });
+

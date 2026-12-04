@@ -13,6 +13,7 @@ export function makeSchool(overrides: Partial<School> = {}): School {
     id: 'test-u',
     name: 'Test University',
     category: 'national-university',
+    location: { city: 'Testville', state: 'MA' },
     usNewsRank2027: 20,
     admissions: { applied: 10000, admitted: 4000, admitRate: 0.4 },
     sat: {
@@ -29,7 +30,11 @@ export function makeSchool(overrides: Partial<School> = {}): School {
     scoreSending: 'score-choice',
     selfReporting: 'yes',
     deadlines: { ED: ['11-01'], EA: null, eaType: 'not offered', RD: '01-05' },
-    sources: { cds: 'https://example.edu/cds.pdf', policy: [{ url: SRC, appliesTo: 'test' }] },
+    sources: {
+      cds: 'https://example.edu/cds.pdf',
+      policy: [{ url: SRC, appliesTo: 'test' }],
+      location: 'https://example.edu/location',
+    },
     status: { scores: 'official-cds-read', policy: 'official-site-read' },
     verified: false,
     meta: { policyCycle: null, recentChange: null, superscoreQuote: null, scoreSendingQuote: null, notes: null },

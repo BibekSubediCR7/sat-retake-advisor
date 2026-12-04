@@ -23,6 +23,11 @@ export function scoreText(s: ScoreUsed): string {
   return s.basis === 'superscore' ? `${s.total} (superscore)` : String(s.total);
 }
 
+/** "Tallahassee, FL". */
+export function locationText(l: FinderRow['location']): string {
+  return `${l.city}, ${l.state}`;
+}
+
 export function policyShort(r: FinderRow): string {
   return policyText(r.policy);
 }
