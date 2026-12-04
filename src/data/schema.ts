@@ -17,6 +17,15 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'pomona.rw.p50',
   'jhu.total.p75',
   'njit.rw.p25', // 598 from the tutor sheet (2026-12-04); confirm against NJIT's CDS
+  // Printed this way in the 2025-26 CDS (read via Quadfile, 2026-12-04):
+  'colorado-mines.total.p25', // 1115
+  'colorado-mines.total.p75', // 1425
+  'colorado-mines.rw.p25', // 575
+  'colorado-mines.rw.p75', // 725
+  'gonzaga.total.p75', // 1383
+  'chapman.total.p25', // 1255
+  'davidson.rw.p75', // 755
+  'davidson.math.p25', // 695
 ]);
 
 export const testPolicyValue = z.enum([
