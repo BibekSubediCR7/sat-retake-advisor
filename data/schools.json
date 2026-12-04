@@ -5028,5 +5028,1776 @@
         "2026-11-26 CDS C7 'Standardized test scores' = Considered (X)."
       ]
     }
+  },
+  {
+    "id": "st-marys-maryland",
+    "name": "St. Mary's College of Maryland",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": null,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.725
+    },
+    "sat": {
+      "total": {
+        "p25": 1110,
+        "p50": 1240,
+        "p75": 1320
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 700
+      },
+      "math": {
+        "p25": 520,
+        "p50": 590,
+        "p75": 630
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.smcm.edu/ir/data/cds/"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.collegedata.fyi/schools/st-marys-college-of-maryland/2025-26",
+      "policy": [
+        {
+          "url": "https://www.smcm.edu/ir/data/cds/",
+          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+        }
+      ],
+      "other": [
+        "https://www.smcm.edu/ir/data/cds/",
+        "https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "needs-official-check"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional; scores are considered if submitted.",
+        "Scholarship (tutor sheet): Merit scholarships ($2,000-$6,000/yr for Maryland/DC residents; $6,000-$18,000/yr for non-residents): recipients typically rank in the top 20% of their class, present a cumulative unweighted GPA over 3.0, and achieve a combined SAT® score of 1100 or higher. SMCM describes these as typical recipient credentials, not a hard cutoff. Source: https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/"
+      ]
+    }
+  },
+  {
+    "id": "umbc",
+    "name": "University of Maryland, Baltimore County (UMBC)",
+    "category": "national-university",
+    "usNewsRank2027": null,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.74
+    },
+    "sat": {
+      "total": {
+        "p25": 1250,
+        "p50": 1320,
+        "p75": 1400
+      },
+      "rw": {
+        "p25": 620,
+        "p50": 660,
+        "p75": 710
+      },
+      "math": {
+        "p25": 610,
+        "p50": 660,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://catalog.umbc.edu/content.php?catoid=33&navoid=2243"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://irads.umbc.edu/common-data-set-cds/",
+      "policy": [
+        {
+          "url": "https://catalog.umbc.edu/content.php?catoid=33&navoid=2243",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://umbc.box.com/shared/static/zh0iavb1yvvxd9na0oh8ly2u1ygljgrk.pdf",
+        "https://scholarships.umbc.edu/freshmen/"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027 (CDS C8).",
+        "Tutor sheet: rolling admission.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "loyola-maryland",
+    "name": "Loyola University Maryland",
+    "category": "regional-university",
+    "usNewsRank2027": null,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.699
+    },
+    "sat": {
+      "total": {
+        "p25": 1250,
+        "p50": 1310,
+        "p75": 1370
+      },
+      "rw": {
+        "p25": 640,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 600,
+        "p50": 640,
+        "p75": 670
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://catalogue.loyola.edu/content.php?catoid=35&navoid=1248"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-15"
+      ],
+      "EA": "11-15",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://loyola.edu/_media/department/institutional-research/documents/cds/CDS_2025-2026-PDF_FINAL_20260408.pdf",
+      "policy": [
+        {
+          "url": "https://catalogue.loyola.edu/content.php?catoid=35&navoid=1248",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.commonapp.org/explore/loyola-university-maryland/"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional since 2009; scores optional for admission and scholarships (home-school students excepted). Students who do not submit scores must submit an additional recommendation or essay."
+      ]
+    }
+  },
+  {
+    "id": "american",
+    "name": "American University",
+    "category": "national-university",
+    "usNewsRank2027": 95,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.656
+    },
+    "sat": {
+      "total": {
+        "p25": 1320,
+        "p50": 1380,
+        "p75": 1440
+      },
+      "rw": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 680,
+        "p50": 710,
+        "p75": 740
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.american.edu/admissions/first-year/index.cfm"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.american.edu/provost/oira/common-data-set.cfm",
+      "policy": [
+        {
+          "url": "https://www.american.edu/admissions/first-year/index.cfm",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www-cdn.american.edu/admissions/first-year/checklist.cfm",
+        "https://admitstack.com/colleges/american-university"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional; applicants choose whether to submit SAT® or ACT scores, with no disadvantage for merit awards or special academic programs if they do not."
+      ]
+    }
+  },
+  {
+    "id": "william-and-mary",
+    "name": "William & Mary",
+    "category": "national-university",
+    "usNewsRank2027": 52,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.37
+    },
+    "sat": {
+      "total": {
+        "p25": 1390,
+        "p50": 1450,
+        "p75": 1520
+      },
+      "rw": {
+        "p25": 710,
+        "p50": 740,
+        "p75": 760
+      },
+      "math": {
+        "p25": 680,
+        "p50": 710,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/first-year-applicants/application-checklist/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": null,
+      "eaType": null,
+      "RD": "01-05"
+    },
+    "sources": {
+      "cds": "https://www.wm.edu/offices/it/services/ir/university_data/cds/",
+      "policy": [
+        {
+          "url": "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/first-year-applicants/application-checklist/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://collegenumbers.com/school/college-of-william-and-mary",
+        "https://joinclarityprep.com/how-to-get-into/william-and-mary"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional; freshman applicants may choose to submit SAT® and/or ACT for consideration."
+      ]
+    }
+  },
+  {
+    "id": "delaware",
+    "name": "University of Delaware",
+    "category": "national-university",
+    "usNewsRank2027": 85,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.726
+    },
+    "sat": {
+      "total": {
+        "p25": 1240,
+        "p50": 1310,
+        "p75": 1390
+      },
+      "rw": null,
+      "math": null
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/freshman-admissions/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://ire.udel.edu/common-data-set/",
+      "policy": [
+        {
+          "url": "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/freshman-admissions/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://admitstack.com/colleges/university-of-delaware",
+        "https://www.esslo.org/colleges/university-of-delaware"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional; all students applying may choose whether or not to submit SAT® or ACT scores, and not submitting does not negatively affect the decision or merit/Honors consideration.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "richmond",
+    "name": "University of Richmond",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 21,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.222
+    },
+    "sat": {
+      "total": {
+        "p25": 1420,
+        "p50": 1440,
+        "p75": 1490
+      },
+      "rw": {
+        "p25": 700,
+        "p50": 720,
+        "p75": 750
+      },
+      "math": {
+        "p25": 700,
+        "p50": 720,
+        "p75": 770
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admission.richmond.edu/process/materials/index.html"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-01"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": "https://ifx.richmond.edu/research/common-data.html",
+      "policy": [
+        {
+          "url": "https://admission.richmond.edu/process/materials/index.html",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://admission.richmond.edu//process/materials/test-optional.html",
+        "https://admitstack.com/colleges/university-of-richmond"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for first-year students entering in 2027; policy is evaluated yearly. Non-traditional / home-schooled / online-school students are required to submit SAT® or ACT scores."
+      ]
+    }
+  },
+  {
+    "id": "virginia-tech",
+    "name": "Virginia Tech",
+    "category": "national-university",
+    "usNewsRank2027": 52,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.546
+    },
+    "sat": {
+      "total": null,
+      "rw": {
+        "p25": 640,
+        "p50": 680,
+        "p75": 720
+      },
+      "math": {
+        "p25": 640,
+        "p50": 690,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.vt.edu/content/vt_edu/en/admissions/frequently-asked-questions/test-optional.html"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-15",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://aie.vt.edu/analytics-and-ai/common-data-set.html",
+      "policy": [
+        {
+          "url": "https://www.vt.edu/content/vt_edu/en/admissions/frequently-asked-questions/test-optional.html",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://catalog.vt.edu/undergraduate/admissions-information/",
+        "https://www.collegefactcheck.com/schools/virginia-tech?from=%2Fschools"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for first-year applicants entering through Fall 2028, which includes Fall 2027.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "bucknell",
+    "name": "Bucknell University",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 29,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.322
+    },
+    "sat": {
+      "total": {
+        "p25": 1170,
+        "p50": 1270,
+        "p75": 1360
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 690
+      },
+      "math": {
+        "p25": 570,
+        "p50": 630,
+        "p75": 680
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.bucknell.edu/admissions-aid/admissions-dates-deadlines"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-10"
+      ],
+      "EA": null,
+      "eaType": null,
+      "RD": "01-10"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://www.bucknell.edu/admissions-aid/admissions-dates-deadlines",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://opencollegedata.org/colleges/bucknell-university/",
+        "https://nextgenadmit.com/bucknell-university-admission-statistics/"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional pilot; SAT®/ACT not required for admission. Enrolled students who took a test must submit official scores (for research, not to change the admission decision)."
+      ]
+    }
+  },
+  {
+    "id": "drexel",
+    "name": "Drexel University",
+    "category": "national-university",
+    "usNewsRank2027": 80,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.699
+    },
+    "sat": {
+      "total": {
+        "p25": 1260,
+        "p50": 1350,
+        "p75": 1430
+      },
+      "rw": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 630,
+        "p50": 680,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/standardized-tests"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-15"
+      ],
+      "EA": "11-15",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": null,
+      "policy": [
+        {
+          "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/standardized-tests",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.esslo.org/colleges/drexel",
+        "https://admitstack.com/colleges/drexel-university"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: No Harm Test-Optional for fall entry; scores required only for the BA/BS+MD Early Assurance Program. Scores are used only if they strengthen the application."
+      ]
+    }
+  },
+  {
+    "id": "lafayette",
+    "name": "Lafayette College",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 30,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.312
+    },
+    "sat": {
+      "total": {
+        "p25": 1360,
+        "p50": 1420,
+        "p75": 1490
+      },
+      "rw": {
+        "p25": 680,
+        "p50": 720,
+        "p75": 740
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.lafayette.edu/apply/?utm_source=hp-button&utm_medium=website&utm_id=homepage-apply"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-15",
+        "01-15"
+      ],
+      "EA": null,
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://api.collegedata.fyi/storage/v1/object/public/sources/lafayette-college/2025-26/9515acef3fa8bbff2688df0cbb2ad0f5096e10209b2201e42efa49aad8ad2698.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.lafayette.edu/apply/?utm_source=hp-button&utm_medium=website&utm_id=homepage-apply",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/05/SCDS2025-2026.pdf",
+        "https://www.esslo.org/colleges/lafayette"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for students enrolling fall 2027 and fall 2028; self-reported scores accepted, official scores required on enrollment if submitted."
+      ]
+    }
+  },
+  {
+    "id": "njit",
+    "name": "New Jersey Institute of Technology (NJIT)",
+    "category": "national-university",
+    "usNewsRank2027": 85,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.674
+    },
+    "sat": {
+      "total": {
+        "p25": 1220,
+        "p50": 1320,
+        "p75": 1430
+      },
+      "rw": {
+        "p25": 598,
+        "p50": null,
+        "p75": 710
+      },
+      "math": {
+        "p25": 620,
+        "p50": null,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.njit.edu/admissions"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-15",
+      "eaType": null,
+      "RD": "03-01"
+    },
+    "sources": {
+      "cds": "http://www.njit.edu/oie/external-surveys",
+      "policy": [
+        {
+          "url": "https://www.njit.edu/admissions",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.esslo.org/colleges/njit",
+        "https://www.westchesterprep.com/college-lookup/schools/new-jersey-institute-of-technology"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for general first-year admission for Spring/Fall 2027; SAT®/ACT required for Albert Dorman Honors College and accelerated programs, and scores may be relevant to some endowed scholarships.",
+        "Tutor sheet: rolling admission.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "penn-state",
+    "name": "Penn State University Park",
+    "category": "national-university",
+    "usNewsRank2027": 55,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.553
+    },
+    "sat": {
+      "total": {
+        "p25": 1280,
+        "p50": 1340,
+        "p75": 1410
+      },
+      "rw": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 720
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.psu.edu/admission/undergraduate/how-to-apply?brid=8Hjlo-4jTlbdmAAm8GeNiQ"
+      }
+    ],
+    "superscore": "no",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": null
+    },
+    "sources": {
+      "cds": "https://opair.psu.edu/institutional-research/projects/cds/",
+      "policy": [
+        {
+          "url": "https://www.psu.edu/admission/undergraduate/how-to-apply?brid=8Hjlo-4jTlbdmAAm8GeNiQ",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.collegedata.fyi/schools/penn-state/2025-26",
+        "https://www.esslo.org/colleges/penn-state"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Spring, Summer and Fall first-year applicants; SAT®/ACT required only for the Accelerated Premedical-Medical Program.",
+        "Tutor sheet: rolling admission.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "pitt",
+    "name": "University of Pittsburgh",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.594
+    },
+    "sat": {
+      "total": null,
+      "rw": {
+        "p25": 650,
+        "p50": 690,
+        "p75": 720
+      },
+      "math": {
+        "p25": 630,
+        "p50": 680,
+        "p75": 730
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.pitt.edu/first-year-student/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": null,
+      "eaType": null,
+      "RD": null
+    },
+    "sources": {
+      "cds": "https://www.ir.pitt.edu/sites/default/files/2026-09/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.pitt.edu/first-year-student/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://www.esslo.org/colleges/pittsburgh"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional through Fall 2028 (Pittsburgh campus); scores considered if submitted.",
+        "Tutor sheet: rolling admission.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "colgate",
+    "name": "Colgate University",
+    "category": "liberal-arts-college",
+    "usNewsRank2027": 22,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.175
+    },
+    "sat": {
+      "total": {
+        "p25": 1450,
+        "p50": 1480,
+        "p75": 1510
+      },
+      "rw": {
+        "p25": 720,
+        "p50": 740,
+        "p75": 760
+      },
+      "math": {
+        "p25": 710,
+        "p50": 740,
+        "p75": 770
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.colgate.edu/admission-aid/apply/early-decision"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": null,
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.colgate.edu/about/offices-centers-institutes/office-institutional-analysis/common-data-set",
+      "policy": [
+        {
+          "url": "https://www.colgate.edu/admission-aid/apply/early-decision",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional."
+      ]
+    }
+  },
+  {
+    "id": "fordham",
+    "name": "Fordham University",
+    "category": "national-university",
+    "usNewsRank2027": 85,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.593
+    },
+    "sat": {
+      "total": {
+        "p25": 1340,
+        "p50": 1400,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 660,
+        "p50": 700,
+        "p75": 730
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 750
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2024-25",
+    "entryTerm": "Fall 2024",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://test.fordham.edu/undergraduate-admission/apply/how-to-apply/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-03"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-03"
+    },
+    "sources": {
+      "cds": "https://www.fordham.edu/about/leadership-and-administration/administrative-offices/office-of-the-provost/provost-office-units/institutional-research-and-assessment/consumer-information/common-data-set/",
+      "policy": [
+        {
+          "url": "https://test.fordham.edu/undergraduate-admission/apply/how-to-apply/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027."
+      ]
+    }
+  },
+  {
+    "id": "binghamton",
+    "name": "Binghamton University (SUNY)",
+    "category": "national-university",
+    "usNewsRank2027": 73,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.373
+    },
+    "sat": {
+      "total": {
+        "p25": 1320,
+        "p50": 1410,
+        "p75": 1480
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 700,
+        "p75": 740
+      },
+      "math": {
+        "p25": 660,
+        "p50": 710,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.binghamton.edu/admissions/undergraduate/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.binghamton.edu/offices/oir/institutional-data/common-data-set.html",
+      "policy": [
+        {
+          "url": "https://www.binghamton.edu/admissions/undergraduate/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027; some joint early assurance programs require scores.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "stony-brook",
+    "name": "Stony Brook University (SUNY)",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.482
+    },
+    "sat": {
+      "total": {
+        "p25": 1350,
+        "p50": 1410,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 690,
+        "p75": 730
+      },
+      "math": {
+        "p25": 680,
+        "p50": 720,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.stonybrook.edu/undergraduate-admissions/first-year/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.stonybrook.edu/irpe/factbook/common-data-set.html",
+      "policy": [
+        {
+          "url": "https://www.stonybrook.edu/undergraduate-admissions/first-year/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027; scores required only for the Scholars for Medicine and Scholars for Dental Medicine programs.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "syracuse",
+    "name": "Syracuse University",
+    "category": "national-university",
+    "usNewsRank2027": 72,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.488
+    },
+    "sat": {
+      "total": {
+        "p25": 1300,
+        "p50": 1350,
+        "p75": 1410
+      },
+      "rw": {
+        "p25": 650,
+        "p50": 690,
+        "p75": 720
+      },
+      "math": {
+        "p25": 640,
+        "p50": 670,
+        "p75": 710
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.syracuse.edu/admissions-aid/application-process/undergraduate/first-year/requirements/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-05"
+      ],
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-05"
+    },
+    "sources": {
+      "cds": "https://data.syracuse.edu/university-reporting-and-statistics",
+      "policy": [
+        {
+          "url": "https://www.syracuse.edu/admissions-aid/application-process/undergraduate/first-year/requirements/",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027 and Spring 2028."
+      ]
+    }
+  },
+  {
+    "id": "clemson",
+    "name": "Clemson University",
+    "category": "national-university",
+    "usNewsRank2027": 80,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.424
+    },
+    "sat": {
+      "total": {
+        "p25": 1250,
+        "p50": 1330,
+        "p75": 1400
+      },
+      "rw": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 620,
+        "p50": 660,
+        "p75": 700
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://open.clemson.edu/cds/18"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "10-15",
+      "eaType": null,
+      "RD": "01-01"
+    },
+    "sources": {
+      "cds": "https://open.clemson.edu/cds/18",
+      "policy": [
+        {
+          "url": "https://open.clemson.edu/cds/18",
+          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "needs-official-check"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional for Fall 2027; scores not required, and considered if submitted.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "purdue",
+    "name": "Purdue University",
+    "category": "national-university",
+    "usNewsRank2027": 55,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.434
+    },
+    "sat": {
+      "total": {
+        "p25": 1220,
+        "p50": 1360,
+        "p75": 1470
+      },
+      "rw": {
+        "p25": 610,
+        "p50": 670,
+        "p75": 730
+      },
+      "math": {
+        "p25": 600,
+        "p50": 680,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://www.purdue.edu/idata/products-services/common-data-set/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "11-01",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://www.purdue.edu/idata/products-services/common-data-set/",
+      "policy": [
+        {
+          "url": "https://www.purdue.edu/idata/products-services/common-data-set/",
+          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "needs-official-check"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: CDS C8 lists SAT®/ACT as required to be considered for admission for Fall 2027; admissions says Purdue 'expects' SAT®/ACT/CLT scores and an application without one is allowed only in exceptional cases. 98.3% of admitted students in 2026 provided a score.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
+  },
+  {
+    "id": "tulane",
+    "name": "Tulane University",
+    "category": "national-university",
+    "usNewsRank2027": 59,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.145
+    },
+    "sat": {
+      "total": {
+        "p25": 1430,
+        "p50": 1460,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 710,
+        "p50": 730,
+        "p75": 750
+      },
+      "math": {
+        "p25": 710,
+        "p50": 730,
+        "p75": 760
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admission.tulane.edu/apply/deadlines-forms"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [
+        "11-01",
+        "01-15"
+      ],
+      "EA": "11-10",
+      "eaType": null,
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://oair.tulane.edu/common-data-set",
+      "policy": [
+        {
+          "url": "https://admission.tulane.edu/apply/deadlines-forms",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ],
+      "other": [
+        "https://admission.tulane.edu/tuition-aid/merit-scholarships"
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional through Fall 2027; Tulane encourages submitting SAT® scores above 1300 / ACT above 28."
+      ]
+    }
+  },
+  {
+    "id": "south-carolina",
+    "name": "University of South Carolina",
+    "category": "national-university",
+    "usNewsRank2027": null,
+    "admissions": {
+      "applied": null,
+      "admitted": null,
+      "admitRate": 0.565
+    },
+    "sat": {
+      "total": {
+        "p25": 1200,
+        "p50": 1280,
+        "p75": 1360
+      },
+      "rw": {
+        "p25": 610,
+        "p50": 650,
+        "p75": 690
+      },
+      "math": {
+        "p25": 580,
+        "p50": 630,
+        "p75": 680
+      }
+    },
+    "pctSubmittingSAT": null,
+    "testImportance": "important",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/documents/2026-2027_application_guide.pdf"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": null,
+      "EA": "10-15",
+      "eaType": null,
+      "RD": "12-01"
+    },
+    "sources": {
+      "cds": "http://oiraa.dw.sc.edu/cds/",
+      "policy": [
+        {
+          "url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/documents/2026-2027_application_guide.pdf",
+          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+        }
+      ]
+    },
+    "status": {
+      "scores": "tutor-sheet",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
+        "Tutor sheet policy note: Test-optional through spring, summer, and fall 2027 terms, for admission, Honors College, and admissions-office merit scholarships.",
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+      ]
+    }
   }
 ]

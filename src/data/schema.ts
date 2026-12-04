@@ -16,6 +16,7 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'georgetown.total.p25',
   'pomona.rw.p50',
   'jhu.total.p75',
+  'njit.rw.p25', // 598 from the tutor sheet (2026-12-04); confirm against NJIT's CDS
 ]);
 
 export const testPolicyValue = z.enum([
@@ -59,8 +60,9 @@ const testPolicyEntry = z.object({
 export const schoolSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string().min(1),
-  category: z.enum(['national-university', 'liberal-arts-college']),
-  usNewsRank2027: z.number().int().positive(),
+  category: z.enum(['national-university', 'liberal-arts-college', 'regional-university']),
+  /** Rank in its US News 2027 list (category). null = not looked up yet; never guessed. */
+  usNewsRank2027: z.number().int().positive().nullable(),
   admissions: z.object({
     applied: z.number().int().nonnegative().nullable(),
     admitted: z.number().int().nonnegative().nullable(),
@@ -89,9 +91,12 @@ export const schoolSchema = z.object({
   sources: z.object({
     cds: httpsUrl.nullable(),
     policy: z.array(z.object({ url: httpsUrl, appliesTo: z.string() })).min(1),
+    /** Further sources the values came from (e.g. the tutor sheet's "Other sources"). */
+    other: z.array(httpsUrl).optional(),
   }),
   status: z.object({
-    scores: z.enum(['official-cds-read', 'needs-official-check']),
+    /** tutor-sheet = imported from a tutor's spreadsheet (2026-12-04), to re-check against the official CDS later. */
+    scores: z.enum(['official-cds-read', 'tutor-sheet', 'needs-official-check']),
     policy: z.enum(['official-site-read', 'needs-official-check']),
   }),
   verified: z.boolean(),
@@ -172,8 +177,8 @@ export function checkSchools(input: unknown): { errors: DataIssue[]; warnings: D
     if ((hasAnyScore(s) || anyAdmissions) && s.dataYear === null) {
       errors.push({ where: at('dataYear'), message: 'required when any score or admissions value is present' });
     }
-    if (hasAnyScore(s) && s.sources.cds === null) {
-      errors.push({ where: at('sources.cds'), message: 'required when any score is present' });
+    if (hasAnyScore(s) && s.sources.cds === null && !s.sources.other?.length) {
+      errors.push({ where: at('sources.cds'), message: 'required (or sources.other) when any score is present' });
     }
 
     for (const k of ['total', 'rw', 'math'] as const) {
@@ -217,7 +222,10 @@ export function checkSchools(input: unknown): { errors: DataIssue[]; warnings: D
       }
     });
 
-    for (const u of new Set([s.sources.cds, ...s.sources.policy.map((p) => p.url)])) {
+    if (s.status.scores === 'tutor-sheet') {
+      warnings.push({ where: at('status.scores'), message: 'from the tutor sheet; re-check against the official CDS' });
+    }
+    for (const u of new Set([s.sources.cds, ...s.sources.policy.map((p) => p.url), ...(s.sources.other ?? [])])) {
       if (u?.startsWith('http://')) warnings.push({ where: at('sources'), message: `insecure URL kept as recorded: ${u}` });
     }
 
