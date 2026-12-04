@@ -3,7 +3,7 @@ import { X } from 'lucide-react';
 import type { AppSchool } from '../../data/schema';
 import { MAX_SCHOOLS } from '../../logic';
 import { fieldControl, monoLabel } from '../parts/styles';
-import { matchesSchool } from './schoolSearch';
+import { matchesSchool, matchRank } from './schoolSearch';
 
 interface SchoolPickerProps {
   schools: readonly AppSchool[];
@@ -27,7 +27,13 @@ export function SchoolPicker({ schools, selected, onChange, error }: SchoolPicke
   const full = selected.length >= MAX_SCHOOLS;
   const byId = useMemo(() => new Map(schools.map((s) => [s.id, s])), [schools]);
   const options = useMemo(
-    () => schools.filter((s) => !selected.includes(s.id) && matchesSchool(query, s)),
+    () =>
+      schools
+        .filter((s) => !selected.includes(s.id) && matchesSchool(query, s))
+        // Stable sort: equal ranks keep the data order.
+        .map((s, i) => ({ s, i, rank: matchRank(query, s) }))
+        .sort((a, b) => a.rank - b.rank || a.i - b.i)
+        .map((x) => x.s),
     [schools, selected, query],
   );
   const expanded = open && !full && options.length > 0;

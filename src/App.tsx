@@ -2,9 +2,18 @@ import { useRef, useState } from 'react';
 import { countCheck, saveSubmission } from './backend';
 import { SAVING_ENABLED, site } from './config/site';
 import { satDates, schoolById, schoolIds, schools } from './data/appData';
-import { buildReport, type Report as ReportData, type Round, type StudentInput } from './logic';
+import {
+  buildReport,
+  findSchools,
+  MAX_SCHOOLS,
+  type FinderResult,
+  type Report as ReportData,
+  type Round,
+  type StudentInput,
+} from './logic';
 import { About, DISCLAIMER } from './ui/About';
 import { CandidateForm } from './ui/form/CandidateForm';
+import { SchoolFinder } from './ui/finder/SchoolFinder';
 import { monoLabel } from './ui/parts/styles';
 import { Report } from './ui/report/Report';
 import { ReportErrorDialog } from './ui/ReportErrorDialog';
@@ -35,6 +44,9 @@ export default function App() {
   const [errorSchool, setErrorSchool] = useState<string | null>(null);
   // Picked with the ED / EA / RD switch in the report; kept when the form is submitted again.
   const [round, setRound] = useState<Round>('RD');
+  // Kept here (not in the form) so the school finder can add to the list.
+  const [chosenIds, setChosenIds] = useState<string[]>([]);
+  const [finder, setFinder] = useState<FinderResult | null>(null);
   const today = useRef(todayLocal()).current;
 
   const evaluate = (input: StudentInput) => ({ input, report: buildReport(input, schools, satDates.dates, today) });
@@ -53,6 +65,16 @@ export default function App() {
       saveSubmission(input).catch(() => {});
       countCheck().catch(() => {});
     }
+  }
+
+  function onFind(input: Parameters<typeof findSchools>[0]) {
+    // Runs in the browser only: nothing is saved or counted.
+    setFinder(findSchools(input, schools));
+    requestAnimationFrame(() => scrollAndFocus('finder-heading'));
+  }
+
+  function addSchool(id: string) {
+    setChosenIds((ids) => (ids.includes(id) || ids.length >= MAX_SCHOOLS ? ids : [...ids, id]));
   }
 
   return (
@@ -86,9 +108,13 @@ export default function App() {
             today={today}
             round={round}
             onSubmit={onSubmit}
+            schoolIds={chosenIds}
+            onSchoolIdsChange={setChosenIds}
+            onFind={onFind}
           />
         </div>
         <div className="min-w-0 space-y-8">
+          {finder && <SchoolFinder result={finder} selected={chosenIds} onAdd={addSchool} />}
           {result ? (
             <Report
               report={result.report}

@@ -33,7 +33,9 @@ A free tool for students applying to US universities. Enter your SAT scores and 
 | **Test policy** | Required, optional or not considered for your entry year, for domestic and international applicants |
 | **Deadlines and test dates** | ED, EA and RD deadlines for the current cycle, and which official SAT dates still get your scores there in time |
 
-The report also has a summary of the whole list, a test calendar, and a **Save as PDF** option that can print the student's name on the report without sending or storing it.
+The report also has a summary of the whole list, an Early Decision / Early Action / Regular Decision switch, a test calendar, and print options (one school or all of them) that can print the student's name on the report without sending or storing it.
+
+Not sure where to apply? **Find schools for my score** lists every school in the tool where your score is at or above the 25th percentile, grouped into safety, target and reach, with filters for national universities and liberal arts colleges. Schools you're below, that don't consider the SAT, or that publish no total range are listed separately. One click adds a school to your list.
 
 <table>
 <tr>
