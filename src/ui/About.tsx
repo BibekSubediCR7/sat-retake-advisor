@@ -1,12 +1,32 @@
-import { HeartHandshake } from 'lucide-react';
+import { HeartHandshake, Mail } from 'lucide-react';
 import { SAVING_ENABLED, site } from '../config/site';
 import { ExternalLink } from './parts/ExternalLink';
 import { Tutors } from './Tutors';
 import { Section } from './parts/Section';
-import { monoLabel, secondaryButton } from './parts/styles';
+import { linkButton, monoLabel, secondaryButton } from './parts/styles';
 
 export const DISCLAIMER =
   'Not affiliated with or endorsed by College Board or any university. SAT is a trademark of College Board.';
+
+/**
+ * The address is put together only when someone clicks, so it never sits in the page as text or as a
+ * mailto: link that simple scrapers can read.
+ */
+function ContactEmail({ email }: { email: string | null }) {
+  if (!email) return <>email coming soon</>;
+  const [user, domain] = email.split('@');
+  return (
+    <button
+      type="button"
+      className={linkButton}
+      onClick={() => {
+        window.location.href = `mailto:${user}@${domain}`;
+      }}
+    >
+      <Mail size={14} className="mr-1.5" aria-hidden="true" /> Email {site.creatorName}
+    </button>
+  );
+}
 
 /** "V. About" (FR-14). Links come from src/config/site.ts; unset ones say "link coming soon". */
 export function About() {
@@ -15,7 +35,7 @@ export function About() {
       <div className="space-y-5 text-base leading-relaxed text-ink-soft">
         <div>
           <p className="font-scoreSerif text-lg font-bold text-ink">{site.creatorName}</p>
-          <p className="italic">Moderator of the {site.groupName} group</p>
+          <p className="italic">Creator of SAT Retake Advisor</p>
         </div>
         <p>
           &ldquo;Should I retake the SAT?&rdquo; is one of the questions asked most often in our group, along with
@@ -77,6 +97,11 @@ export function About() {
             These labels are based on score ranges only. They are not a chance of admission. Essays, grades, activities
             and recommendations matter too.
           </p>
+          <p className="mt-2">
+            At test-optional schools, the published ranges include only students who sent scores. Students admitted
+            without scores aren&rsquo;t counted, so the whole admitted class may have scored lower than the range
+            suggests.
+          </p>
         </div>
         <div>
           <h3 className={`${monoLabel} text-ink`}>Where the data comes from</h3>
@@ -84,8 +109,9 @@ export function About() {
             <li>
               <strong className="text-ink">SAT ranges, admit rates and how much test scores count:</strong> each
               school&rsquo;s latest Common Data Set (sections C1, C7 and C9), the standard report schools publish
-              themselves. The year is shown on each
-              school.
+              themselves. The year is shown on each school. For some schools added in December 2026 the numbers come
+              from a tutor&rsquo;s compiled sheet or a public archive of Common Data Sets; they are being checked
+              against the school&rsquo;s own file, and each card links its source.
             </li>
             <li>
               <strong className="text-ink">Deadlines, test policy, superscoring and score sending:</strong> the
@@ -97,7 +123,7 @@ export function About() {
             </li>
             <li>Every number shows its source link and data year, so you can check it yourself.</li>
             <li>
-              Nothing is copied from other websites or guessed. If a school doesn&rsquo;t publish a value, the site says
+              Nothing is guessed. If a school doesn&rsquo;t publish a value, the site says
               &ldquo;Not published&rdquo; or &ldquo;Data not yet verified&rdquo;. If it publishes no median, the
               midpoint of its 25th and 75th percentiles is shown, marked &ldquo;estimated&rdquo;.
             </li>
@@ -123,7 +149,7 @@ export function About() {
               <ExternalLink href={site.githubUrl}>GitHub</ExternalLink>
             </li>
             <li>
-              Contact: <span className="text-ink">{site.contactEmail ?? 'email coming soon'}</span>
+              <ContactEmail email={site.contactEmail} />
             </li>
           </ul>
         </div>

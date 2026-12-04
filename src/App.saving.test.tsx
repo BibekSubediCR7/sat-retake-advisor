@@ -24,14 +24,12 @@ const form = () => within(document.querySelector<HTMLElement>('#candidate form')
 
 async function fillAndSubmit(user: User) {
   const f = form();
-  await user.type(f.getByLabelText('Total'), '1450');
   await user.type(f.getByLabelText('R&W'), '700');
   await user.type(f.getAllByLabelText('Math')[0]!, '750');
-  await user.selectOptions(f.getByLabelText('Current grade'), '11');
-  await user.selectOptions(f.getByLabelText('Entry year'), '2028');
+  await user.selectOptions(f.getByLabelText('Times you have taken the SAT'), '2');
+  await user.selectOptions(f.getByLabelText('Start college in'), '2028');
   await user.selectOptions(f.getByLabelText('Applicant type'), 'international');
   await user.selectOptions(f.getByLabelText('Country'), 'NP');
-  await user.selectOptions(f.getByLabelText('Application round'), 'RD');
   await user.type(f.getByRole('combobox', { name: /Schools/ }), 'mit');
   await user.keyboard('{Enter}');
   await user.click(screen.getByRole('button', { name: 'Check my scores' }));
@@ -91,7 +89,7 @@ describe('App with saving on', () => {
     await fillAndSubmit(user);
     await user.type(screen.getByLabelText('Name to print on the report (optional)'), 'Sita Sharma');
     expect(screen.getByText('Score report for Sita Sharma')).toBeTruthy();
-    await user.click(screen.getByRole('button', { name: /Save as PDF/ }));
+    await user.click(screen.getByRole('button', { name: /Print or save all schools/ }));
     expect(print).toHaveBeenCalledTimes(1);
     expect(document.title).toMatch(/^SAT report - Sita Sharma - \d{4}-\d{2}-\d{2}$/);
     window.dispatchEvent(new Event('afterprint'));

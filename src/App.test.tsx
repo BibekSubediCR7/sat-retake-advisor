@@ -13,14 +13,12 @@ function form() {
 
 async function fillValid(user: User, schools: string[] = ['ucla', 'mit', 'georgia tech']) {
   const f = form();
-  await user.type(f.getByLabelText('Total'), '1450');
   await user.type(f.getByLabelText('R&W'), '700');
   await user.type(f.getAllByLabelText('Math')[0]!, '750');
-  await user.selectOptions(f.getByLabelText('Current grade'), '11');
-  await user.selectOptions(f.getByLabelText('Entry year'), '2028');
+  await user.selectOptions(f.getByLabelText('Times you have taken the SAT'), '2');
+  await user.selectOptions(f.getByLabelText('Start college in'), '2028');
   await user.selectOptions(f.getByLabelText('Applicant type'), 'international');
   await user.selectOptions(f.getByLabelText('Country'), 'NP');
-  await user.selectOptions(f.getByLabelText('Application round'), 'RD');
   const search = f.getByRole('combobox', { name: /Schools/ });
   for (const q of schools) {
     await user.type(search, q);
@@ -51,28 +49,40 @@ describe('footer', () => {
 });
 
 describe('App', () => {
-  it('shows inline errors and focuses the first invalid field', async () => {
+  it('lists every error at the top, focuses the list, and each item jumps to its field', async () => {
     const user = userEvent.setup();
     render(<App />);
     await user.click(screen.getByRole('button', { name: 'Check my scores' }));
     await new Promise((r) => requestAnimationFrame(r));
-    expect(screen.getByText('Enter your Total score.')).toBeTruthy();
-    expect(screen.getByRole('alert').textContent).toMatch(/fix the 9 fields/);
-    expect(document.activeElement).toBe(form().getByLabelText('Total'));
-    expect(form().getByLabelText('Total').getAttribute('aria-invalid')).toBe('true');
+    const list = screen.getByRole('alert');
+    expect(list.textContent).toMatch(/Please fix these 6 things/);
+    expect(document.activeElement).toBe(list);
+    expect(within(list).getAllByRole('button').map((b) => b.textContent)).toEqual([
+      'Best sitting, R&W: Enter your Reading and Writing score.',
+      'Best sitting, Math: Enter your Math score.',
+      'Times taken: Choose how many times you have taken the SAT.',
+      'Start college: Choose when you will start college.',
+      'Applicant type: Choose domestic or international.',
+      'Schools: Choose at least one school.',
+    ]);
+    await user.click(within(list).getAllByRole('button')[1]!);
+    expect(document.activeElement).toBe(form().getAllByLabelText('Math')[0]);
+    expect(form().getAllByLabelText('Math')[0]!.getAttribute('aria-invalid')).toBe('true');
   });
 
-  it('checks that the total equals R&W + Math and clears the error when edited', async () => {
+  it('works the total out from the two sections and asks the country only of international applicants', async () => {
     const user = userEvent.setup();
     render(<App />);
-    await fillValid(user);
-    const total = form().getByLabelText('Total');
-    await user.clear(total);
-    await user.type(total, '1460');
-    await user.click(screen.getByRole('button', { name: 'Check my scores' }));
-    expect(screen.getByText('Total must equal Reading and Writing + Math (1450).')).toBeTruthy();
-    await user.type(total, '{Backspace}{Backspace}50');
-    expect(screen.queryByText('Total must equal Reading and Writing + Math (1450).')).toBeNull();
+    const f = form();
+    expect(f.queryByLabelText('Total')).toBeNull();
+    await user.type(f.getByLabelText('R&W'), '750');
+    await user.type(f.getAllByLabelText('Math')[0]!, '760');
+    expect(f.getByText('1510')).toBeTruthy();
+    expect(f.queryByLabelText('Country')).toBeNull();
+    await user.selectOptions(f.getByLabelText('Applicant type'), 'international');
+    expect(f.getByLabelText('Country')).toBeTruthy();
+    await user.selectOptions(f.getByLabelText('Applicant type'), 'domestic');
+    expect(f.queryByLabelText('Country')).toBeNull();
   });
 
   it('renders the verdict and cards, most urgent first', async () => {
@@ -115,16 +125,30 @@ describe('App', () => {
     );
   });
 
-  it('adds up to 5 past attempts and removes them', async () => {
+  it('adds up to 5 other test dates, with month and year dropdowns, and removes them', async () => {
     const user = userEvent.setup();
     render(<App />);
-    const add = () => user.click(screen.getByRole('button', { name: /Add a past attempt/ }));
+    const add = () => user.click(screen.getByRole('button', { name: /Add another test date/ }));
     for (let i = 0; i < 5; i++) await add();
-    expect(screen.queryByRole('button', { name: /Add a past attempt/ })).toBeNull();
-    expect(screen.getAllByLabelText('Test month')).toHaveLength(5);
-    await user.click(screen.getByRole('button', { name: 'Remove attempt 2' }));
-    expect(screen.getAllByLabelText('Test month')).toHaveLength(4);
-    expect(screen.getByRole('button', { name: /Add a past attempt/ })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /Add another test date/ })).toBeNull();
+    expect(screen.getAllByLabelText('Month (optional)')).toHaveLength(5);
+    expect(screen.getAllByLabelText('Year (optional)')).toHaveLength(5);
+    await user.click(screen.getByRole('button', { name: 'Remove test date 3' }));
+    expect(screen.getAllByLabelText('Month (optional)')).toHaveLength(4);
+    expect(screen.getByRole('button', { name: /Add another test date/ })).toBeTruthy();
+  });
+
+  it('switches the application round in the report without resubmitting', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await fillValid(user, ['mit']);
+    await user.click(screen.getByRole('button', { name: 'Check my scores' }));
+    const card = () => within(document.querySelector<HTMLElement>('[data-school-card="mit"]')!);
+    expect((screen.getByRole('radio', { name: 'Regular Decision' }) as HTMLInputElement).checked).toBe(true);
+    expect(card().getByText(/Regular Decision/)).toBeTruthy();
+    await user.click(screen.getByRole('radio', { name: 'Early Action' }));
+    expect((screen.getByRole('radio', { name: 'Early Action' }) as HTMLInputElement).checked).toBe(true);
+    expect(card().getAllByText(/Early Action/).length).toBeGreaterThan(0);
   });
 
   it('school search works with the keyboard and stops at 15 schools', async () => {
@@ -157,7 +181,7 @@ describe('App', () => {
     await user.click(screen.getByRole('button', { name: 'Check my scores' }));
     await user.click(screen.getByRole('button', { name: /Edit inputs/ }));
     expect(document.activeElement?.id).toBe('candidate-heading');
-    expect((form().getByLabelText('Total') as HTMLInputElement).value).toBe('1450');
+    expect((form().getByLabelText('R&W') as HTMLInputElement).value).toBe('700');
   });
 
   it('report-an-error dialog validates the source link and stores nothing', async () => {
@@ -188,7 +212,9 @@ describe('App', () => {
     expect(about.getByRole('link', { name: /Donate on Buy Me a Momo/ }).getAttribute('rel')).toBe('noopener noreferrer');
     expect(about.queryByText('(link coming soon)')).toBeNull();
     expect(document.body.textContent).not.toMatch(/patreon/i);
-    expect(about.getByText(site.contactEmail!)).toBeTruthy();
+    // The address is built on click, never printed in the page.
+    expect(about.getByRole('button', { name: /Email Bibek Subedi/ })).toBeTruthy();
+    expect(document.body.innerHTML).not.toContain(site.contactEmail!);
     expect(about.queryByText('Need tutoring help?')).toBeNull(); // no tutors yet
   });
 

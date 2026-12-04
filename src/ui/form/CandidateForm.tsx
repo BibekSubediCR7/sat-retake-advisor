@@ -2,7 +2,14 @@ import { useRef, useState, type FormEvent } from 'react';
 import { Plus } from 'lucide-react';
 import { countries } from '../../data/countries';
 import type { AppSchool } from '../../data/schema';
-import { MAX_PAST_ATTEMPTS, validateInput, type FieldError, type StudentInput } from '../../logic';
+import {
+  MAX_PAST_ATTEMPTS,
+  MAX_SITTINGS,
+  validateInput,
+  type FieldError,
+  type Round,
+  type StudentInput,
+} from '../../logic';
 import { Field } from '../parts/Field';
 import { Section } from '../parts/Section';
 import { fieldControl, linkButton, monoLabel, primaryButton, secondaryButton } from '../parts/styles';
@@ -13,24 +20,12 @@ interface CandidateFormProps {
   schools: readonly AppSchool[];
   knownIds: ReadonlySet<string>;
   today: string;
+  /** The round picked in the report's ED / EA / RD switch (RD until the student changes it). */
+  round: Round;
   onSubmit: (input: StudentInput) => void;
   /** Shown under the submit button (e.g. the anonymous-saving notice in M4). */
   notice?: string | null;
 }
-
-const SCORE_FIELDS = [
-  { key: 'total', label: 'Total', min: 400, max: 1600 },
-  { key: 'rw', label: 'R&W', min: 200, max: 800 },
-  { key: 'math', label: 'Math', min: 200, max: 800 },
-] as const;
-
-const GRADE_OPTIONS = [
-  ['9', '9th grade'],
-  ['10', '10th grade'],
-  ['11', '11th grade'],
-  ['12', '12th grade'],
-  ['gap-year', 'Gap year'],
-] as const;
 
 const ENTRY_OPTIONS = [
   ['2027', 'Fall 2027'],
@@ -38,93 +33,151 @@ const ENTRY_OPTIONS = [
   ['2029', 'Fall 2029 or later'],
 ] as const;
 
-const ROUND_OPTIONS = [
-  ['ED', 'Early Decision (ED)'],
-  ['EA', 'Early Action (EA)'],
-  ['RD', 'Regular Decision (RD)'],
-] as const;
-
 const APPLICANT_OPTIONS = [
   ['domestic', 'Domestic (US citizen or permanent resident)'],
   ['international', 'International'],
 ] as const;
 
-function errorMap(errors: FieldError[]): Map<string, string> {
-  const m = new Map<string, string>();
-  for (const e of errors) if (!m.has(e.field)) m.set(e.field, e.message);
-  return m;
+const SITTING_OPTIONS = Array.from({ length: MAX_SITTINGS }, (_, i) => {
+  const n = i + 1;
+  return [String(n), n === MAX_SITTINGS ? `${n} or more` : n === 1 ? 'Once' : `${n} times`] as const;
+});
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** Readable names for the error list at the top of the form. */
+function fieldName(field: string): string {
+  const m = /^pastAttempts\.(\d+)\.(rw|math|testMonth)$/.exec(field);
+  if (m) {
+    const part = { rw: 'R&W', math: 'Math', testMonth: 'month and year' }[m[2] as 'rw' | 'math' | 'testMonth'];
+    return `Other test date ${Number(m[1]) + 1}, ${part}`;
+  }
+  return (
+    {
+      'latest.rw': 'Best sitting, R&W',
+      'latest.math': 'Best sitting, Math',
+      'latest.total': 'Best sitting',
+      sittings: 'Times taken',
+      pastAttempts: 'Other test dates',
+      entryYear: 'Start college',
+      applicantType: 'Applicant type',
+      country: 'Country',
+      round: 'Application round',
+      schoolIds: 'Schools',
+    }[field] ?? field
+  );
 }
 
-/** "I. Candidate details": scores, past attempts, context and schools (FR-1, FR-2). */
-export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: CandidateFormProps) {
+/** Where a field's error sends the student: the total has no box of its own, so it goes to R&W. */
+const FOCUS_KEY: Record<string, string> = { 'latest.total': 'latest.rw' };
+
+/** "I. Candidate details": scores, other test dates, context and schools (FR-1, FR-2). */
+export function CandidateForm({ schools, knownIds, today, round, onSubmit, notice }: CandidateFormProps) {
   const [form, setForm] = useState<FormState>(emptyForm);
-  const [errors, setErrors] = useState<Map<string, string>>(new Map());
+  const [errors, setErrors] = useState<FieldError[]>([]);
   const nextKey = useRef(1);
   const formRef = useRef<HTMLFormElement>(null);
+  const summaryRef = useRef<HTMLDivElement>(null);
 
-  /** Clears inline errors for a field (and its children) as soon as the student edits it. */
-  const clearErrors = (prefix: string) =>
-    setErrors((m) => {
-      const next = new Map([...m].filter(([k]) => k !== prefix && !k.startsWith(`${prefix}.`)));
-      return next.size === m.size ? m : next;
+  /** Clears errors for a field (and its children) as soon as the student edits it. */
+  const clearErrors = (...prefixes: string[]) =>
+    setErrors((list) => {
+      const next = list.filter((e) => !prefixes.some((p) => e.field === p || e.field.startsWith(`${p}.`)));
+      return next.length === list.length ? list : next;
     });
-  const ERROR_KEY: Partial<Record<keyof FormState, string>> = { total: 'latest.total', rw: 'latest.rw', math: 'latest.math' };
+  const ERROR_KEY: Partial<Record<keyof FormState, string>> = { rw: 'latest.rw', math: 'latest.math' };
   const set = <K extends keyof FormState>(key: K, value: FormState[K]) => {
     setForm((f) => ({ ...f, [key]: value }));
     clearErrors(ERROR_KEY[key] ?? key);
     if (key === 'rw' || key === 'math') clearErrors('latest.total');
+    if (key === 'attempts') clearErrors('sittings');
   };
   const setAttempt = (key: number, patch: Partial<AttemptDraft>) => {
     setForm((f) => ({ ...f, attempts: f.attempts.map((a) => (a.key === key ? { ...a, ...patch } : a)) }));
     const i = form.attempts.findIndex((a) => a.key === key);
-    for (const field of Object.keys(patch)) clearErrors(`pastAttempts.${i}.${field}`);
+    const fields = Object.keys(patch).map((k) => (k === 'month' || k === 'year' ? 'testMonth' : k));
+    clearErrors(...fields.map((k) => `pastAttempts.${i}.${k}`));
   };
-  const err = (field: string) => errors.get(field);
+  const err = (field: string) => errors.find((e) => e.field === field)?.message;
+
+  function focusField(field: string) {
+    const box = formRef.current?.querySelector(`[data-field="${FOCUS_KEY[field] ?? field}"]`);
+    const control = box?.querySelector<HTMLElement>('input, select, button') ?? null;
+    control?.scrollIntoView?.({ block: 'center' });
+    control?.focus({ preventScroll: true });
+  }
 
   function submit(e: FormEvent) {
     e.preventDefault();
-    const input = toStudentInput(form);
+    const input = toStudentInput(form, round);
     const found = validateInput(input, knownIds, today);
-    setErrors(errorMap(found));
+    setErrors(found);
     if (found.length) {
-      // Focus the first invalid control once React has rendered the errors.
+      // Move to the list of problems at the top, once React has rendered it.
       requestAnimationFrame(() => {
-        formRef.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+        summaryRef.current?.scrollIntoView?.({ block: 'start' });
+        summaryRef.current?.focus({ preventScroll: true });
       });
       return;
     }
     onSubmit(input);
   }
 
-  const sum = Number(form.rw) + Number(form.math);
-  const sumHint = form.rw && form.math && Number.isFinite(sum) ? `R&W + Math = ${sum}` : undefined;
+  const rw = Number(form.rw);
+  const math = Number(form.math);
+  const bothSections = form.rw.trim() !== '' && form.math.trim() !== '' && Number.isFinite(rw + math);
+  const thisYear = Number(today.slice(0, 4));
+  const years = Array.from({ length: 5 }, (_, i) => String(thisYear - i));
 
   return (
     <Section id="candidate" numeral="I" title="Candidate details" kicker="Form SRA-1 · Should I retake?">
       <form ref={formRef} onSubmit={submit} noValidate className="space-y-7">
+        {errors.length > 0 && (
+          <div
+            ref={summaryRef}
+            tabIndex={-1}
+            role="alert"
+            aria-labelledby="form-errors-title"
+            className="border-2 border-seal-red bg-paper-light p-4 focus:outline-none focus-visible:outline-3 focus-visible:outline-seal-red"
+          >
+            <p id="form-errors-title" className="font-scoreSerif text-lg font-bold text-seal-red">
+              Please fix {errors.length === 1 ? 'this' : `these ${errors.length} things`} before checking your scores:
+            </p>
+            <ul className="mt-2 space-y-1 pl-0">
+              {errors.map((e) => (
+                <li key={e.field} className="list-none">
+                  <button
+                    type="button"
+                    onClick={() => focusField(e.field)}
+                    className="min-h-[44px] text-left text-base text-ink underline decoration-seal-red underline-offset-4 hover:text-seal-red"
+                  >
+                    <strong>{fieldName(e.field)}:</strong> {e.message}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         <fieldset>
-          <legend className={`${monoLabel} mb-3 text-seal-red`}>Latest SAT scores</legend>
+          <legend className={`${monoLabel} mb-3 text-seal-red`}>Your best SAT sitting</legend>
           <p className="-mt-2 mb-3 text-sm text-ink-muted">
-            Total 400–1600; R&amp;W (Reading and Writing) and Math 200–800 each.
+            The test date with your highest total. Reading and Writing (R&amp;W) and Math are 200–800 each.
           </p>
-          <div className="grid grid-cols-3 gap-3">
-            {SCORE_FIELDS.map((f) => (
-              <Field
-                key={f.key}
-                label={f.label}
-                error={err(`latest.${f.key}`)}
-                {...(f.key === 'total' && sumHint ? { hint: sumHint } : {})}
-              >
+          <div className="grid grid-cols-2 gap-3">
+            {(['rw', 'math'] as const).map((k) => (
+              <Field key={k} name={`latest.${k}`} label={k === 'rw' ? 'R&W' : 'Math'} error={err(`latest.${k}`)}>
                 {({ id, describedBy, invalid }) => (
                   <input
                     id={id}
                     type="number"
                     inputMode="numeric"
-                    min={f.min}
-                    max={f.max}
+                    min={200}
+                    max={800}
                     step={10}
-                    value={form[f.key]}
-                    onChange={(e) => set(f.key, e.target.value)}
+                    placeholder="200–800"
+                    value={form[k]}
+                    onChange={(e) => set(k, e.target.value)}
                     aria-invalid={invalid}
                     aria-describedby={describedBy}
                     className={`${fieldControl} text-lg`}
@@ -133,28 +186,61 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
               </Field>
             ))}
           </div>
+          <p className="mt-3 text-base text-ink-soft" aria-live="polite">
+            Total: <strong className="text-lg text-ink">{bothSections ? rw + math : '—'}</strong>
+            <span className="text-sm text-ink-muted"> (R&amp;W + Math, worked out for you)</span>
+          </p>
+          {err('latest.total') && <p className="mt-1 text-sm font-semibold text-seal-red">{err('latest.total')}</p>}
+          <Field name="sittings" label="Times you have taken the SAT" error={err('sittings')} className="mt-4">
+            {({ id, describedBy, invalid }) => (
+              <select
+                id={id}
+                value={form.sittings}
+                onChange={(e) => set('sittings', e.target.value)}
+                aria-invalid={invalid}
+                aria-describedby={describedBy}
+                className={fieldControl}
+              >
+                <option value="">Choose…</option>
+                {SITTING_OPTIONS.map(([v, l]) => (
+                  <option key={v} value={v}>
+                    {l}
+                  </option>
+                ))}
+              </select>
+            )}
+          </Field>
         </fieldset>
 
-        <fieldset>
-          <legend className={`${monoLabel} mb-3 text-seal-red`}>Past attempts (optional, up to {MAX_PAST_ATTEMPTS})</legend>
+        <fieldset data-field="pastAttempts">
+          <legend className={`${monoLabel} mb-3 text-seal-red`}>Other test dates (optional)</legend>
+          <p className="-mt-2 mb-3 text-sm text-ink-muted">
+            Scored higher in R&amp;W or Math on another date? Add it. Schools that superscore combine your best section
+            scores from different dates.
+          </p>
           {err('pastAttempts') && <p className="mb-2 text-sm font-semibold text-seal-red">{err('pastAttempts')}</p>}
           <ol className="space-y-3">
             {form.attempts.map((a, i) => (
               <li key={a.key} className="border border-dashed border-rule p-3">
                 <div className="flex items-center justify-between">
-                  <p className={`${monoLabel} text-ink-soft`}>Attempt {i + 1}</p>
+                  <p className={`${monoLabel} text-ink-soft`}>Test date {i + 2}</p>
                   <button
                     type="button"
                     className={linkButton}
                     onClick={() => set('attempts', form.attempts.filter((x) => x.key !== a.key))}
-                    aria-label={`Remove attempt ${i + 1}`}
+                    aria-label={`Remove test date ${i + 2}`}
                   >
                     Remove
                   </button>
                 </div>
                 <div className="mt-2 grid grid-cols-2 gap-3">
                   {(['rw', 'math'] as const).map((k) => (
-                    <Field key={k} label={k === 'rw' ? 'R&W' : 'Math'} error={err(`pastAttempts.${i}.${k}`)}>
+                    <Field
+                      key={k}
+                      name={`pastAttempts.${i}.${k}`}
+                      label={k === 'rw' ? 'R&W' : 'Math'}
+                      error={err(`pastAttempts.${i}.${k}`)}
+                    >
                       {({ id, describedBy, invalid }) => (
                         <input
                           id={id}
@@ -173,18 +259,42 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
                       )}
                     </Field>
                   ))}
-                  <Field label="Test month" error={err(`pastAttempts.${i}.testMonth`)} className="col-span-2">
+                  <Field name={`pastAttempts.${i}.testMonth`} label="Month (optional)" error={err(`pastAttempts.${i}.testMonth`)}>
                     {({ id, describedBy, invalid }) => (
-                      <input
+                      <select
                         id={id}
-                        type="month"
-                        max={today.slice(0, 7)}
-                        value={a.testMonth}
-                        onChange={(e) => setAttempt(a.key, { testMonth: e.target.value })}
+                        value={a.month}
+                        onChange={(e) => setAttempt(a.key, { month: e.target.value })}
                         aria-invalid={invalid}
                         aria-describedby={describedBy}
                         className={fieldControl}
-                      />
+                      >
+                        <option value="">Month…</option>
+                        {MONTHS.map((m, j) => (
+                          <option key={m} value={String(j + 1).padStart(2, '0')}>
+                            {m}
+                          </option>
+                        ))}
+                      </select>
+                    )}
+                  </Field>
+                  <Field label="Year (optional)">
+                    {({ id, describedBy }) => (
+                      <select
+                        id={id}
+                        value={a.year}
+                        onChange={(e) => setAttempt(a.key, { year: e.target.value })}
+                        aria-invalid={Boolean(err(`pastAttempts.${i}.testMonth`))}
+                        aria-describedby={describedBy}
+                        className={fieldControl}
+                      >
+                        <option value="">Year…</option>
+                        {years.map((y) => (
+                          <option key={y} value={y}>
+                            {y}
+                          </option>
+                        ))}
+                      </select>
                     )}
                   </Field>
                 </div>
@@ -196,10 +306,10 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
               type="button"
               className={`${secondaryButton} mt-3 w-full border-dashed`}
               onClick={() =>
-                set('attempts', [...form.attempts, { key: nextKey.current++, rw: '', math: '', testMonth: '' }])
+                set('attempts', [...form.attempts, { key: nextKey.current++, rw: '', math: '', month: '', year: '' }])
               }
             >
-              <Plus size={16} aria-hidden="true" /> Add a past attempt
+              <Plus size={16} aria-hidden="true" /> Add another test date
             </button>
           )}
         </fieldset>
@@ -207,26 +317,7 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
         <fieldset>
           <legend className={`${monoLabel} mb-3 text-seal-red`}>About you</legend>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Field label="Current grade" error={err('grade')}>
-              {({ id, describedBy, invalid }) => (
-                <select
-                  id={id}
-                  value={form.grade}
-                  onChange={(e) => set('grade', e.target.value as FormState['grade'])}
-                  aria-invalid={invalid}
-                  aria-describedby={describedBy}
-                  className={fieldControl}
-                >
-                  <option value="">Choose…</option>
-                  {GRADE_OPTIONS.map(([v, l]) => (
-                    <option key={v} value={v}>
-                      {l}
-                    </option>
-                  ))}
-                </select>
-              )}
-            </Field>
-            <Field label="Entry year" error={err('entryYear')}>
+            <Field name="entryYear" label="Start college in" error={err('entryYear')}>
               {({ id, describedBy, invalid }) => (
                 <select
                   id={id}
@@ -245,12 +336,15 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
                 </select>
               )}
             </Field>
-            <Field label="Applicant type" error={err('applicantType')} className="sm:col-span-2">
+            <Field name="applicantType" label="Applicant type" error={err('applicantType')}>
               {({ id, describedBy, invalid }) => (
                 <select
                   id={id}
                   value={form.applicantType}
-                  onChange={(e) => set('applicantType', e.target.value as FormState['applicantType'])}
+                  onChange={(e) => {
+                    set('applicantType', e.target.value as FormState['applicantType']);
+                    clearErrors('country');
+                  }}
                   aria-invalid={invalid}
                   aria-describedby={describedBy}
                   className={fieldControl}
@@ -264,48 +358,31 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
                 </select>
               )}
             </Field>
-            <Field label="Country" error={err('country')}>
-              {({ id, describedBy, invalid }) => (
-                <select
-                  id={id}
-                  value={form.country}
-                  onChange={(e) => set('country', e.target.value)}
-                  aria-invalid={invalid}
-                  aria-describedby={describedBy}
-                  className={fieldControl}
-                >
-                  <option value="">Choose…</option>
-                  {countries.map((c) => (
-                    <option key={c.code} value={c.code}>
-                      {c.name}
-                    </option>
-                  ))}
-                </select>
-              )}
-            </Field>
-            <Field label="Application round" error={err('round')}>
-              {({ id, describedBy, invalid }) => (
-                <select
-                  id={id}
-                  value={form.round}
-                  onChange={(e) => set('round', e.target.value as FormState['round'])}
-                  aria-invalid={invalid}
-                  aria-describedby={describedBy}
-                  className={fieldControl}
-                >
-                  <option value="">Choose…</option>
-                  {ROUND_OPTIONS.map(([v, l]) => (
-                    <option key={v} value={v}>
-                      {l}
-                    </option>
-                  ))}
-                </select>
-              )}
-            </Field>
+            {form.applicantType === 'international' && (
+              <Field name="country" label="Country" error={err('country')} className="sm:col-span-2">
+                {({ id, describedBy, invalid }) => (
+                  <select
+                    id={id}
+                    value={form.country}
+                    onChange={(e) => set('country', e.target.value)}
+                    aria-invalid={invalid}
+                    aria-describedby={describedBy}
+                    className={fieldControl}
+                  >
+                    <option value="">Choose…</option>
+                    {countries.map((c) => (
+                      <option key={c.code} value={c.code}>
+                        {c.name}
+                      </option>
+                    ))}
+                  </select>
+                )}
+              </Field>
+            )}
           </div>
         </fieldset>
 
-        <fieldset>
+        <fieldset data-field="schoolIds">
           <legend className={`${monoLabel} mb-3 text-seal-red`}>Schools you are applying to</legend>
           <SchoolPicker
             schools={schools}
@@ -319,11 +396,15 @@ export function CandidateForm({ schools, knownIds, today, onSubmit, notice }: Ca
           <button type="submit" className={`${primaryButton} w-full`}>
             Check my scores
           </button>
-          {errors.size > 0 && (
-            <p role="alert" className="mt-2 text-center text-sm font-semibold text-seal-red">
-              Please fix the {errors.size === 1 ? 'field' : `${errors.size} fields`} marked above.
+          {errors.length > 0 && (
+            <p className="mt-2 text-center text-sm font-semibold text-seal-red">
+              {errors.length === 1 ? '1 thing needs' : `${errors.length} things need`} fixing: see the list at the top of
+              the form.
             </p>
           )}
+          <p className="mt-2 text-center text-sm text-ink-muted">
+            You pick Early Decision, Early Action or Regular Decision in the report.
+          </p>
           {notice && <p className="mt-2 text-center text-sm text-ink-muted">{notice}</p>}
         </div>
       </form>

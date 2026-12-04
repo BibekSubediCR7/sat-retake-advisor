@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { countCheck, saveSubmission } from './backend';
 import { SAVING_ENABLED, site } from './config/site';
 import { satDates, schoolById, schoolIds, schools } from './data/appData';
-import { buildReport, type Report as ReportData, type StudentInput } from './logic';
+import { buildReport, type Report as ReportData, type Round, type StudentInput } from './logic';
 import { About, DISCLAIMER } from './ui/About';
 import { CandidateForm } from './ui/form/CandidateForm';
 import { monoLabel } from './ui/parts/styles';
@@ -33,10 +33,20 @@ function scrollAndFocus(id: string) {
 export default function App() {
   const [result, setResult] = useState<Result | null>(null);
   const [errorSchool, setErrorSchool] = useState<string | null>(null);
+  // Picked with the ED / EA / RD switch in the report; kept when the form is submitted again.
+  const [round, setRound] = useState<Round>('RD');
   const today = useRef(todayLocal()).current;
 
+  const evaluate = (input: StudentInput) => ({ input, report: buildReport(input, schools, satDates.dates, today) });
+
+  function onRoundChange(next: Round) {
+    setRound(next);
+    // Only the deadlines change, so the report is rebuilt without saving again.
+    setResult((r) => (r ? evaluate({ ...r.input, round: next }) : r));
+  }
+
   function onSubmit(input: StudentInput) {
-    setResult({ input, report: buildReport(input, schools, satDates.dates, today) });
+    setResult(evaluate(input));
     requestAnimationFrame(() => scrollAndFocus('report-heading'));
     // One anonymous record per browser, in the background. Failures stay silent (PRD).
     if (SAVING_ENABLED) {
@@ -74,6 +84,7 @@ export default function App() {
             schools={schools}
             knownIds={schoolIds}
             today={today}
+            round={round}
             onSubmit={onSubmit}
           />
         </div>
@@ -85,6 +96,7 @@ export default function App() {
               schools={schools}
               satDates={satDates}
               today={today}
+              onRoundChange={onRoundChange}
               onEdit={() => scrollAndFocus('candidate-heading')}
               onReportError={setErrorSchool}
             />

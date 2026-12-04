@@ -3,7 +3,7 @@ import { HeartHandshake, MessageCircleQuestion, PencilLine } from 'lucide-react'
 import { countHelpClick } from '../../backend';
 import { SAVING_ENABLED, site } from '../../config/site';
 import type { AppSchool, SatDatesFile } from '../../data/schema';
-import { LABEL_DISCLAIMER, type StudentInput, type Verdict as VerdictData } from '../../logic';
+import { LABEL_DISCLAIMER, ROUNDS, type Round, type StudentInput, type Verdict as VerdictData } from '../../logic';
 import type { Report as ReportData } from '../../logic';
 import { sortResults } from '../../logic/order';
 import { bestSitting, superscore, allSittings } from '../../logic/superscore';
@@ -14,7 +14,7 @@ import { Stamp } from '../parts/Stamp';
 import { monoLabel, primaryButton, secondaryButton } from '../parts/styles';
 import { Tutors } from '../Tutors';
 import { ResultsSummary } from './ResultsSummary';
-import { PrintHeader, SaveReport } from './SaveReport';
+import { PrintHeader, printReport, SaveReport } from './SaveReport';
 import { SchoolCard } from './SchoolCard';
 import { TestCalendar } from './TestCalendar';
 
@@ -36,15 +36,58 @@ function Verdict({ verdict, input }: { verdict: VerdictData; input: StudentInput
         {verdict.sentence}
       </p>
       <p className="mt-3 text-lg text-ink-soft">
-        Based on your latest total of <strong>{total}</strong> ({rw} Reading &amp; Writing / {math} Math)
-        {input.pastAttempts.length > 0 ? ' and your past attempts' : ''}.
+        Based on your best sitting of <strong>{total}</strong> ({rw} Reading &amp; Writing / {math} Math)
+        {input.pastAttempts.length > 0 ? ' and your other test dates' : ''}.
       </p>
       {verdict.excludedText && <p className="mt-2 text-base text-ink-soft">{verdict.excludedText}</p>}
       <div className="mt-4 flex flex-wrap justify-center gap-3">
         <Stamp tone={VERDICT_TONE[verdict.kind]}>{VERDICT_STAMP[verdict.kind]}</Stamp>
       </div>
       <p className="mx-auto mt-4 max-w-prose text-sm italic text-ink-muted">{LABEL_DISCLAIMER}</p>
+      <p className="mx-auto mt-1 max-w-prose text-sm italic text-ink-muted">
+        Grades, course rigor and essays usually count for more than test scores. A high SAT can&rsquo;t make up for a
+        weak transcript, even at a school where your score looks like a safety.
+      </p>
     </div>
+  );
+}
+
+const ROUND_TEXT: Record<Round, string> = {
+  ED: 'Early Decision',
+  EA: 'Early Action',
+  RD: 'Regular Decision',
+};
+
+/** ED / EA / RD switch: deadlines and "time to retake" follow the chosen round. */
+function RoundSwitch({ round, onChange }: { round: Round; onChange: (r: Round) => void }) {
+  return (
+    <fieldset className="border border-dashed border-rule p-4 print:hidden">
+      <legend className={`${monoLabel} px-1 text-seal-red`}>Application round</legend>
+      <div className="flex flex-wrap gap-2" role="radiogroup" aria-describedby="round-hint">
+        {ROUNDS.map((r) => (
+          <label
+            key={r}
+            className={`inline-flex min-h-[44px] cursor-pointer items-center gap-2 border-2 px-3 py-2 font-scoreMono text-sm font-bold uppercase tracking-[0.1em] has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-seal-red ${
+              r === round ? 'border-ink bg-ink text-paper-light' : 'border-rule text-ink hover:border-ink'
+            }`}
+          >
+            <input
+              type="radio"
+              name="report-round"
+              value={r}
+              checked={r === round}
+              onChange={() => onChange(r)}
+              className="sr-only"
+            />
+            {ROUND_TEXT[r]}
+          </label>
+        ))}
+      </div>
+      <p id="round-hint" className="mt-2 text-sm text-ink-muted">
+        Deadlines and &ldquo;time to retake&rdquo; use this round. If a school doesn&rsquo;t offer it, its card uses
+        Regular Decision and says so.
+      </p>
+    </fieldset>
   );
 }
 
@@ -90,12 +133,13 @@ interface ReportProps {
   satDates: SatDatesFile;
   /** "YYYY-MM-DD", printed on the PDF. */
   today: string;
+  onRoundChange: (round: Round) => void;
   onEdit: () => void;
   onReportError: (schoolId: string) => void;
 }
 
 /** Sections II–IV of the report, plus next steps. */
-export function Report({ report, input, schools, satDates, today, onEdit, onReportError }: ReportProps) {
+export function Report({ report, input, schools, satDates, today, onRoundChange, onEdit, onReportError }: ReportProps) {
   // Printed on the PDF only; never sent or stored.
   const [name, setName] = useState('');
   const byId = new Map(schools.map((s) => [s.id, s]));
@@ -103,25 +147,35 @@ export function Report({ report, input, schools, satDates, today, onEdit, onRepo
   return (
     <div className="space-y-8 print:space-y-4">
       <PrintHeader name={name} input={input} today={today} />
-      <Section id="report" numeral="II" title="Score particulars" kicker="Advisory report">
-        <div className="space-y-6">
-          <Verdict verdict={report.verdict} input={input} />
-          <ResultsSummary ordered={ordered} schools={byId} dates={satDates.dates} />
-          <SuperscoreSummary input={input} schools={schools} />
-        </div>
-      </Section>
+      <div data-print-skip-one="">
+        <Section id="report" numeral="II" title="Score particulars" kicker="Advisory report">
+          <div className="space-y-6">
+            <RoundSwitch round={input.round} onChange={onRoundChange} />
+            <Verdict verdict={report.verdict} input={input} />
+            <ResultsSummary ordered={ordered} schools={byId} dates={satDates.dates} />
+            <SuperscoreSummary input={input} schools={schools} />
+          </div>
+        </Section>
+      </div>
 
       <Section id="findings" numeral="III" title="School-by-school findings" kicker="Most urgent first">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
           {ordered.map((r) => {
             const school = byId.get(r.schoolId);
             return school ? (
-              <SchoolCard key={r.schoolId} result={r} school={school} onReportError={onReportError} />
+              <SchoolCard
+                key={r.schoolId}
+                result={r}
+                school={school}
+                onReportError={onReportError}
+                onPrint={(id) => printReport(name, today, id)}
+              />
             ) : null;
           })}
         </div>
       </Section>
 
+      <div data-print-skip-one="">
       <Section id="calendar" numeral="IV" title="Test calendar" kicker="SAT dates you can still use">
         <TestCalendar
           results={report.results}
@@ -135,6 +189,7 @@ export function Report({ report, input, schools, satDates, today, onEdit, onRepo
           </div>
         )}
       </Section>
+      </div>
 
       <SaveReport name={name} onNameChange={setName} today={today} />
 

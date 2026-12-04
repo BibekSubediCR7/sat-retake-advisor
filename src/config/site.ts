@@ -16,7 +16,7 @@ export const site = {
   groupUrl: 'https://www.facebook.com/groups/941020050656522/' as string | null,
   linkedinUrl: 'https://www.linkedin.com/in/bibeksubedicr7/' as string | null,
   githubUrl: 'https://github.com/BibekSubediCR7' as string | null,
-  /** Shown as plain text, never as a mailto link scraped by bots. */
+  /** Never rendered as text: About builds the mailto link only on click (see ContactEmail). */
   contactEmail: 'bibek.sub7@gmail.com' as string | null,
   /** Donation page on Buy Me a Momo. Both "Support this tool" buttons stay hidden while null. */
   supportUrl: 'https://buymemomo.com/bibeksubedi' as string | null,

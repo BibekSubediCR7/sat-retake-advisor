@@ -2,6 +2,7 @@ import type { PercentileRange, TestPolicyEntry, TestPolicyValue } from '../data/
 
 export type ApplicantType = 'domestic' | 'international';
 export type Round = 'ED' | 'EA' | 'RD';
+/** Kept for old saved records only: the form no longer asks for a grade. */
 export type Grade = '9' | '10' | '11' | '12' | 'gap-year';
 /** 2029 stands for "2029 or later". */
 export type EntryYear = 2027 | 2028 | 2029;
@@ -10,7 +11,10 @@ export const GRADES: readonly Grade[] = ['9', '10', '11', '12', 'gap-year'];
 export const ENTRY_YEARS: readonly EntryYear[] = [2027, 2028, 2029];
 export const ROUNDS: readonly Round[] = ['ED', 'EA', 'RD'];
 export const APPLICANT_TYPES: readonly ApplicantType[] = ['domestic', 'international'];
+/** Other test dates the student can add (for superscoring). */
 export const MAX_PAST_ATTEMPTS = 5;
+/** "How many times have you taken the SAT?" goes up to this ("6 or more"). */
+export const MAX_SITTINGS = MAX_PAST_ATTEMPTS + 1;
 export const MAX_SCHOOLS = 15;
 
 /** One SAT sitting. The total is always rw + math. */
@@ -22,13 +26,17 @@ export interface Sitting {
 }
 
 export interface StudentInput {
+  /** The student's best single sitting. The total is always rw + math. */
   latest: { total: number; rw: number; math: number };
+  /** Other test dates with their section scores (optional; used for superscoring). */
   pastAttempts: Sitting[];
-  grade: Grade;
+  /** How many times the student has taken the SAT, including the best sitting (1..MAX_SITTINGS). */
+  sittings: number;
   entryYear: EntryYear;
   applicantType: ApplicantType;
-  /** ISO 3166-1 alpha-2 code, e.g. "NP". */
-  country: string;
+  /** ISO 3166-1 alpha-2 code, e.g. "NP". Asked only of international applicants; null for domestic. */
+  country: string | null;
+  /** Chosen in the report (ED / EA / RD switch), not in the form. */
   round: Round;
   schoolIds: string[];
 }

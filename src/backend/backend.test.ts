@@ -45,9 +45,13 @@ describe('getAnonId', () => {
 });
 
 describe('records', () => {
-  it('maps the form to exactly the PRD submission fields, with sittings as attempts', () => {
+  it('maps the form to exactly the PRD submission fields, with times taken as attempts', () => {
     const input = makeInput({
       pastAttempts: [{ rw: 650, math: 700, testMonth: '2026-03' }],
+      sittings: 3,
+      applicantType: 'international',
+      country: 'NP',
+      round: 'ED',
       schoolIds: ['mit', 'duke'],
     });
     expect(toSubmissionRecord(input, 'id-1')).toEqual({
@@ -55,12 +59,12 @@ describe('records', () => {
       total: 1420,
       rw: 700,
       math: 720,
-      attempts: 2,
-      grade: '11',
+      attempts: 3,
+      grade: null,
       entryYear: 2028,
-      applicantType: 'domestic',
+      applicantType: 'international',
       country: 'NP',
-      round: 'RD',
+      round: null,
       schools: ['mit', 'duke'],
     });
   });

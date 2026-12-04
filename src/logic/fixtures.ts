@@ -41,10 +41,10 @@ export function makeInput(overrides: Partial<StudentInput> = {}): StudentInput {
   return {
     latest: { total: 1420, rw: 700, math: 720 },
     pastAttempts: [],
-    grade: '11',
+    sittings: 1,
     entryYear: 2028,
     applicantType: 'domestic',
-    country: 'NP',
+    country: null,
     round: 'RD',
     schoolIds: ['test-u'],
     ...overrides,

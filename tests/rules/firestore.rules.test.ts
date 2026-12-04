@@ -100,6 +100,10 @@ describe('submissions', () => {
     await assertFails(ref().set(submission({ total: '1450' })));
   });
 
+  it('accepts the v2 shape: no grade or round, no country for domestic applicants', async () => {
+    await assertSucceeds(ref().set(submission({ grade: null, round: null, country: null, applicantType: 'domestic' })));
+  });
+
   it('rejects bad attempts and enum values', async () => {
     await assertFails(ref().set(submission({ attempts: 0 })));
     await assertFails(ref().set(submission({ attempts: 7 })));

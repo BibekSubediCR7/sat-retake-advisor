@@ -7,7 +7,7 @@ import {
   APPLICANT_TYPES,
   ENTRY_YEARS,
   GRADES,
-  MAX_PAST_ATTEMPTS,
+  MAX_SITTINGS,
   MAX_SCHOOLS,
   ROUNDS,
 } from '../src/logic/types';
@@ -26,7 +26,7 @@ export function renderRules(): string {
     __APPLICANT_TYPES__: list(APPLICANT_TYPES),
     __ROUNDS__: list(ROUNDS),
     __ERROR_FIELDS__: list(ERROR_FIELDS),
-    __MAX_SITTINGS__: String(MAX_PAST_ATTEMPTS + 1),
+    __MAX_SITTINGS__: String(MAX_SITTINGS),
     __MAX_SCHOOLS__: String(MAX_SCHOOLS),
     __MAX_VALUE__: String(MAX_VALUE),
     __MAX_URL__: String(MAX_URL),

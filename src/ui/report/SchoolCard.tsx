@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Flag } from 'lucide-react';
+import { Flag, Printer } from 'lucide-react';
 import type { AppSchool, PercentileRange } from '../../data/schema';
 import { type SchoolResult } from '../../logic';
 import { ExternalLink } from '../parts/ExternalLink';
@@ -12,6 +12,7 @@ import {
   fitStampText,
   fitTone,
   gapText,
+  optionalRangeNote,
   policyLine,
   retakeStampText,
   retakeTone,
@@ -60,10 +61,13 @@ export function SchoolCard({
   result,
   school,
   onReportError,
+  onPrint,
 }: {
   result: SchoolResult;
   school: AppSchool;
   onReportError: (schoolId: string) => void;
+  /** Prints only this card. */
+  onPrint?: (schoolId: string) => void;
 }) {
   const r = result;
   const headingId = `school-${r.schoolId}`;
@@ -73,9 +77,10 @@ export function SchoolCard({
   const submitting = submittingText(school);
   const importance = testImportanceText(school);
   const status = timelineStatusText(r.timeline);
+  const optionalNote = optionalRangeNote(r, school);
 
   return (
-    <article aria-labelledby={headingId} className="flex min-w-0 flex-col border border-rule bg-paper-light">
+    <article aria-labelledby={headingId} data-school-card={r.schoolId} className="flex min-w-0 flex-col border border-rule bg-paper-light">
       <header className="border-b border-dashed border-rule px-4 py-3">
         <h3 id={headingId} className="font-scoreSerif text-xl font-bold leading-snug text-ink">
           {r.name}
@@ -104,6 +109,7 @@ export function SchoolCard({
             }}
           />
         )}
+        {optionalNote && <p className="text-sm italic text-ink-muted">{optionalNote}</p>}
         {r.status === 'no-total' && (
           <div className="space-y-3">
             <p className="text-base text-ink-soft">
@@ -194,10 +200,18 @@ export function SchoolCard({
             />
           )
         )}
-        <button type="button" className={`${linkButton} print:hidden`} onClick={() => onReportError(r.schoolId)}>
-          <Flag size={14} className="mr-1.5" aria-hidden="true" /> Report an error
-          <span className="sr-only"> for {r.name}</span>
-        </button>
+        <div className="flex flex-wrap gap-x-5 print:hidden">
+          <button type="button" className={linkButton} onClick={() => onReportError(r.schoolId)}>
+            <Flag size={14} className="mr-1.5" aria-hidden="true" /> Report an error
+            <span className="sr-only"> for {r.name}</span>
+          </button>
+          {onPrint && (
+            <button type="button" className={linkButton} onClick={() => onPrint(r.schoolId)}>
+              <Printer size={14} className="mr-1.5" aria-hidden="true" /> Print this school
+              <span className="sr-only"> ({r.name})</span>
+            </button>
+          )}
+        </div>
       </footer>
     </article>
   );

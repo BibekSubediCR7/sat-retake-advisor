@@ -75,6 +75,16 @@ export function admitRateText(s: AppSchool): string {
   return `Admit rate ${(r * 100).toFixed(1)}%${s.dataYear ? ` (${s.dataYear})` : ''}`;
 }
 
+/**
+ * At a test-optional school the CDS ranges cover only students who sent scores, so the whole
+ * admitted class likely sits lower. Shown when the card has a range to read.
+ */
+export function optionalRangeNote(r: SchoolResult, s: AppSchool): string | null {
+  if (r.policy.value !== 'optional' || (r.status !== 'labeled' && r.status !== 'no-total')) return null;
+  const share = s.pctSubmittingSAT === null ? '' : ` (${s.pctSubmittingSAT}% of enrolled students)`;
+  return `Test-optional: these ranges count only students who sent SAT scores${share}. Students admitted without scores aren't included, so the whole admitted class may have scored lower.`;
+}
+
 export function submittingText(s: AppSchool): string | null {
   return s.pctSubmittingSAT === null ? null : `${s.pctSubmittingSAT}% of enrolled students sent SAT scores`;
 }

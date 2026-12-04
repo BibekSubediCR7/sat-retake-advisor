@@ -70,6 +70,11 @@
   .stamp {
     animation: none;
   }
+  /* "Print this school": only the chosen card (and the report header). */
+  body[data-print-one] [data-school-card]:not([data-print-target]),
+  body[data-print-one] [data-print-skip-one] {
+    display: none !important;
+  }
   article,
   tr,
   #report li {
