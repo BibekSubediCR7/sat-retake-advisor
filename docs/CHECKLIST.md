@@ -46,3 +46,24 @@ The other 21 were read on 2026-11-26 (values and notes in docs/CDS-FILL-IN.md).
 - Admits-by-program flag (CMU known: CS requires tests)
 - CDS C7 "Standardized test scores" rating (`testImportance`): all 61 schools filled on 2026-11-26 (54 read from the files; Stanford, Brown, UVA, Pomona, Williams, Amherst and Villanova read by Bibek from their official 2025-26 CDS). UC Berkeley's CDS rates scores "Considered" although UC is test-blind; the card hides the line for test-blind schools.
 - sat-dates.json: added Dec 5, 2026 (registration closed Nov 24, 2026) and spring 2027 score release dates from College Board's official 2026-27 flyer. October 2027 date confirmed as Oct 9 on College Board's dates page (2026-11-26, still anticipated). Still to add: 2027-28 deadlines and score release dates when published (shown as TBD until then).
+
+## 5. Schools added 2026-12-04 (75): what still needs a check
+
+**From the tutor's spreadsheet (23, `status.scores: "tutor-sheet"`):** Purdue, Tulane, William & Mary, Virginia Tech, Richmond, Penn State, Pitt, Stony Brook, Binghamton, Syracuse, Colgate, Bucknell, Lafayette, UMBC, St. Mary's College of Maryland, Loyola Maryland, Fordham, Clemson, Delaware, American, Drexel, NJIT, South Carolina.
+- Accepted as correct by Bibek. Re-read admit rate, SAT 25/50/75 and C7 against each school's official CDS when there is time; her links are kept in `sources.cds`, `sources.policy` and `sources.other`.
+- Not in her sheet, so empty or "not stated": applied/admitted counts, % submitting SAT, score sending, self-reporting, EA type.
+- NJIT: Reading & Writing 25th is 598 in her sheet (allowlisted; confirm against NJIT's CDS).
+
+**From Common Data Sets (52):** values come from Quadfile's reproduction of each school's CDS (CC BY 4.0, link in `sources.other`), with the school's own file in `sources.cds` where it has a stable URL. Policies and deadlines were read on each school's admissions pages.
+- No usable CDS found, scores empty (`needs-official-check`): Florida State (newest in the archive is 2018-19), Minnesota (2025-26 extract garbled), Rutgers–Newark, Rutgers–Camden, Yeshiva, Auburn, Saint Louis University, Colby, Holy Cross, Smith.
+- Applied/admitted not read cleanly, left empty: Indiana, UC Merced, Missouri, Wesleyan, Grinnell, Barnard.
+- % submitting SAT came out as a fraction (Elon 0.2, Barnard 0.38), left empty.
+- No SAT composite in the CDS (shown as "Not published"): WPI, Buffalo, Missouri (section ranges only for Buffalo and Missouri), UC Riverside, UC Merced, San Diego.
+- Admit rate looks high, re-check C1: Creighton 92% (6,389 applied, 5,888 admitted), UC Riverside 86%.
+- Odd printed values (allowlisted): Mines total 1115/1425 and R&W 575/725, Gonzaga total 75th 1383, Chapman total 25th 1255, Davidson R&W 75th 755 and Math 25th 695.
+- Data year 2024-25 (newest in the archive): Indiana, UC Merced, Missouri, Wesleyan, Grinnell.
+- C7 rating missing: Gonzaga, Elon, plus every school without a CDS.
+- FIU: recorded as test-required; its page makes the SAT/ACT/CLT step 1 but never says "required".
+- Texas A&M: optional for fall 2027; a return to required tests for 2028 is proposed but not approved, so 2028 is stored as `not-announced`.
+- Minnesota: optional through fall 2029 entry, so 2030 is stored as `not-announced`.
+- Saint Louis University: no fixed Regular Decision deadline; March 16 (complete by this date for an April 15 decision) is stored as RD.
