@@ -5033,7 +5033,7 @@
     "id": "st-marys-maryland",
     "name": "St. Mary's College of Maryland",
     "category": "liberal-arts-college",
-    "usNewsRank2027": null,
+    "usNewsRank2027": 106,
     "admissions": {
       "applied": null,
       "admitted": null,
@@ -5106,7 +5106,8 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional; scores are considered if submitted.",
-        "Scholarship (tutor sheet): Merit scholarships ($2,000-$6,000/yr for Maryland/DC residents; $6,000-$18,000/yr for non-residents): recipients typically rank in the top 20% of their class, present a cumulative unweighted GPA over 3.0, and achieve a combined SAT® score of 1100 or higher. SMCM describes these as typical recipient credentials, not a hard cutoff. Source: https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/"
+        "Scholarship (tutor sheet): Merit scholarships ($2,000-$6,000/yr for Maryland/DC residents; $6,000-$18,000/yr for non-residents): recipients typically rank in the top 20% of their class, present a cumulative unweighted GPA over 3.0, and achieve a combined SAT® score of 1100 or higher. SMCM describes these as typical recipient credentials, not a hard cutoff. Source: https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/",
+        "2026-12-04: US News 2027 rank read from usnews.com: #106 in National Liberal Arts Colleges (tie)."
       ]
     }
   },
@@ -5114,7 +5115,7 @@
     "id": "umbc",
     "name": "University of Maryland, Baltimore County (UMBC)",
     "category": "national-university",
-    "usNewsRank2027": null,
+    "usNewsRank2027": 137,
     "admissions": {
       "applied": null,
       "admitted": null,
@@ -5185,7 +5186,8 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for Fall 2027 (CDS C8).",
         "Tutor sheet: rolling admission.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: US News 2027 rank read from usnews.com: #137 in National Universities (tie)."
       ]
     }
   },
@@ -5193,7 +5195,7 @@
     "id": "loyola-maryland",
     "name": "Loyola University Maryland",
     "category": "regional-university",
-    "usNewsRank2027": null,
+    "usNewsRank2027": 6,
     "admissions": {
       "applied": null,
       "admitted": null,
@@ -5264,7 +5266,8 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional since 2009; scores optional for admission and scholarships (home-school students excepted). Students who do not submit scores must submit an additional recommendation or essay."
+        "Tutor sheet policy note: Test-optional since 2009; scores optional for admission and scholarships (home-school students excepted). Students who do not submit scores must submit an additional recommendation or essay.",
+        "2026-12-04: US News 2027 rank read from usnews.com: #6 in Regional Universities North (tie)."
       ]
     }
   },
@@ -6730,7 +6733,7 @@
     "id": "south-carolina",
     "name": "University of South Carolina",
     "category": "national-university",
-    "usNewsRank2027": null,
+    "usNewsRank2027": 121,
     "admissions": {
       "applied": null,
       "admitted": null,
@@ -6796,7 +6799,8 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional through spring, summer, and fall 2027 terms, for admission, Honors College, and admissions-office merit scholarships.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: US News 2027 rank read from usnews.com: #121 in National Universities (tie)."
       ]
     }
   },

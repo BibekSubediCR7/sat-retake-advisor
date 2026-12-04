@@ -9,7 +9,7 @@ A free tool for students applying to US universities. Enter your SAT scores and 
 [**Open the tool →**](https://app.satretake.workers.dev)
 
 ![Free](https://img.shields.io/badge/price-free-3c5a3c?style=flat-square)
-![Schools](https://img.shields.io/badge/schools-61-8c2f24?style=flat-square)
+![Schools](https://img.shields.io/badge/schools-136-8c2f24?style=flat-square)
 ![No login](https://img.shields.io/badge/login-none-1a1611?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-7a5b1e?style=flat-square)
 
@@ -90,7 +90,7 @@ The design follows a printed score report: Playfair Display, Source Serif 4 and 
 ### Project layout
 
 ```
-data/            schools.json (61 schools) and sat-dates.json
+data/            schools.json (136 schools) and sat-dates.json
 src/logic/       retake labels, superscore, policy, timeline, verdict (with tests)
 src/ui/          form, report, school cards, range chart, calendar
 src/backend/     anonymous saving, error reports, counters (loaded only when needed)
