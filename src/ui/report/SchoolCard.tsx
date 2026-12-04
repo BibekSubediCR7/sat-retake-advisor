@@ -187,8 +187,8 @@ export function SchoolCard({
         ) : (
           sat && (
             <SourceLine
-              label="Common Data Set"
-              url={school.sources.cds}
+              label={school.sources.cds ? 'Common Data Set' : 'Score data source'}
+              url={school.sources.cds ?? school.sources.other?.[0] ?? null}
               dataYear={school.dataYear}
               detail={school.entryTerm ? `Class: ${school.entryTerm}` : null}
             />
