@@ -185,7 +185,11 @@
       "admitRate": 0.0418
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1510,
+        "p50": null,
+        "p75": 1580
+      },
       "rw": {
         "p25": 720,
         "p50": 750,
@@ -234,10 +238,18 @@
           "appliesTo": "Current FAQ; no cycle named"
         }
       ],
-      "location": "https://bigfuture.collegeboard.org/colleges/harvard-university"
+      "location": "https://bigfuture.collegeboard.org/colleges/harvard-university",
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/harvard-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "official-cds-read",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -251,7 +263,8 @@
         "C8A says SAT/ACT used in admission (Yes), cycle Fall 2027, score receipt deadline 1-Mar, but the X's column (required vs other) is not recoverable from PDF text; left null. No C8F narrative. C21 ED = No. C22 EA Yes, closing 11/1, notification 12/16; a 'Yes' near the restrictive question could not be reliably mapped, so eaType null. C14 closing 1/1.",
         "SAT or ACT required. Only in exceptional cases (cost/access to test sites, no seat before RD deadline) can AP, IB, GCSE/A-Level, or national leaving exams meet the requirement; students who can access SAT/ACT are expected to take it. Harvard says 'We do not create superscores for applicants' but considers highest SAT section scores across dates (effectively section superscoring); ACT: strongest single sitting. English proficiency tests cannot meet the requirement. Requirement reinstated in 2024 (FAS announcement 2024-04-11), not a 2025/26 change.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://college.harvard.edu/admissions/apply/first-year-applicants: eaType null -> \"restrictive\".",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X).",
+        "2026-12-04: The school's CDS prints no SAT composite (section ranges only). Total range read from BigFuture (College Board, figures supplied by the college, data year not stated): 1510-1580; no median, so the app estimates it. Section ranges unchanged (status was official-cds-read)."
       ]
     }
   },
@@ -521,7 +534,11 @@
       "admitRate": 0.0492
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1510,
+        "p50": null,
+        "p75": 1570
+      },
       "rw": {
         "p25": 740,
         "p50": 760,
@@ -568,10 +585,18 @@
           "appliesTo": "Announcement for 2025-26 cycle onward"
         }
       ],
-      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pennsylvania"
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pennsylvania",
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-pennsylvania/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "official-cds-read",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -585,7 +610,8 @@
         "SAT or ACT required; applicants facing hardship who have not tested may submit a waiver (requirement 'automatically waived'). 'Applicants who have taken standardized testing are required to submit their scores' (i.e., cannot use the waiver if tested). Self-reporting allowed with some exceptions (e.g., recruited athletes). Internationals: same SAT/ACT rule; official English proficiency score required (no self-report), taken on/after 2025-04-01.",
         "2026-11-26 CDS read (docs/CDS-FILL-IN.md): No SAT Composite row printed (no published total).",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.upenn.edu/how-to-apply/first-year-applicants: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (x, confirmed visually)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (x, confirmed visually).",
+        "2026-12-04: The school's CDS prints no SAT composite (section ranges only). Total range read from BigFuture (College Board, figures supplied by the college, data year not stated): 1510-1570; no median, so the app estimates it. Section ranges unchanged (status was official-cds-read)."
       ]
     }
   },
@@ -1079,7 +1105,7 @@
         "11-01"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-01"
     },
     "sources": {
@@ -1115,7 +1141,8 @@
         "US high school students must submit SAT or ACT. Students at high schools outside the US may meet the requirement 5 ways: SAT/ACT, three AP exams, IB Diploma exam scores, A-Level results, or final national exam scores (page labeled Class of 2029; main testing page still references the five options). Self-reported scores considered until official scores arrive; official required before enrolling. Requirement reactivated Feb 2024. Minor change: ACT composite superscore uses only English/Math/Reading from 2025-26 cycle.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.dartmouth.edu/apply-dartmouth: RD \"01-03\" -> \"01-01\".",
         "2026-11-26 CDS C7 'Standardized test scores' = Very Important (X).",
-        "2026-11-26 policy re-checked on https://admissions.dartmouth.edu/apply/testing-policy: same rule (US high school: SAT or ACT required; outside the US: SAT/ACT, three AP exams, IB, A-Levels or a national exam). 'Class of 2029' only marks when the requirement started. The old international page (node/42041) now returns an error and was removed from sources; testPolicy source moved to the testing-policy page."
+        "2026-11-26 policy re-checked on https://admissions.dartmouth.edu/apply/testing-policy: same rule (US high school: SAT or ACT required; outside the US: SAT/ACT, three AP exams, IB, A-Levels or a national exam). 'Class of 2029' only marks when the requirement started. The old international page (node/42041) now returns an error and was removed from sources; testPolicy source moved to the testing-policy page.",
+        "2026-12-04: Early Action not offered, read on the official page: https://admissions.dartmouth.edu/node/666 (Early Decision Nov 1, Regular Decision; no EA)."
       ]
     }
   },
@@ -1232,7 +1259,7 @@
         "p75": 800
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 43,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -1283,7 +1310,8 @@
         "Official PDF version found on irp.cornell.edu/university-factbook/common-data-set (xlsx not machine-readable via fetch). C1 totals printed (men 36834/2794, women 35687/3282, unknown 2/1). C9 = Fall 2025 enrollees; 1639 SAT submitters printed but percent field not in extracted text (left null, not computed). C8 checkbox not extractable; only form code EXAM_CODE_S1A: ADMS_REQ suggests 'Required' (C8 asks about Fall 2027) - policy left null. C21 ED first plan closing Nov 1, notification Dec 15 (10057 apps / 1889 admits; labelled 'Fall 2024 entering class' in form text). Section I-3 header says 2024-2025 (template carryover).",
         "'Effective for Fall 2026 and beyond, first-year applicants are required to submit the SAT or ACT.' No alternatives listed; transfers exempt. Internationals: same requirement plus English proficiency unless exempt. Enrolling students must provide official scores; mismatch may lead to revocation. Reinstatement announced April 2024.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.cornell.edu/how-to-apply/first-year-applicants: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (form field C)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (form field C).",
+        "2026-12-04: % submitting SAT = 43% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -2944,7 +2972,7 @@
         "01-05"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-05"
     },
     "sources": {
@@ -2975,7 +3003,8 @@
         "Used BU's updated Section C file (July 2026) of the 2025-2026 CDS; full CDS at https://www.bu.edu/asir/files/2026/05/CDS-2025-2026-2.pdf. applied/admitted are the printed Total column of the C1 residency table (in-state/out-of-state/intl/unknown: applied 8059/50764/15794/2159; admitted 1075/5908/2521/349). C1 main table prints two unlabeled numbers per row (applied 30,474 + 46,302; admitted 4,070 + 5,783) that sum to those totals; gender cells blank. C8A 'SAT or ACT' X column not recoverable from text, policy taken from C8 text. ED I closes Nov 1 (notify Dec 15), ED II Jan 5 (notify Feb 15). EA not offered. RD close Jan 5 (Dec 1 priority date for Presidential/Menino scholar consideration). SAT submitters 1,257.",
         "Score Choice is permitted, but BU 'strongly recommend[s]' sending every sitting, so this could also be classed as all-scores-recommended. 'Boston University accepts self-reported standardized test scores on your application'; an official report is required before enrolling. The testing choice cannot be changed after the application is submitted. International students must submit TOEFL, IELTS or DET.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.bu.edu/admissions/apply/deadlines/: ED [\"11-01\", \"01-05\"] -> [\"11-02\", \"01-05\"].",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X).",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.bu.edu/admissions/apply/first-year/ (Early Decision and Regular Decision applicants only)."
       ]
     }
   },
@@ -4045,7 +4074,11 @@
       "admitRate": 0.5863
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1310,
+        "p50": null,
+        "p75": 1500
+      },
       "rw": {
         "p25": 660,
         "p50": 690,
@@ -4090,10 +4123,18 @@
           "appliesTo": "2026 admissions profile (NB and Camden test-optional)"
         }
       ],
-      "location": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey"
+      "location": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey",
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "official-cds-read",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -4108,7 +4149,8 @@
         "2026-11-26 CDS read (docs/CDS-FILL-IN.md): No C1 totals printed: applied = 36,942 + 41,163 + 17, admitted = 21,265 + 24,525 + 10. SAT Composite row blank (no published total). C14 closing date blank; priority date 12/1.",
         "2026-11-26 deadline from official admissions page https://admissions.rutgers.edu/apply/dates-deadlines/new-brunswick: Regular decision due 12/1 (CDS printed it only as the priority date); EA 11/1 does not restrict other applications.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.rutgers.edu/apply/dates-deadlines/new-brunswick: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (check mark)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (check mark).",
+        "2026-12-04: The school's CDS prints no SAT composite (section ranges only). Total range read from BigFuture (College Board, figures supplied by the college, data year not stated): 1310-1500; no median, so the app estimates it. Section ranges unchanged (status was official-cds-read)."
       ]
     }
   },
@@ -4339,7 +4381,7 @@
         "01-05"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-05"
     },
     "sources": {
@@ -4370,7 +4412,8 @@
         "Version updated June 9, 2026 (an April 2026 version also exists). C1 totals as printed in residency table (21,609 / 9,056); sex columns: applied 10,660 M + 10,932 F + 17 unknown, admitted 4,142 + 4,904 + 10. Residency admitted: in-state 2,292, out-of-state 5,311, international 1,453. C9: SAT 15.7% (196), ACT 6.4% (80) -- small submitter share. ED I 11/1 (notify mid-Dec), ED II 1/5 (notify early Feb); ED apps 1,129, admits 472. EA not offered. Priority date 11/1.",
         "'Test optional truly does mean test optional – for all applications through all phases.' Self-reported scores accepted on application/transcript or uploaded to MyROC ('We are not able to accept student self-reported test scores via email, phone, or postal mail'); official report required on enrollment. Does not combine SAT and ACT into a hybrid superscore. Once scores are on record 'they will not be removed', but if applicant opts out they are not used. Also test-flexible options (AP/IB/national exams). TOEFL/IELTS required for some international students.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.rochester.edu/applying/dates-and-deadlines/: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (x)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (x).",
+        "2026-12-04: Early Action not offered, read on the official page: https://admissions.rochester.edu/applying/first-year-students/ (two ED rounds, Nov 1 and Jan 5, plus RD)."
       ]
     }
   },
@@ -4771,7 +4814,7 @@
         "01-10"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-10"
     },
     "sources": {
@@ -4803,7 +4846,8 @@
         "Self-report via Common App/Coalition, CMC portal form, or PDF emailed; official scores due before first day of classes for enrollees who submitted. Does not superscore across test types. Can change test-optional preference once within 7 days of submitting. Non-submitters who enroll must send scores afterward for institutional research only. Some international applicants need English proficiency tests.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.cmc.edu/admission/first-year-application-instructions: unchanged.",
         "2026-11-26 CDS C7 'Standardized test scores' = Considered (X).",
-        "2026-11-26 entry-year meaning confirmed: the test-optional FAQ says students 'expecting to apply to CMC for the Fall 2028 (high school graduating class of 2028)' face the test-required policy, and 'Fall 2027 applicants' are test-optional. So 'Fall 2028 admission cycle' = fall 2028 entry, as stored."
+        "2026-11-26 entry-year meaning confirmed: the test-optional FAQ says students 'expecting to apply to CMC for the Fall 2028 (high school graduating class of 2028)' face the test-required policy, and 'Fall 2027 applicants' are test-optional. So 'Fall 2028 admission cycle' = fall 2028 entry, as stored.",
+        "2026-12-04: Early Action not offered, read on the official page: https://claremontmckenna.edu/admission/first-year-application-instructions (ED I Nov 1, ED II Jan 10, RD Jan 10)."
       ]
     }
   },
@@ -4948,7 +4992,7 @@
         "01-04"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-04"
     },
     "sources": {
@@ -4979,7 +5023,8 @@
         "SUMMED: C1 totals not printed (total fields hold 0). applied = 5709 men + 7286 women (unknown blank); admitted = 472 + 505. C9 SAT 40.14% (171 students), ACT 14.79% (63). C21 ED I close Nov 15 (notify Dec 16), ED II close Jan 4 (notify Feb 15). C22 EA No. C14 closing Jan 4. Values from PDF form fields. IR page says 2025-26 is the most current CDS.",
         "Does NOT superscore the ACT (highest composite from a single date). 'We accept self-reported scores in lieu of official scores for all applicants.' Score suppression available. Applicants mostly educated in non-English curriculum encouraged to submit TOEFL/IELTS/DET.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.swarthmore.edu/admissions-aid/application-materials-deadlines: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (form field C)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (form field C).",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.swarthmore.edu/admissions-aid/application-materials-deadlines (Fall ED Nov 15, Winter ED Jan 4, RD Jan 4)."
       ]
     }
   },
@@ -5041,7 +5086,7 @@
         "01-05"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-05"
     },
     "sources": {
@@ -5073,7 +5118,8 @@
         "Self-report on Common App or HMC Applicant Hub, or send official; official reports required only from depositing students who asked for scores to be considered. Testing-plan choice on Common App; can only switch from 'Do not consider' to 'Consider'. Cross-test (SAT+ACT) section combining per FAQ. Scores not used for merit scholarships. Self-report deadlines by round (e.g., Nov 30 ED I, Feb 5 RD).",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.hmc.edu/admission/apply/: unchanged.",
         "2026-11-26 CDS C7 'Standardized test scores' = Considered (form field C).",
-        "2026-11-26 entry-year meaning confirmed: https://www.hmc.edu/admission/apply/ says 'We are test-optional for students applying for Fall 2027. We will return to requiring standardized testing for all students for the Fall 2028 application cycle.' 'Applying for Fall 2027' is the current cycle (fall 2027 entry), so the Fall 2028 cycle = fall 2028 entry, as stored (same wording as CMC, whose FAQ ties it to the high school class of 2028)."
+        "2026-11-26 entry-year meaning confirmed: https://www.hmc.edu/admission/apply/ says 'We are test-optional for students applying for Fall 2027. We will return to requiring standardized testing for all students for the Fall 2028 application cycle.' 'Applying for Fall 2027' is the current cycle (fall 2027 entry), so the Fall 2028 cycle = fall 2028 entry, as stored (same wording as CMC, whose FAQ ties it to the high school class of 2028).",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.hmc.edu/admission/apply/ (ED I Nov 15, ED II Jan 5, RD Jan 5)."
       ]
     }
   },
@@ -5322,7 +5368,7 @@
         "01-05"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-05"
     },
     "sources": {
@@ -5353,7 +5399,8 @@
         "SUMMED: C1 total cells not printed; raw extracted values in row order were applied 4600 / 4362 / 1 and admitted 561 / 653, read as men/women/unknown (CDS order). applied = 8963, admitted = 1214. Cross-check: C2-style residency rows on the same page sum to 8963 (923+3568+4472+0) and 1214 (209+925+80+0), and enrolled 230+269 = 499 matches B1. Same PDF is listed on wlu.edu/accreditation-and-institutional-research/common-data-set as 2025-26 (no 2026-27). C9 SAT 29.66% (148 students), ACT 22.24% (111). C8: one extraction pass suggested the X was under 'Required', which conflicts with the test-optional text -> left as partial text; verify. C8E 1-Feb. C21 ED Yes, both binding: ED I close 11/1 (notify 12/15), ED II close 1/5 (notify 2/1), mapping by printed order. C22 EA No. C14 closing 5-Jan.",
         "International students in local/national (non-US) curricula 'should strongly consider submitting standardized test scores' if testing is reasonably available. Self-reported or official accepted; official due after reserving a place. ACT Writing not reviewed; Science reviewed if submitted. Testing preference can be updated until deadline.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.wlu.edu/admissions/apply: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X).",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.wlu.edu/admissions/apply/ (ED I Nov 1, ED II Jan 5, RD)."
       ]
     }
   },
@@ -5388,7 +5435,7 @@
         "p75": 630
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 22,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5440,7 +5487,8 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional; scores are considered if submitted.",
         "Scholarship (tutor sheet): Merit scholarships ($2,000-$6,000/yr for Maryland/DC residents; $6,000-$18,000/yr for non-residents): recipients typically rank in the top 20% of their class, present a cumulative unweighted GPA over 3.0, and achieve a combined SAT® score of 1100 or higher. SMCM describes these as typical recipient credentials, not a hard cutoff. Source: https://www.smcm.edu/student-financial-assistance/assistance-types/scholarships/",
-        "2026-12-04: US News 2027 rank read from usnews.com: #106 in National Liberal Arts Colleges (tie)."
+        "2026-12-04: US News 2027 rank read from usnews.com: #106 in National Liberal Arts Colleges (tie).",
+        "2026-12-04: % submitting SAT = 22% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -5475,7 +5523,7 @@
         "p75": 710
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 33,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5491,7 +5539,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
       "RD": "02-01"
@@ -5525,7 +5573,9 @@
         "Tutor sheet policy note: Test-optional for Fall 2027 (CDS C8).",
         "Tutor sheet: rolling admission.",
         "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
-        "2026-12-04: US News 2027 rank read from usnews.com: #137 in National Universities (tie)."
+        "2026-12-04: US News 2027 rank read from usnews.com: #137 in National Universities (tie).",
+        "2026-12-04: % submitting SAT = 33% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Decision not offered, read on the official page: https://undergraduate.umbc.edu/apply/first-year/ (EA Nov 1, Regular Feb 1)."
       ]
     }
   },
@@ -5560,7 +5610,7 @@
         "p75": 670
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 13,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5610,7 +5660,8 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional since 2009; scores optional for admission and scholarships (home-school students excepted). Students who do not submit scores must submit an additional recommendation or essay.",
-        "2026-12-04: US News 2027 rank read from usnews.com: #6 in Regional Universities North (tie)."
+        "2026-12-04: US News 2027 rank read from usnews.com: #6 in Regional Universities North (tie).",
+        "2026-12-04: % submitting SAT = 13% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -5645,7 +5696,7 @@
         "p75": 740
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 16,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5695,7 +5746,8 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional; applicants choose whether to submit SAT® or ACT scores, with no disadvantage for merit awards or special academic programs if they do not."
+        "Tutor sheet policy note: Test-optional; applicants choose whether to submit SAT® or ACT scores, with no disadvantage for merit awards or special academic programs if they do not.",
+        "2026-12-04: % submitting SAT = 16% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -5730,7 +5782,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 48,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5780,7 +5832,8 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional; freshman applicants may choose to submit SAT® and/or ACT for consideration."
+        "Tutor sheet policy note: Test-optional; freshman applicants may choose to submit SAT® and/or ACT for consideration.",
+        "2026-12-04: % submitting SAT = 48% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -5804,10 +5857,18 @@
         "p50": 1310,
         "p75": 1390
       },
-      "rw": null,
-      "math": null
+      "rw": {
+        "p25": 623,
+        "p50": 670,
+        "p75": 710
+      },
+      "math": {
+        "p25": 610,
+        "p50": 650,
+        "p75": 690
+      }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 23,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5823,7 +5884,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
       "RD": "01-15"
@@ -5838,7 +5899,8 @@
       ],
       "other": [
         "https://admitstack.com/colleges/university-of-delaware",
-        "https://www.esslo.org/colleges/university-of-delaware"
+        "https://www.esslo.org/colleges/university-of-delaware",
+        "https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/e/2019/files/2026/10/CDS2526_UDelaware.pdf"
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/university-of-delaware"
     },
@@ -5855,7 +5917,9 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional; all students applying may choose whether or not to submit SAT® or ACT scores, and not submitting does not negatively affect the decision or merit/Honors consideration.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: Official 2025-26 CDS (https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/e/2019/files/2026/10/CDS2526_UDelaware.pdf), C9 checked on the page image: total 1240/1310/1390 (same as the tutor sheet), R&W 623/670/710, Math 610/650/690; 23% submitting SAT.",
+        "2026-12-04: Early Decision not offered, read on the official page: https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/freshman-admissions/ (EA Nov 1, regular Jan 15)."
       ]
     }
   },
@@ -5959,7 +6023,11 @@
       "admitRate": 0.546
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1280,
+        "p50": null,
+        "p75": 1450
+      },
       "rw": {
         "p25": 640,
         "p50": 680,
@@ -5971,7 +6039,7 @@
         "p75": 730
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 42,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -5987,7 +6055,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-15",
       "eaType": null,
       "RD": "01-15"
@@ -6004,10 +6072,18 @@
         "https://catalog.vt.edu/undergraduate/admissions-information/",
         "https://www.collegefactcheck.com/schools/virginia-tech?from=%2Fschools"
       ],
-      "location": "https://bigfuture.collegeboard.org/colleges/virginia-polytechnic-institute-and-state-university"
+      "location": "https://bigfuture.collegeboard.org/colleges/virginia-polytechnic-institute-and-state-university",
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/virginia-polytechnic-institute-and-state-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6019,7 +6095,10 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for first-year applicants entering through Fall 2028, which includes Fall 2027.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: % submitting SAT = 42% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: The school's CDS prints no SAT composite (section ranges only). Total range read from BigFuture (College Board, figures supplied by the college, data year not stated): 1280-1450; no median, so the app estimates it. Section ranges unchanged (status was tutor-sheet).",
+        "2026-12-04: Early Decision not offered, read on the official page: https://vt.edu/admissions/undergraduate/apply/decision-plans.html (Early Action and Regular Decision only)."
       ]
     }
   },
@@ -6054,7 +6133,7 @@
         "p75": 680
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 68,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6075,7 +6154,7 @@
         "01-10"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-10"
     },
     "sources": {
@@ -6104,7 +6183,9 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional pilot; SAT®/ACT not required for admission. Enrolled students who took a test must submit official scores (for research, not to change the admission decision)."
+        "Tutor sheet policy note: Test-optional pilot; SAT®/ACT not required for admission. Enrolled students who took a test must submit official scores (for research, not to change the admission decision).",
+        "2026-12-04: % submitting SAT = 68% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.bucknell.edu/admissions-aid/admissions-dates-deadlines (ED I Nov 1, ED II Jan 10, RD Jan 10)."
       ]
     }
   },
@@ -6139,7 +6220,7 @@
         "p75": 730
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 35,
     "testImportance": "very-important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6188,7 +6269,8 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: No Harm Test-Optional for fall entry; scores required only for the BA/BS+MD Early Assurance Program. Scores are used only if they strengthen the application."
+        "Tutor sheet policy note: No Harm Test-Optional for fall entry; scores required only for the BA/BS+MD Early Assurance Program. Scores are used only if they strengthen the application.",
+        "2026-12-04: % submitting SAT = 35% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -6223,7 +6305,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 27,
     "testImportance": "important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6244,7 +6326,7 @@
         "01-15"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-15"
     },
     "sources": {
@@ -6273,7 +6355,9 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional for students enrolling fall 2027 and fall 2028; self-reported scores accepted, official scores required on enrollment if submitted."
+        "Tutor sheet policy note: Test-optional for students enrolling fall 2027 and fall 2028; self-reported scores accepted, official scores required on enrollment if submitted.",
+        "2026-12-04: % submitting SAT = 27% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Action not offered, read on the official page: https://admissions.lafayette.edu/apply/ (ED I Nov 15, ED II Jan 15, RD Jan 15)."
       ]
     }
   },
@@ -6324,7 +6408,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-15",
       "eaType": null,
       "RD": "03-01"
@@ -6357,7 +6441,8 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for general first-year admission for Spring/Fall 2027; SAT®/ACT required for Albert Dorman Honors College and accelerated programs, and scores may be relevant to some endowed scholarships.",
         "Tutor sheet: rolling admission.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: Early Decision not offered, read on the official page: https://www.njit.edu/admissions (EA I Nov 15, EA II Dec 15, rolling to Mar 1)."
       ]
     }
   },
@@ -6408,10 +6493,10 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
-      "RD": null
+      "RD": "12-01"
     },
     "sources": {
       "cds": "https://opair.psu.edu/institutional-research/projects/cds/",
@@ -6441,7 +6526,9 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for Spring, Summer and Fall first-year applicants; SAT®/ACT required only for the Accelerated Premedical-Medical Program.",
         "Tutor sheet: rolling admission.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: Early Decision not offered, read on the official page: https://admissions.psu.edu/apply/deadlines/ (Early Action Nov 1; recommended deadline for all applications Dec 1).",
+        "2026-12-04: RD stored as 12-01: Penn State reviews on a rolling basis and gives Dec 1 as the recommended submission deadline for all applications (https://admissions.psu.edu/apply/deadlines/)."
       ]
     }
   },
@@ -6460,7 +6547,11 @@
       "admitRate": 0.594
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1280,
+        "p50": null,
+        "p75": 1480
+      },
       "rw": {
         "p25": 650,
         "p50": 690,
@@ -6472,7 +6563,7 @@
         "p75": 730
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 40,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6488,9 +6579,9 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": null
     },
     "sources": {
@@ -6504,10 +6595,18 @@
       "other": [
         "https://www.esslo.org/colleges/pittsburgh"
       ],
-      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pittsburgh"
+      "location": "https://bigfuture.collegeboard.org/colleges/university-of-pittsburgh",
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-pittsburgh/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6520,7 +6619,12 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional through Fall 2028 (Pittsburgh campus); scores considered if submitted.",
         "Tutor sheet: rolling admission.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: % submitting SAT = 40% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: The school's CDS prints no SAT composite (section ranges only). Total range read from BigFuture (College Board, figures supplied by the college, data year not stated): 1280-1480; no median, so the app estimates it. Section ranges unchanged (status was tutor-sheet).",
+        "2026-12-04: Early Action not offered, read on the official page: https://admissions.pitt.edu/first-year-student/ (rolling admission, no set deadline; Dec 1 for automatic scholarship consideration).",
+        "2026-12-04: Early Decision not offered, read on the official page: https://admissions.pitt.edu/first-year-student/ (rolling admission).",
+        "2026-12-04: RD left null on purpose: rolling admission with no set deadline."
       ]
     }
   },
@@ -6555,7 +6659,7 @@
         "p75": 770
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 23,
     "testImportance": "important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6576,7 +6680,7 @@
         "01-15"
       ],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "01-15"
     },
     "sources": {
@@ -6601,7 +6705,9 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional."
+        "Tutor sheet policy note: Test-optional.",
+        "2026-12-04: % submitting SAT = 23% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Action not offered, read on the official page: https://www.colgate.edu/admission-aid/apply/early-decision (ED 1 Nov 1, ED II Jan 15, RD Jan 15)."
       ]
     }
   },
@@ -6717,7 +6823,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 43,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6733,7 +6839,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
       "RD": "01-15"
@@ -6761,7 +6867,9 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for Fall 2027; some joint early assurance programs require scores.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: % submitting SAT = 43% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Decision not offered, read on the official page: https://www.binghamton.edu/admissions/undergraduate/apply/freshman/ (Early Action and regular Jan 15)."
       ]
     }
   },
@@ -6796,7 +6904,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 38,
     "testImportance": "very-important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -6812,7 +6920,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
       "RD": "01-15"
@@ -6840,7 +6948,9 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for Fall 2027; scores required only for the Scholars for Medicine and Scholars for Dental Medicine programs.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: % submitting SAT = 38% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Decision not offered, read on the official page: https://www.stonybrook.edu/undergraduate-admissions/first-year/ (EA Nov 1, RD Jan 15)."
       ]
     }
   },
@@ -6972,7 +7082,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "10-15",
       "eaType": null,
       "RD": "01-01"
@@ -7000,7 +7110,8 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional for Fall 2027; scores not required, and considered if submitted.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: Early Decision not offered, read on the official page: https://www.clemson.edu/admissions/undergraduate-admissions/apply/early-action.html (EA Oct 15, RD)."
       ]
     }
   },
@@ -7035,7 +7146,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 84,
     "testImportance": "important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -7051,7 +7162,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "11-01",
       "eaType": null,
       "RD": "01-15"
@@ -7079,7 +7190,9 @@
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: CDS C8 lists SAT®/ACT as required to be considered for admission for Fall 2027; admissions says Purdue 'expects' SAT®/ACT/CLT scores and an application without one is allowed only in exceptional cases. 98.3% of admitted students in 2026 provided a score.",
-        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\"."
+        "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
+        "2026-12-04: % submitting SAT = 84% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-04: Early Decision not offered, read on the official page: https://admissions.purdue.edu/deadlines/first-year-college-student/ (EA Nov 1, regular Jan 15)."
       ]
     }
   },
@@ -7114,7 +7227,7 @@
         "p75": 760
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 11,
     "testImportance": "important",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -7163,7 +7276,8 @@
       "scoreSendingQuote": null,
       "notes": [
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
-        "Tutor sheet policy note: Test-optional through Fall 2027; Tulane encourages submitting SAT® scores above 1300 / ACT above 28."
+        "Tutor sheet policy note: Test-optional through Fall 2027; Tulane encourages submitting SAT® scores above 1300 / ACT above 28.",
+        "2026-12-04: % submitting SAT = 11% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -7214,7 +7328,7 @@
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": "10-15",
       "eaType": null,
       "RD": "12-01"
@@ -7243,7 +7357,8 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional through spring, summer, and fall 2027 terms, for admission, Honors College, and admissions-office merit scholarships.",
         "Tutor sheet lists no ED date; ED kept as null (unknown), not \"not offered\".",
-        "2026-12-04: US News 2027 rank read from usnews.com: #121 in National Universities (tie)."
+        "2026-12-04: US News 2027 rank read from usnews.com: #121 in National Universities (tie).",
+        "2026-12-04: Early Decision not offered, read on the official page: https://sc.edu/about/offices_and_divisions/undergraduate_admissions/documents/2026-2027_application_guide.pdf (EA Oct 15, RD Dec 1; 'all our admission plans are nonbinding')."
       ]
     }
   },
@@ -7614,30 +7729,30 @@
     },
     "usNewsRank2027": 59,
     "admissions": {
-      "applied": 78272,
-      "admitted": 18954,
-      "admitRate": 0.2422
+      "applied": 85469,
+      "admitted": 20364,
+      "admitRate": 0.2383
     },
     "sat": {
       "total": {
-        "p25": 1270,
-        "p50": null,
+        "p25": 1300,
+        "p50": 1360,
         "p75": 1410
       },
       "rw": {
-        "p25": 640,
-        "p50": null,
-        "p75": 710
+        "p25": 650,
+        "p50": 680,
+        "p75": 720
       },
       "math": {
         "p25": 630,
-        "p50": null,
-        "p75": 700
+        "p50": 670,
+        "p75": 710
       }
     },
-    "pctSubmittingSAT": null,
-    "testImportance": null,
-    "dataYear": null,
+    "pctSubmittingSAT": 63.7,
+    "testImportance": "important",
+    "dataYear": "2025-26",
     "entryTerm": null,
     "testPolicy": [
       {
@@ -7659,28 +7774,17 @@
       "RD": "12-01"
     },
     "sources": {
-      "cds": null,
+      "cds": "https://ir.fsu.edu/commondataset.aspx",
       "policy": [
         {
           "url": "https://admissions.fsu.edu/first-year/apply",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
       ],
-      "thirdParty": {
-        "name": "BigFuture (College Board)",
-        "url": "https://bigfuture.collegeboard.org/colleges/florida-state-university/admissions",
-        "readOn": "2026-12-04",
-        "fields": [
-          "sat.total",
-          "sat.rw",
-          "sat.math",
-          "admissions"
-        ]
-      },
       "location": "https://bigfuture.collegeboard.org/colleges/florida-state-university"
     },
     "status": {
-      "scores": "third-party",
+      "scores": "official-cds-read",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7693,7 +7797,8 @@
         "2026-12-04 policy: \"At least one test score must be submitted before the material deadline\" (https://admissions.fsu.edu/first-year/apply)",
         "2026-12-04 admissions/deadlines: ED is domestic only; EA is for Florida residents only. Deadlines table not year-labeled.",
         "2026-12-04: newest CDS available was 2018-19; too old to use, values left null.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1270-1410; rw 640-710; math 630-700; applied 78272, admitted 18954. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1270-1410; rw 640-710; math 630-700; applied 78272, admitted 18954. No median listed, so the app estimates it.",
+        "2026-12-04: Official 2025-26 CDS web tables on FSU's Office of Institutional Research site (https://ir.fsu.edu/commondataset.aspx, year 2025-26, section C). C1: 85,469 applied, 20,364 admitted. C9: SAT total 1300/1360/1410, R&W 650/680/720, Math 630/670/710; 63.7% submitting SAT. C7 Standardized test scores = Important. Replaces the BigFuture values."
       ]
     }
   },
@@ -7931,7 +8036,7 @@
     "scoreSending": "not stated",
     "selfReporting": "no",
     "deadlines": {
-      "ED": null,
+      "ED": [],
       "EA": null,
       "eaType": null,
       "RD": "12-01"
@@ -7967,7 +8072,8 @@
         "2026-12-04 policy: \"Texas A&M University is test optional and will not require ACT or SAT scores for freshman applicants.\" (https://admissions.tamu.edu/apply/freshman/index.html)",
         "2026-12-04 admissions/deadlines: College Station Fall 2027 application period 'Aug. 1, 2026 – Dec. 1, 2026'; documents due Dec. 15, 2026. Page states no testing policy. Scores \"must\" be sent through the testing agency. Spring/Fall 2027 applicants are not affected by the proposed 2028 change.",
         "CDS C21/C22 dates for comparison: ED [], EA 10-15 (restrictive: No), RD 12-01.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/texas-am/2025-26, CC BY 4.0); official file: https://abpa.tamu.edu/getattachment/3ef3380e-0c01-4ac3-bad5-185eb51fa208/CDS-PDF-2025-2026_TAMU_FINAL.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/texas-am/2025-26, CC BY 4.0); official file: https://abpa.tamu.edu/getattachment/3ef3380e-0c01-4ac3-bad5-185eb51fa208/CDS-PDF-2025-2026_TAMU_FINAL.pdf.",
+        "2026-12-04: Early Decision not offered, read on the official page: https://admissions.tamu.edu/apply/freshman/index.html (one application period, Aug 1-Dec 1) and its CDS C21 (no ED)."
       ]
     }
   },
@@ -8090,7 +8196,7 @@
       }
     },
     "pctSubmittingSAT": null,
-    "testImportance": null,
+    "testImportance": "considered",
     "dataYear": null,
     "entryTerm": null,
     "testPolicy": [
@@ -8157,7 +8263,8 @@
         "2026-12-04 policy: \"Freshman applicants through the fall 2029 term are not required to submit an ACT or SAT test score.\" (https://admissions.tc.umn.edu/admissions/freshman-admission/act-sat-information)",
         "2026-12-04 admissions/deadlines: Superscore: the FAQ only says UMN \"does not accept and will not use ACT superscores\"; nothing about the SAT. Self-reporting is described for ACT only. Early Action I Nov 1 (used here), Early Action II Dec 1, Regular Jan 1; no Early Decision.",
         "2026-12-04: the 2025-26 CDS extract for Minnesota is garbled (applied 1744, SAT 1158/1195/1248); all CDS values left null until read by hand from the official PDF.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1300-1500; rw 640-730; math 660-770; applied 41496, admitted 33091. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1300-1500; rw 640-730; math 660-770; applied 41496, admitted 33091. No median listed, so the app estimates it.",
+        "2026-12-04: C7 from the Twin Cities 2024-25 CDS (https://idr.umn.edu/sites/idr.umn.edu/files/cds_2024_2025_tc_2.pdf, page image): Standardized test scores = Considered. The 2025-26 file in the Quadfile archive is the Rochester campus CDS (cds_2025_2026_ro_0.pdf), so its 100% SAT figure was not used; the Twin Cities 2025-26 file is behind a bot check."
       ]
     }
   },
@@ -8372,7 +8479,7 @@
     "deadlines": {
       "ED": [],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "11-30"
     },
     "sources": {
@@ -8415,7 +8522,8 @@
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 31582); left null, re-check C1 by hand.",
         "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-merced/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67891, admitted 26598. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67891, admitted 26598. No median listed, so the app estimates it.",
+        "2026-12-04: Early Action not offered, read on the official page: UC system: one filing period (Oct 1-Nov 30), no early round (as at every UC campus)."
       ]
     }
   },
@@ -9058,7 +9166,11 @@
         "p50": 1340,
         "p75": 1410
       },
-      "rw": null,
+      "rw": {
+        "p25": 640,
+        "p50": 680,
+        "p75": 720
+      },
       "math": {
         "p25": 600,
         "p50": 660,
@@ -9120,7 +9232,8 @@
         "2026-12-04 policy: \"The SAT/ACT/CLT are optional for all applicants during the admission process.\" (https://admission.pepperdine.edu/apply/undergraduate/faq/default.htm)",
         "2026-12-04 admissions/deadlines: Deadlines page not year-labeled. Homeschooled applicants must submit SAT or ACT.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 01-15.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/pepperdine-university/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/pepperdine-university/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04: CDS 2025-26 (Quadfile archive of the official file, https://www.quadfile.org/schools/pepperdine-university/2025-26): C9 row labelled 'SAT EBRW' = 640/680/720 (missed by the first read)."
       ]
     }
   },
@@ -9162,7 +9275,7 @@
     "deadlines": {
       "ED": [],
       "EA": null,
-      "eaType": null,
+      "eaType": "not offered",
       "RD": "11-30"
     },
     "sources": {
@@ -9197,7 +9310,8 @@
         "2026-12-04 admissions/deadlines: UC application window Oct 1 - Nov 30.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 12-02.",
         "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-riverside/2025-26, CC BY 4.0); official file: https://ir.ucr.edu/sites/default/files/2026-05/cds-2025-2026.pdf.",
-        "2026-12-04: admit rate 0.8609 is unusually high; re-check C1."
+        "2026-12-04: admit rate 0.8609 is unusually high; re-check C1.",
+        "2026-12-04: Early Action not offered, read on the official page: UC system: one filing period (Oct 1-Nov 30), no early round (as at every UC campus)."
       ]
     }
   },
@@ -9492,7 +9606,11 @@
         "p50": 1320,
         "p75": 1383
       },
-      "rw": null,
+      "rw": {
+        "p25": 630,
+        "p50": 670,
+        "p75": 710
+      },
       "math": {
         "p25": 590,
         "p50": 640,
@@ -9500,7 +9618,7 @@
       }
     },
     "pctSubmittingSAT": 19,
-    "testImportance": null,
+    "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
     "testPolicy": [
@@ -9555,7 +9673,8 @@
         "2026-12-04 policy: \"Gonzaga University will not require an SAT or ACT score for those applying for college admission.\" (https://www.gonzaga.edu/undergraduate-admission/apply/admission-requirements)",
         "2026-12-04 admissions/deadlines: Homeschooled applicants with under 30 semester credits must submit SAT/ACT. \"We require a more official score report than just self-reported scores\" (a screenshot of the online score report is accepted). EA Nov 15, RD Feb 1, no ED.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/gonzaga-university/2025-26, CC BY 4.0); official file: https://www.gonzaga.edu/__data/assets/file/0022/217471/Gonzaga-University-CDS-2025-2026.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/gonzaga-university/2025-26, CC BY 4.0); official file: https://www.gonzaga.edu/__data/assets/file/0022/217471/Gonzaga-University-CDS-2025-2026.pdf.",
+        "2026-12-04: CDS 2025-26 page images (Quadfile archive of the official file): C9 R&W 630/670/710, Math 590/640/690. C7 Standardized test scores = Considered."
       ]
     }
   },
@@ -10209,20 +10328,20 @@
     },
     "usNewsRank2027": 100,
     "admissions": {
-      "applied": 55056,
-      "admitted": 25284,
-      "admitRate": 0.4592
+      "applied": 59121,
+      "admitted": 27724,
+      "admitRate": 0.4689
     },
     "sat": {
       "total": {
-        "p25": 1250,
+        "p25": 1280,
         "p50": null,
-        "p75": 1390
+        "p75": 1370
       },
       "rw": {
         "p25": 630,
         "p50": null,
-        "p75": 690
+        "p75": 700
       },
       "math": {
         "p25": 620,
@@ -10230,9 +10349,9 @@
         "p75": 700
       }
     },
-    "pctSubmittingSAT": null,
-    "testImportance": null,
-    "dataYear": null,
+    "pctSubmittingSAT": 19,
+    "testImportance": "very-important",
+    "dataYear": "2025-26",
     "entryTerm": null,
     "testPolicy": [
       {
@@ -10252,28 +10371,17 @@
       "RD": "02-01"
     },
     "sources": {
-      "cds": null,
+      "cds": "https://ir.auburn.edu/common-data-set/2025/section-c.php",
       "policy": [
         {
           "url": "https://auburn.edu/admissions/prospective-students/freshmen/index.php",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
       ],
-      "thirdParty": {
-        "name": "BigFuture (College Board)",
-        "url": "https://bigfuture.collegeboard.org/colleges/auburn-university/admissions",
-        "readOn": "2026-12-04",
-        "fields": [
-          "sat.total",
-          "sat.rw",
-          "sat.math",
-          "admissions"
-        ]
-      },
       "location": "https://bigfuture.collegeboard.org/colleges/auburn-university"
     },
     "status": {
-      "scores": "third-party",
+      "scores": "official-cds-read",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -10286,7 +10394,8 @@
         "2026-12-04 policy: \"Your official test scores are required for a completed application.\" (https://auburn.edu/admissions/prospective-students/freshmen/index.php)",
         "2026-12-04 admissions/deadlines: 'For summer and fall 2027'. EA in rounds (Sep 15, Oct 15, Nov 15, Dec 1 final); non-binding.",
         "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1250-1390; rw 630-690; math 620-700; applied 55056, admitted 25284. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1250-1390; rw 630-690; math 620-700; applied 55056, admitted 25284. No median listed, so the app estimates it.",
+        "2026-12-04: Official 2025-26 CDS found on Auburn's site (https://ir.auburn.edu/common-data-set/2025/section-c.php, Fall 2025 cohort). C1: 59,121 applied, 27,724 admitted. C9: SAT total 1280-1370, R&W 630-700, Math 620-700 (no 50th printed); 19% submitting SAT. C7 Standardized test scores = Very Important. Replaces the BigFuture values."
       ]
     }
   },
@@ -10495,8 +10604,8 @@
         "p75": 660
       }
     },
-    "pctSubmittingSAT": null,
-    "testImportance": null,
+    "pctSubmittingSAT": 23,
+    "testImportance": "not-considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
     "testPolicy": [
@@ -10550,7 +10659,8 @@
         "2026-12-04 admissions/deadlines: Nursing (BSN) and homeschooled applicants must submit SAT/ACT. \"Yes, Elon will accept self-reported scores.\" ED (binding) Nov 1, EA (non-binding) Nov 1, Regular Jan 10.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
         "2026-12-04: C9 % submitting SAT came out as 0.2 (unclear if a fraction or a percent); left null.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/elon-university/2025-26, CC BY 4.0); official file: https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/elon-university/2025-26, CC BY 4.0); official file: https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx.",
+        "2026-12-04: Elon CDS 2025-26 spreadsheet (ElonCDS2025-2026Final.xlsx, sheet CDS-C): C7 'Standardized test scores' marked Not Considered (answer sheet C.704 agrees); C9 Percent Submitting SAT 0.23 = 23% (301 students)."
       ]
     }
   },
@@ -11476,7 +11586,7 @@
         "p75": 790
       }
     },
-    "pctSubmittingSAT": null,
+    "pctSubmittingSAT": 38,
     "testImportance": "considered",
     "dataYear": "2025-26",
     "entryTerm": "Fall 2025",
@@ -11536,7 +11646,8 @@
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C9 % submitting SAT came out as 0.38 (unclear if a fraction or a percent); left null.",
         "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/barnard/2025-26, CC BY 4.0); official file: https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 11836, admitted 1046. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 11836, admitted 1046. No median listed, so the app estimates it.",
+        "2026-12-04: % submitting SAT = 38% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
       ]
     }
   },
@@ -11850,7 +11961,7 @@
       }
     },
     "pctSubmittingSAT": null,
-    "testImportance": null,
+    "testImportance": "considered",
     "dataYear": null,
     "entryTerm": null,
     "testPolicy": [
@@ -11908,7 +12019,8 @@
         "2026-12-04 policy: \"Smith College has been test-optional since 2009 and remains test-optional today.\" (https://www.smith.edu/admission-aid/how-apply/first-year-students)",
         "2026-12-04 admissions/deadlines: Some international applicants may be required to submit testing (English proficiency).",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1408-1540; rw 718-770; math 690-770; applied 9869, admitted 1947. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1408-1540; rw 718-770; math 690-770; applied 9869, admitted 1947. No median listed, so the app estimates it.",
+        "2026-12-04: C7 from Smith's 2024-25 CDS (https://smith.edu/sites/default/files/2025-02/2024-2025-CDS-Smith-PUB19Dec24%20v2.pdf, C704): Standardized test scores = Considered. No 2025-26 CDS posted yet."
       ]
     }
   }

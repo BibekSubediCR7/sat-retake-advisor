@@ -82,3 +82,13 @@ Each record has `sources.thirdParty` (name, link, date read, and exactly which v
 - **Applicants/admitted only:** Indiana, UC Merced, Wesleyan, Grinnell, Barnard.
 - **Odd values as listed** (allowlisted): Smith total 25th 1408 and R&W 25th 718, Rutgers–Camden total 75th 1255 and R&W 75th 625.
 - Still missing everywhere: C7 test weight for these schools, % submitting SAT for Elon and Barnard, WPI's SAT range.
+
+## 7. Gaps filled 2026-12-04 (second pass)
+
+- **Official CDS found, BigFuture values replaced:** Auburn (2025-26 CDS web tables, ir.auburn.edu) and Florida State (2025-26 CDS web tables, ir.fsu.edu): applicants, SAT ranges, % submitting SAT and C7.
+- **Section ranges from the school's own 2025-26 CDS:** Gonzaga (R&W, Math), Pepperdine (R&W, printed as 'SAT EBRW'), Delaware (R&W 623 allowlisted, Math).
+- **C7 test weight:** Gonzaga, Elon (2025-26), Minnesota (Twin Cities 2024-25; Quadfile's 2025-26 file is the Rochester campus), Smith (2024-25). Still null: Rutgers–Newark, Rutgers–Camden, Yeshiva, Saint Louis University, Colby, Holy Cross (no CDS newer than 2023-24 found).
+- **% submitting SAT (C9, 2025-26):** 21 schools filled. Left empty: UVA, NJIT, Clemson, South Carolina (only a 2024-25 value), the UC campuses, UT Austin, Notre Dame, Richmond, Fordham, Syracuse, San Diego, Missouri and the schools without a recent CDS.
+- **SAT total from BigFuture** (school's CDS prints sections only): Harvard, Penn, Rutgers–New Brunswick, Virginia Tech, Pitt. Caltech and WPI: no total anywhere, still "Not published".
+- **Deadlines from official admissions pages:** EA marked not offered at Dartmouth, BU, Rochester, Claremont McKenna, Swarthmore, Harvey Mudd, Washington and Lee, Bucknell, Lafayette, Colgate, UC Merced, UC Riverside, Pitt. ED marked not offered at UMBC, Delaware, Virginia Tech, NJIT, Penn State, Pitt, Binghamton, Stony Brook, Clemson, Purdue, South Carolina, Texas A&M. Penn State RD = Dec 1 (recommended; rolling). Still unknown: William & Mary EA, Texas A&M EA (CDS and admissions page disagree), Pitt RD (rolling, no deadline), Creighton RD (only EA listed).
+- **Superscore "not stated"** at 28 schools is unchanged (needs each school's own wording).
