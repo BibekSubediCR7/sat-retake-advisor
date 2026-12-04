@@ -70,6 +70,8 @@ The other 21 were read on 2026-11-26 (values and notes in docs/CDS-FILL-IN.md).
 
 ## 6. Values from BigFuture (College Board), read 2026-12-04
 
+Location (city and state) for all 136 schools also comes from each school's BigFuture page (`sources.location`), matched by name. Regions are worked out from the state in code.
+
 Bibek's decision (2026-12-04): where a school's own site and Common Data Set have no value we could find, use a widely used, trustworthy site and say so on the card. BigFuture was used: its figures are supplied by the colleges (College Board's annual survey), but it doesn't say which year they describe and lists no median (the app estimates it and says so). College Navigator (NCES) was down when checked.
 
 Each record has `sources.thirdParty` (name, link, date read, and exactly which values came from it); `status.scores: "third-party"` when SAT ranges did. Replace these with the school's own figures when its CDS or class profile becomes available, then remove `thirdParty`.

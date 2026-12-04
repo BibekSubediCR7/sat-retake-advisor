@@ -191,7 +191,7 @@ export function Report({ report, input, schools, satDates, today, onRoundChange,
       </Section>
       </div>
 
-      <SaveReport name={name} onNameChange={setName} today={today} />
+      <SaveReport name={name} onNameChange={setName} today={today} input={input} />
 
       <div className="flex flex-col gap-3 sm:flex-row print:hidden">
         <ExternalLink

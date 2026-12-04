@@ -89,6 +89,9 @@ export function SchoolCard({
         <h3 id={headingId} className="font-scoreSerif text-xl font-bold leading-snug text-ink">
           {r.name}
         </h3>
+        <p className="text-sm text-ink-muted">
+          {school.location.city}, {school.location.state}
+        </p>
         <div className="mt-2 flex flex-wrap gap-2">
           {r.retakeLabel && <Stamp tone={retakeTone[r.retakeLabel]}>{retakeStampText(r.retakeLabel)}</Stamp>}
           {r.fitLabel && <Stamp tone={fitTone[r.fitLabel]}>{fitStampText(r.fitLabel)}</Stamp>}

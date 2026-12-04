@@ -1,7 +1,8 @@
-import { useId } from 'react';
-import { Printer } from 'lucide-react';
+import { useId, useState } from 'react';
+import { Link2, Printer } from 'lucide-react';
+import { encodeShare } from '../shareLink';
 import { formatDate, type StudentInput } from '../../logic';
-import { fieldControl, monoLabel, primaryButton } from '../parts/styles';
+import { fieldControl, monoLabel, primaryButton, secondaryButton } from '../parts/styles';
 
 export const MAX_NAME = 60;
 
@@ -50,14 +51,62 @@ export function printReport(name: string, today: string, onlySchoolId?: string) 
  * "Save this report": an optional name printed on the PDF, then the browser's own print dialog
  * (choose "Save as PDF"). The name stays in this component's state only: it is never sent or stored.
  */
+/** "Copy share link": the inputs go in the link's #fragment, which browsers never send to a server. */
+function ShareLink({ input }: { input: StudentInput }) {
+  const [status, setStatus] = useState<'idle' | 'copied' | 'manual'>('idle');
+  const fieldId = useId();
+  const url = `${window.location.origin}${window.location.pathname}${encodeShare(input)}`;
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(url);
+      setStatus('copied');
+    } catch {
+      setStatus('manual');
+    }
+  }
+
+  return (
+    <div className="border-t border-dashed border-rule pt-3">
+      <button type="button" onClick={copy} className={secondaryButton}>
+        <Link2 size={16} aria-hidden="true" /> Copy share link
+      </button>
+      <p className="mt-1 text-sm text-ink-muted">
+        Opens this report with the same scores, schools and round. Anyone with the link sees them; your name is not
+        included and nothing is stored on our side.
+      </p>
+      <p aria-live="polite" className="mt-1 text-sm font-semibold text-stamp-green">
+        {status === 'copied' ? 'Link copied.' : ''}
+      </p>
+      {status === 'manual' && (
+        <div className="mt-1">
+          <label htmlFor={fieldId} className="text-sm text-ink">
+            Copy this link:
+          </label>
+          <input
+            id={fieldId}
+            readOnly
+            value={url}
+            onFocus={(e) => e.target.select()}
+            className={`${fieldControl} mt-1 font-scoreMono text-xs`}
+          />
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function SaveReport({
   name,
   onNameChange,
   today,
+  input,
 }: {
   name: string;
   onNameChange: (name: string) => void;
   today: string;
+  /** For the share link. */
+  input: StudentInput;
 }) {
   const inputId = useId();
   const hintId = useId();
@@ -96,6 +145,7 @@ export function SaveReport({
         In the print window, choose &ldquo;Save as PDF&rdquo; as the printer or destination. On a phone, tap Print and
         then the save or share option.
       </p>
+      <ShareLink input={input} />
     </div>
   );
 }

@@ -1,11 +1,13 @@
-import { useId, useState, type ReactNode } from 'react';
+import { useId, useMemo, useState, type ReactNode } from 'react';
 import { Check, Plus } from 'lucide-react';
 import { MAX_SCHOOLS, type FinderResult, type FinderRow, type FitLabel } from '../../logic';
 import { Section } from '../parts/Section';
 import { Stamp } from '../parts/Stamp';
 import { linkButton, monoLabel } from '../parts/styles';
 import { fitStampText, fitTone } from '../report/cardText';
-import { belowNote, noRangeText, policyShort, rangeText, rankText } from './finderText';
+import { REGIONS, STATES, type Region } from '../../data/geo';
+import { fieldControl } from '../parts/styles';
+import { belowNote, locationText, noRangeText, policyShort, rangeText, rankText } from './finderText';
 
 type TypeFilter = 'all' | 'national-university' | 'liberal-arts-college';
 
@@ -56,7 +58,7 @@ function Row({ row, children, ...add }: { row: FinderRow; children?: ReactNode }
       <div className="min-w-0">
         <p className="font-scoreSerif text-lg font-bold leading-snug text-ink">{row.name}</p>
         <p className="text-sm text-ink-muted">
-          {rankText(row)} · {policyShort(row)}
+          {rankText(row)} · {locationText(row.location)} · {policyShort(row)}
         </p>
         {range && <p className="text-base text-ink-soft">{range}</p>}
         {children}
@@ -85,8 +87,22 @@ function More({ title, rows, render }: { title: string; rows: FinderRow[]; rende
 export function SchoolFinder({ result, selected, onAdd }: SchoolFinderProps) {
   const [type, setType] = useState<TypeFilter>('all');
   const [hideReach, setHideReach] = useState(false);
+  const [region, setRegion] = useState<Region | ''>('');
+  const [state, setState] = useState('');
   const name = useId();
-  const keep = (r: FinderRow) => type === 'all' || r.category === type;
+  const regionId = useId();
+  const stateId = useId();
+  // Only states that have schools (in the chosen region), A–Z by name.
+  const states = useMemo(() => {
+    const all = [...result.fits, ...result.below, ...result.blind, ...result.noRange].map((r) => r.location.state);
+    return [...new Set(all)]
+      .filter((s) => !region || STATES[s]?.region === region)
+      .sort((a, b) => STATES[a]!.name.localeCompare(STATES[b]!.name));
+  }, [result, region]);
+  const keep = (r: FinderRow) =>
+    (type === 'all' || r.category === type) &&
+    (!region || STATES[r.location.state]?.region === region) &&
+    (!state || r.location.state === state);
   const fits = result.fits.filter(keep);
   const add = { selected, onAdd };
 
@@ -126,6 +142,43 @@ export function SchoolFinder({ result, selected, onAdd }: SchoolFinderProps) {
             </label>
           </div>
         </fieldset>
+
+        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div>
+            <label htmlFor={regionId} className={`${monoLabel} mb-1 block text-ink-muted`}>
+              Region (US Census)
+            </label>
+            <select
+              id={regionId}
+              value={region}
+              onChange={(e) => {
+                setRegion(e.target.value as Region | '');
+                setState('');
+              }}
+              className={fieldControl}
+            >
+              <option value="">All regions</option>
+              {REGIONS.map((r) => (
+                <option key={r} value={r}>
+                  {r}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <label htmlFor={stateId} className={`${monoLabel} mb-1 block text-ink-muted`}>
+              State
+            </label>
+            <select id={stateId} value={state} onChange={(e) => setState(e.target.value)} className={fieldControl}>
+              <option value="">{region ? `All states in the ${region}` : 'All states'}</option>
+              {states.map((s) => (
+                <option key={s} value={s}>
+                  {STATES[s]!.name}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
 
         <p className="mt-3 text-base text-ink" aria-live="polite">
           <strong>{fits.length}</strong> {fits.length === 1 ? 'school fits' : 'schools fit'} your score.

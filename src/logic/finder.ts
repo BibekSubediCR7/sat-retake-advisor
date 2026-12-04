@@ -14,6 +14,7 @@ export interface FinderRow {
   schoolId: string;
   name: string;
   category: AppSchool['category'];
+  location: AppSchool['location'];
   rank: number | null;
   bucket: FinderBucket;
   policy: PolicyLookup;
@@ -58,6 +59,7 @@ export function findSchools(input: FinderInput, schools: readonly AppSchool[]): 
       schoolId: school.id,
       name: school.name,
       category: school.category,
+      location: school.location,
       rank: school.usNewsRank2027,
       policy,
       scoreUsed,

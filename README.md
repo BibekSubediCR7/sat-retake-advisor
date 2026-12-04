@@ -35,7 +35,9 @@ A free tool for students applying to US universities. Enter your SAT scores and 
 
 The report also has a summary of the whole list, an Early Decision / Early Action / Regular Decision switch, a test calendar, and print options (one school or all of them) that can print the student's name on the report without sending or storing it.
 
-Not sure where to apply? **Find schools for my score** lists every school in the tool where your score is at or above the 25th percentile, grouped into safety, target and reach, with filters for national universities and liberal arts colleges. Schools you're below, that don't consider the SAT, or that publish no total range are listed separately. One click adds a school to your list.
+Not sure where to apply? **Find schools for my score** lists every school in the tool where your score is at or above the 25th percentile, grouped into safety, target and reach, with filters for national universities, liberal arts colleges, region (US Census) and state. Schools you're below, that don't consider the SAT, or that publish no total range are listed separately. One click adds a school to your list.
+
+No account needed to come back later: tick **Remember my scores and schools on this device** to keep your details in this browser only, or use **Copy share link** to send the same report to a parent or counselor.
 
 <table>
 <tr>
@@ -75,6 +77,8 @@ Found a wrong number? Use the **Report an error** button on that school's card a
 - All the advice is worked out in your browser.
 - One anonymous record per browser (scores, grade, entry year, country, round and chosen schools, under a random id) is saved to count usage. No names, emails or IP addresses are stored.
 - The name on a saved PDF stays on your device.
+- "Remember on this device" is off unless you tick it, and keeps your details only in this browser (localStorage). "Forget my details" removes them.
+- A share link carries the scores, schools and round in the part after `#`, which browsers never send to a server. Opening one saves nothing.
 
 ## How it's built
 
