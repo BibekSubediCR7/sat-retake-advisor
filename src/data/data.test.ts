@@ -33,6 +33,23 @@ describe('data/schools.json', () => {
     });
   });
 
+  it('third-party values: listed fields, matching status, no data year needed', () => {
+    const fsu = (schools as Rec[]).find((x) => x.id === 'florida-state')!;
+    expect(fsu.status.scores).toBe('third-party');
+    expect(fsu.sources.thirdParty.fields).toEqual(['sat.total', 'sat.rw', 'sat.math', 'admissions']);
+    expect(fsu.dataYear).toBeNull();
+
+    // SAT ranges from a third party must be flagged, and the flag needs the record.
+    const bad = clone(schools) as Rec[];
+    bad.find((x) => x.id === 'florida-state')!.status.scores = 'official-cds-read';
+    expect(checkSchools(bad).errors.some((e) => e.where === 'florida-state.status.scores')).toBe(true);
+    const noRecord = clone(schools) as Rec[];
+    delete noRecord.find((x) => x.id === 'florida-state')!.sources.thirdParty;
+    const errs = checkSchools(noRecord).errors.map((e) => e.where);
+    expect(errs).toContain('florida-state.dataYear');
+    expect(errs).toContain('florida-state.sources.cds');
+  });
+
   it('fails when a school with scores has no CDS source', () => {
     const bad = clone(schools) as Rec[];
     bad[0]!.sources.cds = null;

@@ -55,10 +55,10 @@ The other 21 were read on 2026-11-26 (values and notes in docs/CDS-FILL-IN.md).
 - NJIT: Reading & Writing 25th is 598 in her sheet (allowlisted; confirm against NJIT's CDS).
 
 **From Common Data Sets (52):** values come from Quadfile's reproduction of each school's CDS (CC BY 4.0, link in `sources.other`), with the school's own file in `sources.cds` where it has a stable URL. Policies and deadlines were read on each school's admissions pages.
-- No usable CDS found, scores empty (`needs-official-check`): Florida State (newest in the archive is 2018-19), Minnesota (2025-26 extract garbled), Rutgers–Newark, Rutgers–Camden, Yeshiva, Auburn, Saint Louis University, Colby, Holy Cross, Smith.
-- Applied/admitted not read cleanly, left empty: Indiana, UC Merced, Missouri, Wesleyan, Grinnell, Barnard.
+- No usable CDS found: Florida State (newest in the archive is 2018-19), Minnesota (2025-26 extract garbled), Rutgers–Newark, Rutgers–Camden, Yeshiva, Auburn, Saint Louis University, Colby, Holy Cross, Smith. Scores and admissions now come from BigFuture (§6).
+- Applied/admitted not read cleanly from the CDS: Indiana, UC Merced, Missouri, Wesleyan, Grinnell, Barnard. Now from BigFuture (§6).
 - % submitting SAT came out as a fraction (Elon 0.2, Barnard 0.38), left empty.
-- No SAT composite in the CDS (shown as "Not published"): WPI, Buffalo, Missouri (section ranges only for Buffalo and Missouri), UC Riverside, UC Merced, San Diego.
+- No SAT composite in the CDS: WPI, Buffalo, Missouri, UC Riverside, UC Merced, San Diego. Buffalo and Missouri totals now from BigFuture (§6). WPI: BigFuture lists no SAT range either, still "Not published". UC Riverside, UC Merced and San Diego are test-blind, so no range is needed.
 - Admit rate looks high, re-check C1: Creighton 92% (6,389 applied, 5,888 admitted), UC Riverside 86%.
 - Odd printed values (allowlisted): Mines total 1115/1425 and R&W 575/725, Gonzaga total 75th 1383, Chapman total 25th 1255, Davidson R&W 75th 755 and Math 25th 695.
 - Data year 2024-25 (newest in the archive): Indiana, UC Merced, Missouri, Wesleyan, Grinnell.
@@ -67,3 +67,16 @@ The other 21 were read on 2026-11-26 (values and notes in docs/CDS-FILL-IN.md).
 - Texas A&M: optional for fall 2027; a return to required tests for 2028 is proposed but not approved, so 2028 is stored as `not-announced`.
 - Minnesota: optional through fall 2029 entry, so 2030 is stored as `not-announced`.
 - Saint Louis University: no fixed Regular Decision deadline; March 16 (complete by this date for an April 15 decision) is stored as RD.
+
+## 6. Values from BigFuture (College Board), read 2026-12-04
+
+Bibek's decision (2026-12-04): where a school's own site and Common Data Set have no value we could find, use a widely used, trustworthy site and say so on the card. BigFuture was used: its figures are supplied by the colleges (College Board's annual survey), but it doesn't say which year they describe and lists no median (the app estimates it and says so). College Navigator (NCES) was down when checked.
+
+Each record has `sources.thirdParty` (name, link, date read, and exactly which values came from it); `status.scores: "third-party"` when SAT ranges did. Replace these with the school's own figures when its CDS or class profile becomes available, then remove `thirdParty`.
+
+- **SAT ranges (total, R&W, Math) and admissions:** Florida State, Minnesota, Yeshiva, Auburn, Saint Louis University, Colby, Holy Cross, Smith, Rutgers–Newark (test-blind, ranges shown for reference only), Rutgers–Camden.
+- **SAT ranges only:** UT Austin (its CDS leaves the SAT table blank; admissions stay from the CDS).
+- **Total range only:** Buffalo, Missouri (sections stay from the CDS). Missouri also gets applicants/admitted.
+- **Applicants/admitted only:** Indiana, UC Merced, Wesleyan, Grinnell, Barnard.
+- **Odd values as listed** (allowlisted): Smith total 25th 1408 and R&W 25th 718, Rutgers–Camden total 75th 1255 and R&W 75th 625.
+- Still missing everywhere: C7 test weight for these schools, % submitting SAT for Elon and Barnard, WPI's SAT range.

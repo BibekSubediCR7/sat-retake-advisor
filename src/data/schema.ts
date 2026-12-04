@@ -5,7 +5,7 @@
 import { z } from 'zod';
 
 /**
- * Printed CDS values that are not multiples of 10. Kept exactly as printed and
+ * Printed values (CDS, or the listed third-party site) that are not multiples of 10. Kept exactly as printed and
  * listed in docs/CHECKLIST.md §2 for a human to confirm. Key: `${id}.${section}.${pct}`.
  */
 export const knownOddValues: ReadonlySet<string> = new Set([
@@ -26,6 +26,11 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'chapman.total.p25', // 1255
   'davidson.rw.p75', // 755
   'davidson.math.p25', // 695
+  // Listed this way on BigFuture (College Board), read 2026-12-04:
+  'smith.total.p25', // 1408
+  'smith.rw.p25', // 718
+  'rutgers-camden.total.p75', // 1255
+  'rutgers-camden.rw.p75', // 625
 ]);
 
 export const testPolicyValue = z.enum([
@@ -102,10 +107,23 @@ export const schoolSchema = z.object({
     policy: z.array(z.object({ url: httpsUrl, appliesTo: z.string() })).min(1),
     /** Further sources the values came from (e.g. the tutor sheet's "Other sources"). */
     other: z.array(httpsUrl).optional(),
+    /**
+     * A widely used site (not the school's own) that supplied values the school's site and CDS
+     * didn't (Bibek's decision, 2026-12-04). `fields` lists exactly which values came from it.
+     */
+    thirdParty: z
+      .object({
+        name: z.string().min(1),
+        url: httpsUrl,
+        readOn: isoDate,
+        fields: z.array(z.enum(['sat.total', 'sat.rw', 'sat.math', 'admissions'])).min(1),
+      })
+      .optional(),
   }),
   status: z.object({
     /** tutor-sheet = imported from a tutor's spreadsheet (2026-12-04), to re-check against the official CDS later. */
-    scores: z.enum(['official-cds-read', 'tutor-sheet', 'needs-official-check']),
+    /** third-party = SAT ranges from sources.thirdParty, because the school publishes none we could find. */
+    scores: z.enum(['official-cds-read', 'tutor-sheet', 'third-party', 'needs-official-check']),
     policy: z.enum(['official-site-read', 'needs-official-check']),
   }),
   verified: z.boolean(),
@@ -183,10 +201,12 @@ export function checkSchools(input: unknown): { errors: DataIssue[]; warnings: D
     seen.add(s.id);
 
     const anyAdmissions = Object.values(s.admissions).some((v) => v !== null);
-    if ((hasAnyScore(s) || anyAdmissions) && s.dataYear === null) {
+    const tp = s.sources.thirdParty;
+    // A third-party site may not say which year its figures describe; the card shows the date read instead.
+    if ((hasAnyScore(s) || anyAdmissions) && s.dataYear === null && !tp) {
       errors.push({ where: at('dataYear'), message: 'required when any score or admissions value is present' });
     }
-    if (hasAnyScore(s) && s.sources.cds === null && !s.sources.other?.length) {
+    if (hasAnyScore(s) && s.sources.cds === null && !s.sources.other?.length && !tp) {
       errors.push({ where: at('sources.cds'), message: 'required (or sources.other) when any score is present' });
     }
 
@@ -231,6 +251,13 @@ export function checkSchools(input: unknown): { errors: DataIssue[]; warnings: D
       }
     });
 
+    const tpSat = tp?.fields.some((f) => f.startsWith('sat.')) ?? false;
+    if ((s.status.scores === 'third-party') !== tpSat) {
+      errors.push({ where: at('status.scores'), message: 'third-party exactly when sources.thirdParty lists sat fields' });
+    }
+    if (tp) {
+      warnings.push({ where: at('sources.thirdParty'), message: `${tp.fields.join(', ')} from ${tp.name}, not the school's own site` });
+    }
     if (s.status.scores === 'tutor-sheet') {
       warnings.push({ where: at('status.scores'), message: 'from the tutor sheet; re-check against the official CDS' });
     }

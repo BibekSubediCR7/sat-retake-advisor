@@ -3132,9 +3132,21 @@
       "admitRate": 0.2222
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1230,
+        "p50": null,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 620,
+        "p50": null,
+        "p75": 730
+      },
+      "math": {
+        "p25": 610,
+        "p50": null,
+        "p75": 770
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": "considered",
@@ -3172,10 +3184,20 @@
           "url": "https://news.utexas.edu/2024/03/11/ut-austin-reinstates-standardized-test-scores-in-admissions/",
           "appliesTo": "Fall 2025 onward"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-texas-at-austin/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -3190,7 +3212,8 @@
         "2026-11-26 CDS read (docs/CDS-FILL-IN.md): C1 totals p14. C9 SAT table and % submitting are blank in the published CDS, and no official range was found elsewhere: scores stay unverified. C14 closing 12/1, priority 10/15. EA answers blank.",
         "2026-11-26 deadline from official admissions page https://admissions.utexas.edu/apply/freshman/: Early Action 10/15 (materials 10/22), not binding; Regular 12/1 matches the CDS.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.utexas.edu/apply/freshman/: unchanged.",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (check mark)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (check mark).",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1230-1500; rw 620-730; math 610-770. No median listed, so the app estimates it."
       ]
     }
   },
@@ -7147,14 +7170,26 @@
     "category": "national-university",
     "usNewsRank2027": 59,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 78272,
+      "admitted": 18954,
+      "admitRate": 0.2422
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1270,
+        "p50": null,
+        "p75": 1410
+      },
+      "rw": {
+        "p25": 640,
+        "p50": null,
+        "p75": 710
+      },
+      "math": {
+        "p25": 630,
+        "p50": null,
+        "p75": 700
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -7186,10 +7221,21 @@
           "url": "https://admissions.fsu.edu/first-year/apply",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/florida-state-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7201,7 +7247,8 @@
       "notes": [
         "2026-12-04 policy: \"At least one test score must be submitted before the material deadline\" (https://admissions.fsu.edu/first-year/apply)",
         "2026-12-04 admissions/deadlines: ED is domestic only; EA is for Florida residents only. Deadlines table not year-labeled.",
-        "2026-12-04: newest CDS available was 2018-19; too old to use, values left null."
+        "2026-12-04: newest CDS available was 2018-19; too old to use, values left null.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1270-1410; rw 640-710; math 630-700; applied 78272, admitted 18954. No median listed, so the app estimates it."
       ]
     }
   },
@@ -7552,14 +7599,26 @@
     "category": "national-university",
     "usNewsRank2027": 59,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 41496,
+      "admitted": 33091,
+      "admitRate": 0.7975
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1300,
+        "p50": null,
+        "p75": 1500
+      },
+      "rw": {
+        "p25": 640,
+        "p50": null,
+        "p75": 730
+      },
+      "math": {
+        "p25": 660,
+        "p50": null,
+        "p75": 770
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -7601,10 +7660,21 @@
           "url": "https://admissions.tc.umn.edu/apply/application-checklist/application-checklist-freshman",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-minnesota-twin-cities/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7616,7 +7686,8 @@
       "notes": [
         "2026-12-04 policy: \"Freshman applicants through the fall 2029 term are not required to submit an ACT or SAT test score.\" (https://admissions.tc.umn.edu/admissions/freshman-admission/act-sat-information)",
         "2026-12-04 admissions/deadlines: Superscore: the FAQ only says UMN \"does not accept and will not use ACT superscores\"; nothing about the SAT. Self-reporting is described for ACT only. Early Action I Nov 1 (used here), Early Action II Dec 1, Regular Jan 1; no Early Decision.",
-        "2026-12-04: the 2025-26 CDS extract for Minnesota is garbled (applied 1744, SAT 1158/1195/1248); all CDS values left null until read by hand from the official PDF."
+        "2026-12-04: the 2025-26 CDS extract for Minnesota is garbled (applied 1744, SAT 1158/1195/1248); all CDS values left null until read by hand from the official PDF.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1300-1500; rw 640-730; math 660-770; applied 41496, admitted 33091. No median listed, so the app estimates it."
       ]
     }
   },
@@ -7789,9 +7860,9 @@
     "category": "national-university",
     "usNewsRank2027": 69,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 67891,
+      "admitted": 26598,
+      "admitRate": 0.3918
     },
     "sat": {
       "total": null,
@@ -7834,7 +7905,15 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-california-merced/2024-25"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-california-merced/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "admissions"
+        ]
+      }
     },
     "status": {
       "scores": "official-cds-read",
@@ -7850,7 +7929,8 @@
         "2026-12-04 admissions/deadlines: UC application window Oct 1 - Nov 30 (UC-wide); campus page also mentions Dec 1. UC system test-blind policy, as for the other UC campuses.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 31582); left null, re-check C1 by hand.",
-        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-merced/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-california-merced/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67891, admitted 26598. No median listed, so the app estimates it."
       ]
     }
   },
@@ -7944,9 +8024,9 @@
     "category": "national-university",
     "usNewsRank2027": 73,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 67658,
+      "admitted": 52918,
+      "admitRate": 0.7821
     },
     "sat": {
       "total": {
@@ -8000,7 +8080,15 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/indiana-bloomington/2024-25"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/indiana-university-bloomington/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "admissions"
+        ]
+      }
     },
     "status": {
       "scores": "official-cds-read",
@@ -8017,7 +8105,8 @@
         "2026-12-04 admissions/deadlines: Deadlines page not year-labeled. Superscore statement seen only in a summary, so kept 'not stated'.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 67647); left null, re-check C1 by hand.",
-        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/indiana-bloomington/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/indiana-bloomington/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67658, admitted 52918. No median listed, so the app estimates it."
       ]
     }
   },
@@ -8110,14 +8199,26 @@
     "category": "national-university",
     "usNewsRank2027": 73,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 36793,
+      "admitted": 26254,
+      "admitRate": 0.7136
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1060,
+        "p50": null,
+        "p75": 1290
+      },
+      "rw": {
+        "p25": 530,
+        "p50": null,
+        "p75": 640
+      },
+      "math": {
+        "p25": 530,
+        "p50": null,
+        "p75": 650
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -8151,10 +8252,21 @@
           "url": "https://admissions.rutgers.edu/apply/dates-deadlines/newark",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey-newark-campus/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -8166,7 +8278,8 @@
       "notes": [
         "2026-12-04 policy: \"Rutgers University–Newark is test blind.\" (https://admissions.rutgers.edu/apply/first-year-applicants)",
         "2026-12-04 admissions/deadlines: Heading 'Fall/September 2027'. Rutgers keeps test-optional/test-blind policies 'through 2027'. Only the 7-year BA/MD requires SAT/ACT.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1060-1290; rw 530-640; math 530-650; applied 36793, admitted 26254. No median listed, so the app estimates it."
       ]
     }
   },
@@ -8654,7 +8767,11 @@
       "admitRate": 0.8059
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1210,
+        "p50": null,
+        "p75": 1380
+      },
       "rw": {
         "p25": 610,
         "p50": 650,
@@ -8697,10 +8814,18 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-at-buffalo/2025-26"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/suny-university-at-buffalo/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total"
+        ]
+      }
     },
     "status": {
-      "scores": "official-cds-read",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -8713,7 +8838,8 @@
         "2026-12-04 policy: \"UB does not require SAT and ACT test scores for admissions and scholarship consideration.\" (https://www.buffalo.edu/admissions/apply/first-year.html)",
         "2026-12-04 admissions/deadlines: Scores \"must be submitted directly from the testing agency\". Early Action Nov 1 (\"Early Action plans are nonbinding\"); Regular Decision completion deadline Feb 1, later applications considered until capacity is reached.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-at-buffalo/2025-26, CC BY 4.0); official file: https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-at-buffalo/2025-26, CC BY 4.0); official file: https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1210-1380. No median listed, so the app estimates it."
       ]
     }
   },
@@ -9056,14 +9182,26 @@
     "category": "national-university",
     "usNewsRank2027": 90,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 1615,
+      "admitted": 1021,
+      "admitRate": 0.6322
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1340,
+        "p50": null,
+        "p75": 1510
+      },
+      "rw": {
+        "p25": 670,
+        "p50": null,
+        "p75": 740
+      },
+      "math": {
+        "p25": 670,
+        "p50": null,
+        "p75": 770
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -9099,10 +9237,21 @@
           "url": "https://apply.yu.edu/deadlines",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/yeshiva-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -9114,7 +9263,8 @@
       "notes": [
         "2026-12-04 policy: \"YU requires standardized test scores ONLY for applicants to our Honors program.\" (https://apply.yu.edu/freshman)",
         "2026-12-04 admissions/deadlines: Fall 2027 labeled. The only ED listed is Early Decision Honors (Nov 2, 2026). Decisions rolling from Dec 16, 2026.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1340-1510; rw 670-740; math 670-770; applied 1615, admitted 1021. No median listed, so the app estimates it."
       ]
     }
   },
@@ -9205,14 +9355,26 @@
     "category": "national-university",
     "usNewsRank2027": 95,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 11951,
+      "admitted": 9292,
+      "admitRate": 0.7775
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1010,
+        "p50": null,
+        "p75": 1255
+      },
+      "rw": {
+        "p25": 510,
+        "p50": null,
+        "p75": 625
+      },
+      "math": {
+        "p25": 500,
+        "p50": null,
+        "p75": 630
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -9246,10 +9408,21 @@
           "url": "https://admissions.rutgers.edu/apply/dates-deadlines/camden",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/rutgers-the-state-university-of-new-jersey-camden-campus/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -9261,7 +9434,8 @@
       "notes": [
         "2026-12-04 policy: \"Rutgers University–Camden is test optional.\" (https://admissions.camden.rutgers.edu/apply/first-year-applicants/)",
         "2026-12-04 admissions/deadlines: Fall/September 2027 labeled. Rutgers keeps test-optional policies 'through 2027'. BS/DO applicants must submit SAT or ACT.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1010-1255; rw 510-625; math 500-630; applied 11951, admitted 9292. No median listed, so the app estimates it."
       ]
     }
   },
@@ -9353,12 +9527,16 @@
     "category": "national-university",
     "usNewsRank2027": 95,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 24490,
+      "admitted": 19218,
+      "admitRate": 0.7847
     },
     "sat": {
-      "total": null,
+      "total": {
+        "p25": 1150,
+        "p50": null,
+        "p75": 1330
+      },
       "rw": {
         "p25": 580,
         "p50": 620,
@@ -9405,10 +9583,19 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/university-of-missouri-columbia/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "official-cds-read",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -9422,7 +9609,8 @@
         "2026-12-04 admissions/deadlines: Application deadline July 1 (rolling decisions from Oct 1); Dec 1 priority scholarship deadline. Homeschooled/non-accredited applicants must submit a score.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14068); left null, re-check C1 by hand.",
-        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1150-1330; applied 24490, admitted 19218. No median listed, so the app estimates it."
       ]
     }
   },
@@ -9432,14 +9620,26 @@
     "category": "national-university",
     "usNewsRank2027": 100,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 55056,
+      "admitted": 25284,
+      "admitRate": 0.4592
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1250,
+        "p50": null,
+        "p75": 1390
+      },
+      "rw": {
+        "p25": 630,
+        "p50": null,
+        "p75": 690
+      },
+      "math": {
+        "p25": 620,
+        "p50": null,
+        "p75": 700
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -9469,10 +9669,21 @@
           "url": "https://auburn.edu/admissions/prospective-students/freshmen/index.php",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/auburn-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -9484,7 +9695,8 @@
       "notes": [
         "2026-12-04 policy: \"Your official test scores are required for a completed application.\" (https://auburn.edu/admissions/prospective-students/freshmen/index.php)",
         "2026-12-04 admissions/deadlines: 'For summer and fall 2027'. EA in rounds (Sep 15, Oct 15, Nov 15, Dec 1 final); non-binding.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1250-1390; rw 630-690; math 620-700; applied 55056, admitted 25284. No median listed, so the app estimates it."
       ]
     }
   },
@@ -9821,14 +10033,26 @@
     "category": "national-university",
     "usNewsRank2027": 100,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 15533,
+      "admitted": 11656,
+      "admitRate": 0.7504
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1120,
+        "p50": null,
+        "p75": 1380
+      },
+      "rw": {
+        "p25": 560,
+        "p50": null,
+        "p75": 680
+      },
+      "math": {
+        "p25": 560,
+        "p50": null,
+        "p75": 700
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -9865,10 +10089,21 @@
           "url": "https://www.slu.edu/admission/freshman/deadlines.php",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/saint-louis-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -9880,7 +10115,8 @@
       "notes": [
         "2026-12-04 policy: \"ACT/SAT scores are not required as part of the admission process.\" (https://www.slu.edu/admission/freshman/instructions.php)",
         "2026-12-04 admissions/deadlines: ED I Nov 2, ED II Jan 19, Early Action Dec 1. Regular Decision has no fixed deadline: decisions by April 15 for applications complete by March 16 (used as RD here), later ones on a space-available basis.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1120-1380; rw 560-680; math 560-700; applied 15533, admitted 11656. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10208,9 +10444,9 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 14,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 14389,
+      "admitted": 2373,
+      "admitRate": 0.1649
     },
     "sat": {
       "total": {
@@ -10263,7 +10499,15 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/wesleyan-university/2024-25"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/wesleyan-university/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "admissions"
+        ]
+      }
     },
     "status": {
       "scores": "official-cds-read",
@@ -10280,7 +10524,8 @@
         "2026-12-04 admissions/deadlines: Homeschooled applicants must submit SAT or ACT. Dates not year-labeled.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14389); left null, re-check C1 by hand.",
-        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/wesleyan-university/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/wesleyan-university/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 14389, admitted 2373. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10460,9 +10705,9 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 16,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 11557,
+      "admitted": 1671,
+      "admitRate": 0.1446
     },
     "sat": {
       "total": {
@@ -10515,7 +10760,15 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/grinnell-college/2024-25"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/grinnell-college/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "admissions"
+        ]
+      }
     },
     "status": {
       "scores": "official-cds-read",
@@ -10532,7 +10785,8 @@
         "2026-12-04 admissions/deadlines: 'Application Deadlines 2026–27'. Applicants must state by the deadline whether they will submit a score.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied null, admitted 9758); left null, re-check C1 by hand.",
-        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/grinnell-college/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/grinnell-college/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 11557, admitted 1671. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10542,9 +10796,9 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 19,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 11836,
+      "admitted": 1046,
+      "admitRate": 0.0884
     },
     "sat": {
       "total": {
@@ -10596,7 +10850,15 @@
       ],
       "other": [
         "https://www.quadfile.org/schools/barnard/2025-26"
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/barnard-college/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "admissions"
+        ]
+      }
     },
     "status": {
       "scores": "official-cds-read",
@@ -10613,7 +10875,8 @@
         "2026-12-04 admissions/deadlines: 'Through 2027' is the only statement about later years.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C9 % submitting SAT came out as 0.38 (unclear if a fraction or a percent); left null.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/barnard/2025-26, CC BY 4.0); official file: https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/barnard/2025-26, CC BY 4.0); official file: https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 11836, admitted 1046. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10704,14 +10967,26 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 22,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 19187,
+      "admitted": 1360,
+      "admitRate": 0.0709
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1460,
+        "p50": null,
+        "p75": 1550
+      },
+      "rw": {
+        "p25": 720,
+        "p50": null,
+        "p75": 760
+      },
+      "math": {
+        "p25": 740,
+        "p50": null,
+        "p75": 790
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -10748,10 +11023,21 @@
           "url": "https://afa.colby.edu/apply/dates-and-deadlines/",
           "appliesTo": "dates and deadlines page read 2026-12-04"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/colby-college/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -10763,7 +11049,8 @@
       "notes": [
         "2026-12-04 policy: \"Colby is a test optional institution.\" (https://afa.colby.edu/apply/requirements/)",
         "2026-12-04 admissions/deadlines: \"Self-reported SAT and ACT scores are permitted.\" Three rounds: ED I Nov 15, ED II Jan 4, RD Jan 4.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1460-1550; rw 720-760; math 740-790; applied 19187, admitted 1360. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10773,14 +11060,26 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 22,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 10600,
+      "admitted": 1954,
+      "admitRate": 0.1843
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1240,
+        "p50": null,
+        "p75": 1410
+      },
+      "rw": {
+        "p25": 630,
+        "p50": null,
+        "p75": 710
+      },
+      "math": {
+        "p25": 610,
+        "p50": null,
+        "p75": 700
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -10813,10 +11112,21 @@
           "url": "https://www.holycross.edu/admissions-aid/how-to-apply",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/college-of-the-holy-cross/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -10828,7 +11138,8 @@
       "notes": [
         "2026-12-04 policy: \"Submitting standardized test scores is completely optional\" (https://www.holycross.edu/admissions-aid/how-to-apply)",
         "2026-12-04 admissions/deadlines: Test-optional since 2006. Dates not year-labeled.",
-        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found."
+        "2026-12-04: no Common Data Set found (school site and Quadfile archive); CDS values null until found.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1240-1410; rw 630-710; math 610-700; applied 10600, admitted 1954. No median listed, so the app estimates it."
       ]
     }
   },
@@ -10838,14 +11149,26 @@
     "category": "liberal-arts-college",
     "usNewsRank2027": 22,
     "admissions": {
-      "applied": null,
-      "admitted": null,
-      "admitRate": null
+      "applied": 9869,
+      "admitted": 1947,
+      "admitRate": 0.1973
     },
     "sat": {
-      "total": null,
-      "rw": null,
-      "math": null
+      "total": {
+        "p25": 1408,
+        "p50": null,
+        "p75": 1540
+      },
+      "rw": {
+        "p25": 718,
+        "p50": null,
+        "p75": 770
+      },
+      "math": {
+        "p25": 690,
+        "p50": null,
+        "p75": 770
+      }
     },
     "pctSubmittingSAT": null,
     "testImportance": null,
@@ -10878,10 +11201,21 @@
           "url": "https://www.smith.edu/admission-aid/how-apply/first-year-students",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
         }
-      ]
+      ],
+      "thirdParty": {
+        "name": "BigFuture (College Board)",
+        "url": "https://bigfuture.collegeboard.org/colleges/smith-college/admissions",
+        "readOn": "2026-12-04",
+        "fields": [
+          "sat.total",
+          "sat.rw",
+          "sat.math",
+          "admissions"
+        ]
+      }
     },
     "status": {
-      "scores": "needs-official-check",
+      "scores": "third-party",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -10893,7 +11227,8 @@
       "notes": [
         "2026-12-04 policy: \"Smith College has been test-optional since 2009 and remains test-optional today.\" (https://www.smith.edu/admission-aid/how-apply/first-year-students)",
         "2026-12-04 admissions/deadlines: Some international applicants may be required to submit testing (English proficiency).",
-        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null."
+        "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1408-1540; rw 718-770; math 690-770; applied 9869, admitted 1947. No median listed, so the app estimates it."
       ]
     }
   }
