@@ -1,9 +1,9 @@
 import {
   APPLICANT_TYPES,
   ENTRY_YEARS,
-  GRADES,
   MAX_PAST_ATTEMPTS,
   MAX_SCHOOLS,
+  MAX_SITTINGS,
   ROUNDS,
   type FieldError,
   type StudentInput,
@@ -18,7 +18,7 @@ function scoreError(value: unknown, min: number, max: number, label: string): st
 
 /**
  * Validates the form input (FR-1, FR-2). Returns an empty list when valid.
- * `today` is "YYYY-MM-DD"; past attempts can't be in a later month.
+ * `today` is "YYYY-MM-DD"; other test dates can't be in a later month.
  */
 export function validateInput(
   input: StudentInput,
@@ -30,33 +30,51 @@ export function validateInput(
     if (message) errors.push({ field, message });
   };
 
+  // The form works the total out from the two sections; it is checked only when both are valid.
   const { total, rw, math } = input.latest;
-  add('latest.total', scoreError(total, 400, 1600, 'Total'));
-  add('latest.rw', scoreError(rw, 200, 800, 'Reading and Writing'));
-  add('latest.math', scoreError(math, 200, 800, 'Math'));
-  if (!errors.length && total !== rw + math) {
+  const rwError = scoreError(rw, 200, 800, 'Reading and Writing');
+  const mathError = scoreError(math, 200, 800, 'Math');
+  add('latest.rw', rwError);
+  add('latest.math', mathError);
+  if (!rwError && !mathError && total !== rw + math) {
     add('latest.total', `Total must equal Reading and Writing + Math (${rw + math}).`);
   }
 
+  const n = input.sittings;
+  if (!Number.isInteger(n) || n < 1 || n > MAX_SITTINGS) {
+    add('sittings', 'Choose how many times you have taken the SAT.');
+  } else if (input.pastAttempts.length + 1 > n) {
+    add(
+      'sittings',
+      `You entered ${input.pastAttempts.length + 1} test dates, more than the ${n} time${n === 1 ? '' : 's'} you chose here.`,
+    );
+  }
+
   if (input.pastAttempts.length > MAX_PAST_ATTEMPTS) {
-    add('pastAttempts', `You can add up to ${MAX_PAST_ATTEMPTS} past attempts.`);
+    add('pastAttempts', `You can add up to ${MAX_PAST_ATTEMPTS} other test dates.`);
   }
   const thisMonth = today.slice(0, 7);
   input.pastAttempts.forEach((a, i) => {
     add(`pastAttempts.${i}.rw`, scoreError(a.rw, 200, 800, 'Reading and Writing'));
     add(`pastAttempts.${i}.math`, scoreError(a.math, 200, 800, 'Math'));
-    if (!a.testMonth || !/^\d{4}-(0[1-9]|1[0-2])$/.test(a.testMonth)) {
-      add(`pastAttempts.${i}.testMonth`, 'Choose the month you took this test.');
-    } else if (a.testMonth > thisMonth) {
-      add(`pastAttempts.${i}.testMonth`, 'A past attempt cannot be in a future month.');
+    // The test month is optional, but a half-filled one (month without year) is an error.
+    if (a.testMonth) {
+      if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(a.testMonth)) {
+        add(`pastAttempts.${i}.testMonth`, 'Choose both the month and the year, or leave both empty.');
+      } else if (a.testMonth > thisMonth) {
+        add(`pastAttempts.${i}.testMonth`, 'This test date is in the future.');
+      }
     }
   });
 
-  if (!GRADES.includes(input.grade)) add('grade', 'Choose your current grade.');
-  if (!ENTRY_YEARS.includes(input.entryYear)) add('entryYear', 'Choose your entry year.');
+  if (!ENTRY_YEARS.includes(input.entryYear)) add('entryYear', 'Choose when you will start college.');
   if (!APPLICANT_TYPES.includes(input.applicantType)) add('applicantType', 'Choose domestic or international.');
+  if (input.applicantType === 'international') {
+    if (!input.country || !/^[A-Z]{2}$/.test(input.country)) add('country', 'Choose your country.');
+  } else if (input.country !== null) {
+    add('country', 'Country is asked only of international applicants.');
+  }
   if (!ROUNDS.includes(input.round)) add('round', 'Choose an application round.');
-  if (!/^[A-Z]{2}$/.test(input.country)) add('country', 'Choose your country.');
 
   const ids = input.schoolIds;
   if (ids.length === 0) add('schoolIds', 'Choose at least one school.');

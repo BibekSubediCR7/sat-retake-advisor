@@ -140,6 +140,15 @@ describe('evaluateSchool: adjustments in order', () => {
     ).toContain(NOTES.manyAttempts);
   });
 
+  it('4. the attempts note also counts "times taken" when fewer test dates were entered', () => {
+    expect(evaluateSchool(makeSchool(), withScore(700, 700, { sittings: 2 }), DATES, TODAY).notes).not.toContain(
+      NOTES.manyAttempts,
+    );
+    expect(evaluateSchool(makeSchool(), withScore(700, 700, { sittings: 3 }), DATES, TODAY).notes).toContain(
+      NOTES.manyAttempts,
+    );
+  });
+
   it('5. test-optional and below the 25th: suggest applying without a score', () => {
     const s = makeSchool({ testPolicy: [...OPTIONAL] });
     expect(evaluateSchool(s, withScore(690, 700), DATES, TODAY).notes).toContain(NOTES.applyWithoutScore);

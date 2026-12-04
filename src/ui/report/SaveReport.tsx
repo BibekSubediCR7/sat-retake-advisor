@@ -17,6 +17,36 @@ export function pdfTitle(name: string, today: string): string {
 }
 
 /**
+ * Opens the browser's print dialog with the PDF title set. With a school id, only that school's
+ * card is printed (index.css hides the rest while body[data-print-one] is set).
+ */
+let pendingRestore: (() => void) | null = null;
+
+export function printReport(name: string, today: string, onlySchoolId?: string) {
+  // Undo a previous print first: some mobile browsers never fire afterprint.
+  pendingRestore?.();
+  const before = document.title;
+  document.title = pdfTitle(cleanName(name), today);
+  const card = onlySchoolId
+    ? document.querySelector<HTMLElement>(`[data-school-card="${CSS.escape(onlySchoolId)}"]`)
+    : null;
+  if (card) {
+    document.body.dataset.printOne = '';
+    card.dataset.printTarget = '';
+  }
+  const restore = () => {
+    document.title = before;
+    delete document.body.dataset.printOne;
+    if (card) delete card.dataset.printTarget;
+    window.removeEventListener('afterprint', restore);
+    pendingRestore = null;
+  };
+  pendingRestore = restore;
+  window.addEventListener('afterprint', restore);
+  window.print();
+}
+
+/**
  * "Save this report": an optional name printed on the PDF, then the browser's own print dialog
  * (choose "Save as PDF"). The name stays in this component's state only: it is never sent or stored.
  */
@@ -32,22 +62,14 @@ export function SaveReport({
   const inputId = useId();
   const hintId = useId();
 
-  function save() {
-    const before = document.title;
-    document.title = pdfTitle(cleanName(name), today);
-    const restore = () => {
-      document.title = before;
-      window.removeEventListener('afterprint', restore);
-    };
-    window.addEventListener('afterprint', restore);
-    window.print();
-  }
+  const save = () => printReport(name, today);
 
   return (
     <div className="space-y-3 border-4 border-double border-ink bg-paper-light p-4 sm:p-6 print:hidden">
       <h2 className="font-scoreDisplay text-2xl font-bold text-ink">Save this report</h2>
       <p className="text-base text-ink-soft">
-        Keep a copy as a PDF, or share it with a parent, counselor or the group.
+        Keep a copy of every school as a PDF, or share it with a parent, counselor or the group. To print one school,
+        use &ldquo;Print this school&rdquo; on its card.
       </p>
       <div>
         <label htmlFor={inputId} className={`${monoLabel} block text-ink`}>
@@ -68,7 +90,7 @@ export function SaveReport({
         </p>
       </div>
       <button type="button" onClick={save} className={`${primaryButton} bg-seal-red hover:bg-ink`}>
-        <Printer size={18} aria-hidden="true" /> Save as PDF
+        <Printer size={18} aria-hidden="true" /> Print or save all schools
       </button>
       <p className="text-sm text-ink-muted">
         In the print window, choose &ldquo;Save as PDF&rdquo; as the printer or destination. On a phone, tap Print and
@@ -89,7 +111,7 @@ export function PrintHeader({ name, input, today }: { name: string; input: Stude
         {clean ? `Score report for ${clean}` : 'Score report'}
       </p>
       <p className="mt-1 text-base text-ink-soft">
-        Made on {formatDate(today)}. Latest SAT {total} ({rw} Reading &amp; Writing / {math} Math), fall {' '}
+        Made on {formatDate(today)}. Best SAT {total} ({rw} Reading &amp; Writing / {math} Math), fall {' '}
         {input.entryYear === 2029 ? '2029 or later' : input.entryYear} entry, {input.applicantType} applicant,{' '}
         {input.round} round.
       </p>

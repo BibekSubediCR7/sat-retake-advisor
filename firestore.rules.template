@@ -34,11 +34,11 @@ service cloud.firestore {
         && isScore(d.math, 200, 800)
         && d.total == d.rw + d.math
         && d.attempts is int && d.attempts >= 1 && d.attempts <= __MAX_SITTINGS__
-        && d.grade in __GRADES__
+        && (d.grade == null || d.grade in __GRADES__)
         && d.entryYear in __ENTRY_YEARS__
         && d.applicantType in __APPLICANT_TYPES__
-        && d.round in __ROUNDS__
-        && d.country is string && d.country.matches('^[A-Z]{2}$')
+        && (d.round == null || d.round in __ROUNDS__)
+        && (d.country == null || (d.country is string && d.country.matches('^[A-Z]{2}$')))
         && d.schools is list
         && d.schools.size() >= 1 && d.schools.size() <= __MAX_SCHOOLS__
         && d.schools.toSet().size() == d.schools.size()

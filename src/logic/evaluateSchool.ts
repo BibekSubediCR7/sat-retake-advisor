@@ -103,8 +103,8 @@ export function evaluateSchool(
   const retakeLabel: RetakeLabel = timeline.status === 'no-time' && RETAKE_ADVICE.has(band) ? 'no-time' : band;
 
   if (totalRange.median.estimated) notes.push(NOTES.estimatedMedian);
-  // 4. Many attempts (all sittings, latest included).
-  if (sittings.length >= 3) notes.push(NOTES.manyAttempts);
+  // 4. Many attempts: the number of times taken (or the test dates entered, if more), best sitting included.
+  if (Math.max(input.sittings, sittings.length) >= 3) notes.push(NOTES.manyAttempts);
   // 5. Test-optional and below the 25th percentile.
   if (policy.value === 'optional' && S < totalRange.p25) notes.push(NOTES.applyWithoutScore);
 

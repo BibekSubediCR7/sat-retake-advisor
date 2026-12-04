@@ -9,12 +9,14 @@ export function toSubmissionRecord(input: StudentInput, anonId: string) {
     total: input.latest.total,
     rw: input.latest.rw,
     math: input.latest.math,
-    attempts: 1 + input.pastAttempts.length,
-    grade: input.grade,
+    attempts: input.sittings,
+    // No longer asked (v2): kept as null so old and new records share one shape.
+    grade: null,
     entryYear: input.entryYear,
     applicantType: input.applicantType,
     country: input.country,
-    round: input.round,
+    // The round is now picked in the report, after saving, so it isn't recorded.
+    round: null,
     schools: [...input.schoolIds],
   };
 }
