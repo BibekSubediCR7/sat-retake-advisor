@@ -8,7 +8,7 @@ exports[`buildReport (real data) > builds results in the chosen order with a ver
     "strongly",
   ],
   [
-    "harvard",
+    "caltech",
     "no-total",
     null,
   ],

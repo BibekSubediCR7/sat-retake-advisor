@@ -4,7 +4,7 @@ import { admitRateText, thirdPartyText } from './cardText';
 
 describe('third-party wording', () => {
   it('says which values came from BigFuture and when they were read', () => {
-    expect(thirdPartyText(real('florida-state'))).toBe(
+    expect(thirdPartyText(real('smith'))).toBe(
       "Not found on the school's own site: total SAT range, Reading and Writing range, Math range and admissions figures from BigFuture (College Board), read Dec 4, 2026. The site does not say which year these figures describe.",
     );
     expect(thirdPartyText(real('buffalo'))).toMatch(/^Not found on the school's own site: total SAT range from BigFuture/);

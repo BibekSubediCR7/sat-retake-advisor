@@ -98,8 +98,8 @@ describe('evaluateSchool: adjustments in order', () => {
     expect(r.totalRange?.median).toEqual({ value: 1365, estimated: true });
   });
 
-  it('no published total (Harvard): no label, section gaps still shown', () => {
-    const r = evaluateSchool(real('harvard'), withScore(740, 760), realDates, TODAY);
+  it('no published total (Caltech): no label, section gaps still shown', () => {
+    const r = evaluateSchool(real('caltech'), withScore(740, 760), realDates, TODAY);
     expect(r).toMatchObject({ status: 'no-total', retakeLabel: null, totalRange: null });
     expect(r.sectionGaps).toHaveLength(2);
   });

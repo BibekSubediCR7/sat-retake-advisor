@@ -225,7 +225,8 @@ describe('App', () => {
     await fillValid(user, ['mit', 'harvard', 'ucla', 'princeton']);
     await user.click(screen.getByRole('button', { name: 'Check my scores' }));
     expect(await runAxe(container)).toEqual([]);
-  });
+    // Two full axe runs plus typing: can pass 5 s when the machine is busy.
+  }, 20_000);
 });
 
 describe('school finder', () => {

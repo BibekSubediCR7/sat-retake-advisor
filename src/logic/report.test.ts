@@ -9,7 +9,7 @@ describe('buildReport (real data)', () => {
       entryYear: 2028,
       applicantType: 'international',
       round: 'RD',
-      schoolIds: ['mit', 'harvard', 'ucla', 'princeton', 'gatech', 'uw'],
+      schoolIds: ['mit', 'caltech', 'ucla', 'princeton', 'gatech', 'uw'],
     });
     const r = buildReport(input, realSchools, realDates, '2026-11-25');
     expect(r.results.map((x) => [x.schoolId, x.status, x.retakeLabel])).toMatchSnapshot();
