@@ -59,6 +59,10 @@ export function startState(hash: string, today: string): Start {
   return { ...saved, schoolIds: saved.schoolIds.filter((id) => schoolIds.has(id)), from: 'device', input: null, badShareLink: false };
 }
 
+const universityCount = schools.filter((s) => s.category !== 'liberal-arts-college').length;
+/** "136 US schools · 111 universities · 25 liberal arts colleges", counted from the data. */
+const schoolCountText = `${schools.length} US schools · ${universityCount} universities · ${schools.length - universityCount} liberal arts colleges`;
+
 function scrollAndFocus(id: string) {
   const el = document.getElementById(id);
   if (!el) return;
@@ -157,11 +161,10 @@ export default function App() {
           Reach, target or safety, school by school, from each school&rsquo;s own published data
         </p>
         <p className="mt-2 max-w-2xl text-base text-ink-soft">
-          Enter your SAT scores and the US universities on your list. For each school you see where your score falls
-          among its admitted students, whether it&rsquo;s a reach, target or safety by score, how much the school says
-          it weighs test scores, and whether a retake is worth it before that school&rsquo;s deadline. Every number comes from the school&rsquo;s latest Common Data Set
-          or its admissions website, with the link beside it.
+          Enter your SAT scores and your college list. For each school you see whether it&rsquo;s a reach, target or
+          safety by score, and whether a retake is worth it before its deadline.
         </p>
+        <p className={`mt-2 ${monoLabel} text-ink-muted`}>{schoolCountText}</p>
         <UsageLine />
       </header>
 
