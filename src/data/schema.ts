@@ -17,7 +17,6 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'georgetown.total.p25',
   'pomona.rw.p50',
   'jhu.total.p75',
-  'njit.rw.p25', // 598 from the shared compiled sheet (2026-12-04); confirm against NJIT's CDS
   // Printed this way in the 2025-26 CDS (read via Quadfile, 2026-12-04):
   'colorado-mines.total.p25', // 1115
   'colorado-mines.total.p75', // 1425
@@ -28,6 +27,7 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'davidson.rw.p75', // 755
   'davidson.math.p25', // 695
   'delaware.rw.p25', // 623 (official 2025-26 CDS, checked on the page image)
+  'njit.total.p25', // 1235 (official 2024-25 CDS spreadsheet, C9)
   // Listed this way on BigFuture (College Board), read 2026-12-04:
   'smith.total.p25', // 1408
   'smith.rw.p25', // 718
