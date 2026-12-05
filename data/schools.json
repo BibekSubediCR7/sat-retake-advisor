@@ -658,7 +658,7 @@
         "source": "https://admissions.duke.edu/resources/"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "score-choice",
     "selfReporting": "yes",
     "deadlines": {
@@ -675,6 +675,10 @@
         {
           "url": "https://admissions.duke.edu/resources/",
           "appliesTo": "2026-2027 admissions cycle"
+        },
+        {
+          "url": "https://admissions.duke.edu/apply/",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/duke-university"
@@ -687,14 +691,15 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": "We will always consider your highest score regardless of test type or test date",
+      "superscoreQuote": "Duke will consider the highest scores on each section of the SAT, regardless of the test date.",
       "scoreSendingQuote": "We do NOT require applicants to submit all of their test scores–just the ones necessary to fulfill the testing requirement",
       "notes": [
         "applicant/admit totals summed from male+female columns",
         "C8 checkbox column not recoverable from text; policy from printed narrative. C21 ED Yes; closing printed as '11 months 1 day' (spreadsheet date-format artifact, read as 11/1), notification '12 months 15 days' (12/15); no ED II. C22 EA 'N/A'. C14 'Jan. 2nd'.",
         "'Duke University will be test-optional for both first-year and transfer applicants in the 2026-2027 admissions cycle', including international students and merit-scholarship candidates (ROTC exceptions may apply). 'Superscore' term not used; the 'highest score' wording does not clearly say section-level combining, so marked not stated. 'Applicants may choose the Score Choice option for the SAT.' Official scores required only if enrolling.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://admissions.duke.edu/apply/: ED [\"11-01\"] -> [\"11-02\"]; RD \"01-02\" -> \"01-04\".",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X, confirmed visually)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X, confirmed visually).",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.duke.edu/apply/)."
       ]
     }
   },
@@ -7405,7 +7410,7 @@
         "source": "https://admissions.uga.edu/apply/first-year-applicants/first-year-faqs/"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -7424,6 +7429,10 @@
         {
           "url": "https://admissions.uga.edu/apply/deadlines/",
           "appliesTo": "dates and deadlines page read 2026-12-04"
+        },
+        {
+          "url": "https://admissions.uga.edu/apply/first-year-applicants/first-year-criteria/",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -7439,13 +7448,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "UGA superscores both exams, selecting the highest individual section scores across all attempts. For the SAT, this means we take your highest Reading and Writing score and highest Math score and combine them for your superscore total.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"No, UGA is not test-optional.\" (https://admissions.uga.edu/apply/first-year-applicants/first-year-faqs/)",
         "2026-12-04 admissions/deadlines: Deadlines page not year-labeled; UGA's fall 2027 EA posts (Oct-Nov 2026) match it. EA restrictiveness not stated.",
         "CDS C21/C22 dates for comparison: ED [], EA 10-15 (restrictive: No), RD 01-01.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/uga/2025-26, CC BY 4.0); official file: http://oir.uga.edu/wp-content/uploads/UGA_CDS_2025-2026.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/uga/2025-26, CC BY 4.0); official file: http://oir.uga.edu/wp-content/uploads/UGA_CDS_2025-2026.pdf.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.uga.edu/apply/first-year-applicants/first-year-criteria/)."
       ]
     }
   },
@@ -7582,7 +7592,7 @@
         "source": "https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "yes",
     "deadlines": {
@@ -7604,6 +7614,10 @@
         {
           "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html",
           "appliesTo": "dates and deadlines page read 2026-12-04"
+        },
+        {
+          "url": "https://admissions.miami.edu/undergraduate/about/FAQs/admission-process/index.html",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -7619,13 +7633,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "Do you superscore? Yes, we superscore both the ACT and SAT.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"UM requires standardized test scores as part of the undergraduate admission application.\" (https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html)",
         "2026-12-04 admissions/deadlines: Admission Plans page labeled 'Fall 2027 First-Year'. Architecture/some BFA applicants may submit a portfolio instead of scores. Class profile reports SAT 'superscore' ranges but no policy sentence was read, so superscore kept 'not stated'.",
         "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-05\"], EA 11-01 (restrictive: No), RD 01-05.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-miami/2025-26, CC BY 4.0); official file: https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-miami/2025-26, CC BY 4.0); official file: https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.miami.edu/undergraduate/about/FAQs/admission-process/index.html)."
       ]
     }
   },
@@ -7762,7 +7777,7 @@
         "source": "https://admissions.fsu.edu/first-year/apply"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "yes",
     "deadlines": {
@@ -7779,6 +7794,10 @@
         {
           "url": "https://admissions.fsu.edu/first-year/apply",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.fsu.edu/counselors",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/florida-state-university"
@@ -7791,14 +7810,15 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "When evaluating students for admission, we use the highest earned ACT, CLT, and SAT sub scores to calculate the highest ACT, CLT and/or SAT total score (a process known as \"super scoring\").",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"At least one test score must be submitted before the material deadline\" (https://admissions.fsu.edu/first-year/apply)",
         "2026-12-04 admissions/deadlines: ED is domestic only; EA is for Florida residents only. Deadlines table not year-labeled.",
         "2026-12-04: newest CDS available was 2018-19; too old to use, values left null.",
         "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1270-1410; rw 640-710; math 630-700; applied 78272, admitted 18954. No median listed, so the app estimates it.",
-        "2026-12-04: Official 2025-26 CDS web tables on FSU's Office of Institutional Research site (https://ir.fsu.edu/commondataset.aspx, year 2025-26, section C). C1: 85,469 applied, 20,364 admitted. C9: SAT total 1300/1360/1410, R&W 650/680/720, Math 630/670/710; 63.7% submitting SAT. C7 Standardized test scores = Important. Replaces the BigFuture values."
+        "2026-12-04: Official 2025-26 CDS web tables on FSU's Office of Institutional Research site (https://ir.fsu.edu/commondataset.aspx, year 2025-26, section C). C1: 85,469 applied, 20,364 admitted. C9: SAT total 1300/1360/1410, R&W 650/680/720, Math 630/670/710; 63.7% submitting SAT. C7 Standardized test scores = Important. Replaces the BigFuture values.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.fsu.edu/counselors)."
       ]
     }
   },
@@ -7935,7 +7955,7 @@
         "source": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "yes",
     "deadlines": {
@@ -7957,6 +7977,10 @@
         {
           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
           "appliesTo": "dates and deadlines page read 2026-12-04"
+        },
+        {
+          "url": "https://www.stevens.edu/page-basic/submit-your-test-scores",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -7972,13 +7996,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "Stevens considers the highest section scores across test dates, whether a superscored SAT or superscored ACT.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Test-optional through Fall 2029 first year student applicants.\" (https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students)",
         "2026-12-04 admissions/deadlines: Accelerated Pre-Medicine and Pre-Law applicants must submit scores. Timeline page not year-labeled.",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/stevens-institute-of-technology/2025-26, CC BY 4.0); official file: https://assets.stevens.edu/mviowpldu823/3JLtvZX6pLFpRC0HPNpdiW/fa3d7b4c149e41797b0734a1a23e904b/CDS-2025-2026-PDF_Final.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/stevens-institute-of-technology/2025-26, CC BY 4.0); official file: https://assets.stevens.edu/mviowpldu823/3JLtvZX6pLFpRC0HPNpdiW/fa3d7b4c149e41797b0734a1a23e904b/CDS-2025-2026-PDF_Final.pdf.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://www.stevens.edu/page-basic/submit-your-test-scores)."
       ]
     }
   },
@@ -8398,7 +8423,7 @@
         "source": "https://undergrad.admissions.rpi.edu/apply"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "yes",
     "deadlines": {
@@ -8416,6 +8441,10 @@
         {
           "url": "https://undergrad.admissions.rpi.edu/apply",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://admissions.rpi.edu/undergraduate/high-school-preparation",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -8431,13 +8460,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "If you take multiple tests, RPI will superscore the SAT, but will consider only the highest composite score on the ACT",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Any student who applies to attend Rensselaer Polytechnic Institute as an undergraduate in the fall of 2027 will be able to choose whether or not to submit SAT or ACT scores.\" (https://undergrad.admissions.rpi.edu/apply)",
         "2026-12-04 admissions/deadlines: Page heading 'Application Options - Fall 2027'. EA 'Extended to December 7'. B.S./M.D. program requires SAT/ACT.",
         "CDS C21/C22 dates for comparison: ED [\"11-01\",\"01-03\"], EA 12-01 (restrictive: No), RD 01-15.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/rpi/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/rpi/2025-26, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.rpi.edu/undergraduate/high-school-preparation)."
       ]
     }
   },
@@ -8659,7 +8689,7 @@
         "source": "https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -8701,7 +8731,7 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "We superscore, which means that if you choose to have test scores considered as part of your admissions review, when we are reviewing your application, we'll consider your best test scores.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"SAT/ACT test scores aren't required to apply to IU.\" (https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html)",
@@ -8709,7 +8739,8 @@
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: No), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 67647); left null, re-check C1 by hand.",
         "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/indiana-bloomington/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67658, admitted 52918. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 67658, admitted 52918. No median listed, so the app estimates it.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://bloomington.iu.edu/admissions/apply/freshman/test-optional.html)."
       ]
     }
   },
@@ -8939,7 +8970,7 @@
         "source": "https://admissions.uconn.edu/apply/first-year/"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -8960,6 +8991,10 @@
         {
           "url": "https://admissions.uconn.edu/apply/first-year/deadlines",
           "appliesTo": "dates and deadlines page read 2026-12-04"
+        },
+        {
+          "url": "https://admissions.uconn.edu/apply/first-year/instructions/",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -8975,13 +9010,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "If you would like to have your test score considered, we superscore the SAT and ACT by combining your highest section scores from multiple test dates.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"UConn is a test-optional institution for the foreseeable future.\" (https://admissions.uconn.edu/apply/first-year/)",
         "2026-12-04 admissions/deadlines: 'Applying for Fall 2027'. Dec 1 is the merit/Honors priority deadline (Storrs).",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: Yes), RD 07-31.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-connecticut/2025-26, CC BY 4.0); official file: https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-connecticut/2025-26, CC BY 4.0); official file: https://bpir.media.uconn.edu/wp-content/uploads/sites/3452/2026/08/UConn_CDS_2025_2026_WEB.pdf.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.uconn.edu/apply/first-year/instructions/)."
       ]
     }
   },
@@ -9540,7 +9576,7 @@
         "source": "https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -9576,13 +9612,14 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "we superscore the SAT and ACT, meaning we will combine your highest section scores from all test dates and review your best total score.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Our test-optional policy reflects our commitment to inclusivity and fairness in the admissions process\" (https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process)",
         "2026-12-04 admissions/deadlines: Homeschooled, narrative-evaluation and early-graduating applicants must submit scores. The page mentions ACT superscores only (SAT superscoring not stated). Plans: Nov 1 Binding (ED), Nov 1 Non-Binding (EA), Feb 1 Non-Binding (RD).",
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD 02-01.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/baylor-university/2025-26, CC BY 4.0); official file: https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/baylor-university/2025-26, CC BY 4.0); official file: https://ir.web.baylor.edu/sites/g/files/ecbvkj1621/files/2026-04/cds-pdf-2025-2026-final.pdf.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.web.baylor.edu/admission/incoming-freshman/test-optional-process)."
       ]
     }
   },
@@ -10263,7 +10300,7 @@
         "source": "https://admissions.missouri.edu/apply/freshmen/test-optional/"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -10282,6 +10319,10 @@
         {
           "url": "https://admissions.missouri.edu/apply/dates-deadlines/",
           "appliesTo": "dates and deadlines page read 2026-12-04"
+        },
+        {
+          "url": "https://admissions.missouri.edu/apply/freshmen/admission-requirements/",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -10306,7 +10347,7 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "Mizzou will use the superscores provided from ACT and calculate a superscore for all official SAT scores sent directly from College Board. We will use superscores for admission and scholarship decisions",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Freshman applicants for the Fall 2027 semester have the option of being reviewed with or without test scores.\" (https://admissions.missouri.edu/apply/freshmen/test-optional/)",
@@ -10314,7 +10355,8 @@
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14068); left null, re-check C1 by hand.",
         "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/university-of-missouri-columbia/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1150-1330; applied 24490, admitted 19218. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1150-1330; applied 24490, admitted 19218. No median listed, so the app estimates it.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://admissions.missouri.edu/apply/freshmen/admission-requirements/)."
       ]
     }
   },
@@ -11226,7 +11268,7 @@
         "source": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "not stated",
     "deadlines": {
@@ -11244,6 +11286,10 @@
         {
           "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://www.wesleyan.edu/admission/admission-faq.html",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -11267,7 +11313,7 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "If I submit my scores, do you superscore? Yes, Wesleyan will use the best evidence-based reading, writing, and math scores across any testing dates",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Wesleyan does not require most students to submit SAT or ACT scores as part of the application for admission.\" (https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html)",
@@ -11275,7 +11321,8 @@
         "CDS C21/C22 dates for comparison: ED [], EA null (restrictive: null), RD null.",
         "2026-12-04: C1 applied/admitted not read cleanly from the CDS extract (applied 0, admitted 14389); left null, re-check C1 by hand.",
         "2026-12-04: CDS 2024-25 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/wesleyan-university/2024-25, CC BY 4.0); the official file URL was not a stable school link, so sources.cds is empty.",
-        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 14389, admitted 2373. No median listed, so the app estimates it."
+        "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 14389, admitted 2373. No median listed, so the app estimates it.",
+        "2026-12-05 Superscore set to yes from the school's own page (https://www.wesleyan.edu/admission/admission-faq.html)."
       ]
     }
   },
@@ -11598,7 +11645,7 @@
         "source": "https://barnard.edu/admissions/the-application-process"
       }
     ],
-    "superscore": "not stated",
+    "superscore": "yes",
     "scoreSending": "not stated",
     "selfReporting": "yes",
     "deadlines": {
@@ -11615,6 +11662,10 @@
         {
           "url": "https://barnard.edu/admissions/the-application-process",
           "appliesTo": "admissions page read 2026-12-04 (fall 2027 cycle)"
+        },
+        {
+          "url": "https://barnard.edu/admissions/testing",
+          "appliesTo": "superscore page read 2026-12-05"
         }
       ],
       "other": [
@@ -11638,7 +11689,7 @@
     "meta": {
       "policyCycle": "2026-27 (fall 2027 entry)",
       "recentChange": null,
-      "superscoreQuote": null,
+      "superscoreQuote": "Barnard superscores both the SAT and ACT. For the SAT, we will use the highest score in each section of each exam sitting.",
       "scoreSendingQuote": null,
       "notes": [
         "2026-12-04 policy: \"Barnard will continue to be test-optional through 2027\" (https://barnard.edu/admissions/the-application-process)",
@@ -11647,7 +11698,8 @@
         "2026-12-04: C9 % submitting SAT came out as 0.38 (unclear if a fraction or a percent); left null.",
         "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/barnard/2025-26, CC BY 4.0); official file: https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf.",
         "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): applied 11836, admitted 1046. No median listed, so the app estimates it.",
-        "2026-12-04: % submitting SAT = 38% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported')."
+        "2026-12-04: % submitting SAT = 38% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
+        "2026-12-05 Superscore set to yes from the school's own page (https://barnard.edu/admissions/testing)."
       ]
     }
   },
