@@ -5469,7 +5469,7 @@
       "policy": [
         {
           "url": "https://www.smcm.edu/ir/data/cds/",
-          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+          "appliesTo": "source cited for the fall 2027 policy"
         }
       ],
       "other": [
@@ -5479,7 +5479,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/st-marys-college-of-maryland"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "needs-official-check"
     },
     "verified": false,
@@ -5554,7 +5554,7 @@
       "policy": [
         {
           "url": "https://catalog.umbc.edu/content.php?catoid=33&navoid=2243",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5564,7 +5564,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/university-of-maryland-baltimore-county"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -5644,7 +5644,7 @@
       "policy": [
         {
           "url": "https://catalogue.loyola.edu/content.php?catoid=35&navoid=1248",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5653,7 +5653,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/loyola-university-maryland"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -5730,7 +5730,7 @@
       "policy": [
         {
           "url": "https://www.american.edu/admissions/first-year/index.cfm",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5740,7 +5740,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/american-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -5816,7 +5816,7 @@
       "policy": [
         {
           "url": "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/first-year-applicants/application-checklist/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5826,7 +5826,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/college-of-william-and-mary"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -5899,7 +5899,7 @@
       "policy": [
         {
           "url": "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/freshman-admissions/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5910,7 +5910,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/university-of-delaware"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -5988,7 +5988,7 @@
       "policy": [
         {
           "url": "https://admission.richmond.edu/process/materials/index.html",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -5998,7 +5998,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/university-of-richmond"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6070,7 +6070,7 @@
       "policy": [
         {
           "url": "https://www.vt.edu/content/vt_edu/en/admissions/frequently-asked-questions/test-optional.html",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6167,7 +6167,7 @@
       "policy": [
         {
           "url": "https://www.bucknell.edu/admissions-aid/admissions-dates-deadlines",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6177,7 +6177,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/bucknell-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6253,7 +6253,7 @@
       "policy": [
         {
           "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/standardized-tests",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6263,7 +6263,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/drexel-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6339,7 +6339,7 @@
       "policy": [
         {
           "url": "https://admissions.lafayette.edu/apply/?utm_source=hp-button&utm_medium=website&utm_id=homepage-apply",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6349,7 +6349,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/lafayette-college"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6423,7 +6423,7 @@
       "policy": [
         {
           "url": "https://www.njit.edu/admissions",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6433,7 +6433,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/new-jersey-institute-of-technology"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6508,7 +6508,7 @@
       "policy": [
         {
           "url": "https://www.psu.edu/admission/undergraduate/how-to-apply?brid=8Hjlo-4jTlbdmAAm8GeNiQ",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6518,7 +6518,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/penn-state-university-park"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6594,7 +6594,7 @@
       "policy": [
         {
           "url": "https://admissions.pitt.edu/first-year-student/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -6693,13 +6693,13 @@
       "policy": [
         {
           "url": "https://www.colgate.edu/admission-aid/apply/early-decision",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/colgate-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6776,13 +6776,13 @@
       "policy": [
         {
           "url": "https://test.fordham.edu/undergraduate-admission/apply/how-to-apply/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/fordham-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6854,13 +6854,13 @@
       "policy": [
         {
           "url": "https://www.binghamton.edu/admissions/undergraduate/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/suny-at-binghamton"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -6935,13 +6935,13 @@
       "policy": [
         {
           "url": "https://www.stonybrook.edu/undergraduate-admissions/first-year/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/suny-university-at-stony-brook"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7019,13 +7019,13 @@
       "policy": [
         {
           "url": "https://www.syracuse.edu/admissions-aid/application-process/undergraduate/first-year/requirements/",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/syracuse-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7097,13 +7097,13 @@
       "policy": [
         {
           "url": "https://open.clemson.edu/cds/18",
-          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+          "appliesTo": "source cited for the fall 2027 policy"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/clemson-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "needs-official-check"
     },
     "verified": false,
@@ -7177,13 +7177,13 @@
       "policy": [
         {
           "url": "https://www.purdue.edu/idata/products-services/common-data-set/",
-          "appliesTo": "source cited by the tutor sheet for the fall 2027 policy"
+          "appliesTo": "source cited for the fall 2027 policy"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/purdue-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "needs-official-check"
     },
     "verified": false,
@@ -7261,7 +7261,7 @@
       "policy": [
         {
           "url": "https://admission.tulane.edu/apply/deadlines-forms",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "other": [
@@ -7270,7 +7270,7 @@
       "location": "https://bigfuture.collegeboard.org/colleges/tulane-university"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,
@@ -7343,13 +7343,13 @@
       "policy": [
         {
           "url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/documents/2026-2027_application_guide.pdf",
-          "appliesTo": "admissions page (tutor sheet, fall 2027 cycle)"
+          "appliesTo": "admissions page (fall 2027 cycle)"
         }
       ],
       "location": "https://bigfuture.collegeboard.org/colleges/university-of-south-carolina-columbia"
     },
     "status": {
-      "scores": "tutor-sheet",
+      "scores": "compiled-sheet",
       "policy": "official-site-read"
     },
     "verified": false,

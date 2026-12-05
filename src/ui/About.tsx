@@ -110,7 +110,7 @@ export function About() {
               <strong className="text-ink">SAT ranges, admit rates and how much test scores count:</strong> each
               school&rsquo;s latest Common Data Set (sections C1, C7 and C9), the standard report schools publish
               themselves. The year is shown on each school. For some schools added in December 2026 the numbers come
-              from a tutor&rsquo;s compiled sheet or a public archive of Common Data Sets; they are being checked
+              from shared, compiled Common Data Set figures or a public archive of Common Data Sets; they are being checked
               against the school&rsquo;s own file, and each card links its source.
             </li>
             <li>

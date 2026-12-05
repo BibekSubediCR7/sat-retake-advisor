@@ -80,7 +80,7 @@ export function SchoolCard({
   const status = timelineStatusText(r.timeline);
   const optionalNote = optionalRangeNote(r, school);
   const tp = school.sources.thirdParty;
-  // A school-side source still applies when some values came from its CDS (or the tutor sheet).
+  // A school-side source still applies when some values came from its CDS (or the compiled sheet).
   const schoolSource = school.sources.cds ?? school.sources.other?.[0] ?? null;
 
   return (

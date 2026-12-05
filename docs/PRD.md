@@ -141,7 +141,7 @@ Every value carries its source URL and data year. A value with no official sourc
 
 **Files**
 
-- `data/schools.json` — 61 schools collected Nov 25, 2026; 75 more added Dec 4, 2026 (23 from a tutor's spreadsheet, 52 from Common Data Sets and admissions pages), 136 in all. Needs conversion of `testPolicy` to the per-year list below, using each record's `recentChange` text.
+- `data/schools.json` — 61 schools collected Nov 25, 2026; 75 more added Dec 4, 2026 (23 from a shared compiled spreadsheet, used with permission; 52 from Common Data Sets and admissions pages), 136 in all. Needs conversion of `testPolicy` to the per-year list below, using each record's `recentChange` text.
 - `data/sat-dates.json` — official test dates from December 2026 onward, with score release dates where published.
 - `docs/CHECKLIST.md` — what a human must verify before launch.
 
