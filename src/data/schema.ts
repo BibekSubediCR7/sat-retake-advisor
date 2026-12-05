@@ -17,7 +17,7 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'georgetown.total.p25',
   'pomona.rw.p50',
   'jhu.total.p75',
-  'njit.rw.p25', // 598 from the tutor sheet (2026-12-04); confirm against NJIT's CDS
+  'njit.rw.p25', // 598 from the shared compiled sheet (2026-12-04); confirm against NJIT's CDS
   // Printed this way in the 2025-26 CDS (read via Quadfile, 2026-12-04):
   'colorado-mines.total.p25', // 1115
   'colorado-mines.total.p75', // 1425
@@ -112,7 +112,7 @@ export const schoolSchema = z.object({
   sources: z.object({
     cds: httpsUrl.nullable(),
     policy: z.array(z.object({ url: httpsUrl, appliesTo: z.string() })).min(1),
-    /** Further sources the values came from (e.g. the tutor sheet's "Other sources"). */
+    /** Further sources the values came from (e.g. the compiled sheet's "Other sources"). */
     other: z.array(httpsUrl).optional(),
     /** Where city and state were read (the school's BigFuture page). */
     location: httpsUrl,
@@ -130,9 +130,9 @@ export const schoolSchema = z.object({
       .optional(),
   }),
   status: z.object({
-    /** tutor-sheet = imported from a tutor's spreadsheet (2026-12-04), to re-check against the official CDS later. */
+    /** compiled-sheet = imported from a shared compiled spreadsheet (2026-12-04, used with permission), to re-check against the official CDS later. */
     /** third-party = SAT ranges from sources.thirdParty, because the school publishes none we could find. */
-    scores: z.enum(['official-cds-read', 'tutor-sheet', 'third-party', 'needs-official-check']),
+    scores: z.enum(['official-cds-read', 'compiled-sheet', 'third-party', 'needs-official-check']),
     policy: z.enum(['official-site-read', 'needs-official-check']),
   }),
   verified: z.boolean(),
@@ -267,8 +267,8 @@ export function checkSchools(input: unknown): { errors: DataIssue[]; warnings: D
     if (tp) {
       warnings.push({ where: at('sources.thirdParty'), message: `${tp.fields.join(', ')} from ${tp.name}, not the school's own site` });
     }
-    if (s.status.scores === 'tutor-sheet') {
-      warnings.push({ where: at('status.scores'), message: 'from the tutor sheet; re-check against the official CDS' });
+    if (s.status.scores === 'compiled-sheet') {
+      warnings.push({ where: at('status.scores'), message: 'from the compiled sheet; re-check against the official CDS' });
     }
     for (const u of new Set([s.sources.cds, ...s.sources.policy.map((p) => p.url), ...(s.sources.other ?? [])])) {
       if (u?.startsWith('http://')) warnings.push({ where: at('sources'), message: `insecure URL kept as recorded: ${u}` });

@@ -49,7 +49,7 @@ The other 21 were read on 2026-11-26 (values and notes in docs/CDS-FILL-IN.md).
 
 ## 5. Schools added 2026-12-04 (75): what still needs a check
 
-**From the tutor's spreadsheet (23, `status.scores: "tutor-sheet"`):** Purdue, Tulane, William & Mary, Virginia Tech, Richmond, Penn State, Pitt, Stony Brook, Binghamton, Syracuse, Colgate, Bucknell, Lafayette, UMBC, St. Mary's College of Maryland, Loyola Maryland, Fordham, Clemson, Delaware, American, Drexel, NJIT, South Carolina.
+**From the shared compiled spreadsheet (23, `status.scores: "compiled-sheet"`, used with permission):** Purdue, Tulane, William & Mary, Virginia Tech, Richmond, Penn State, Pitt, Stony Brook, Binghamton, Syracuse, Colgate, Bucknell, Lafayette, UMBC, St. Mary's College of Maryland, Loyola Maryland, Fordham, Clemson, Delaware, American, Drexel, NJIT, South Carolina.
 - Accepted as correct by Bibek. Re-read admit rate, SAT 25/50/75 and C7 against each school's official CDS when there is time; her links are kept in `sources.cds`, `sources.policy` and `sources.other`.
 - Not in her sheet, so empty or "not stated": applied/admitted counts, % submitting SAT, score sending, self-reporting, EA type.
 - NJIT: Reading & Writing 25th is 598 in her sheet (allowlisted; confirm against NJIT's CDS).
