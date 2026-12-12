@@ -112,6 +112,10 @@ const head = (title: string, description: string, canonical: string, extra = '')
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${canonical}" />
 <meta name="twitter:card" content="summary" />
+<meta property="og:image" content="${SITE_URL}/logo-512.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Playfair+Display:wght@600..900&family=Source+Serif+4:wght@400..700&display=swap" />

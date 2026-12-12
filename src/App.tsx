@@ -174,8 +174,11 @@ export default function App() {
         Skip to the form
       </a>
       <header className="mx-auto max-w-[1200px] px-4 pb-4 pt-6 sm:pt-8 print:hidden">
-        <p className={`${monoLabel} text-ink-muted`}>Free tool · Digital SAT Questions</p>
-        <h1 className="mt-1 font-scoreDisplay text-3xl font-black text-ink sm:text-4xl">SAT Retake Advisor</h1>
+        <p className={`${monoLabel} text-ink-muted`}>Free SAT retake tool · Digital SAT Questions</p>
+        <div className="mt-1 flex items-center gap-3">
+          <img src="/favicon.svg" alt="" width={48} height={48} className="h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
+          <h1 className="font-scoreDisplay text-3xl font-black text-ink sm:text-4xl">SAT Retake Advisor</h1>
+        </div>
         <p className="mt-1 font-scoreSerif text-lg italic text-ink">
           Reach, target or safety, school by school, from each school&rsquo;s own published data
         </p>
