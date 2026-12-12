@@ -111,3 +111,10 @@ Each record has `sources.thirdParty` (name, link, date read, and exactly which v
 
 - "Suggest a school to add" saves `schoolSuggestions` documents (name, optional state code, optional https link; create-only). Read them in the Firebase console. Deploy the rules first (`npm run deploy:rules`).
 - `npm run build` now also writes `/sat/<id>/` pages, `/sat/`, `sitemap.xml`, `robots.txt` and `llms.txt` (scripts/build-seo.ts). After deploying, submit `https://app.satretake.workers.dev/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+
+## 11. Superscore and score-sending search (2026-12-12)
+
+- Read every policy page on file for the 16 "superscore not stated" and 83 "score sending not stated" schools (150 pages, plus site-limited searches on each school's own domain). No school's current page states an SAT superscore policy for the 16. Pomona, Howard, FIU, American and Minnesota state an ACT policy only (noted in `meta.notes`).
+- Score sending: no school's current page states one. Most accept self-reported scores and simply superscore what they receive.
+- BigFuture shows neither field. College Board shows each college's "score-use practices" only inside a signed-in College Board account when sending scores. PrepScholar, Clastify and similar sites list "Highest Section" for most schools by default; not used (not a school or College Board source).
+- Next step: email the admissions offices (one question each), or read the score-use practices in a College Board account.

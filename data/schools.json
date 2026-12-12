@@ -4946,7 +4946,8 @@
         "Permanently test-optional (faculty vote fall 2023). Applicants who opt in self-report scores in the Pomona applicant portal after submitting; official reports only for admitted/enrolling students. If submitting ACT, must include Science section. SAT superscoring is NOT stated on the pomona.edu page fetched; Pomona's QuestBridge partner page (non-.edu) says Pomona superscores both SAT and ACT. If applicant opts out, scores are not considered even if received.",
         "2026-11-26 CDS read (docs/CDS-FILL-IN.md): Tableau CDS 2025-26 (Bibek's screenshots). No C1 totals printed: applied = 5,365 + 7,096 + 9, admitted = 418 + 471 + 1. R&W median printed as 755 (kept as printed).",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.pomona.edu/admissions/paths-apply: unchanged.",
-        "2026-11-26 CDS 2025-26 C7 'Standardized test scores' = Considered (read by Bibek from the school's official CDS)."
+        "2026-11-26 CDS 2025-26 C7 'Standardized test scores' = Considered (read by Bibek from the school's official CDS).",
+        "2026-12-12: admissions page says only that the College will superscore section scores across both versions of the ACT; nothing about the SAT, so superscore stays not stated."
       ]
     }
   },
@@ -5228,7 +5229,8 @@
         "Linked from wellesley.edu OIR public-data page ('Common Data Set 2025/2026'). C1 totals printed: 8506 applied, 1258 admitted (all women; men/unknown 0). C9 SAT 44% (253 students), ACT 18% (103). C8A Yes but the checked policy column did not extract; only a link to wellesley.edu admission FAQ on testing; cycle text truncated -> testPolicyCDS null. C8E score deadline 15-Jan. C21 ED I close 11/1 (notify mid-Dec), ED II close 1/5 (notify mid-Feb); mapping by label order. C22 EA No. C14 closing 1/8.",
         "Applicants 'may submit self-reported scores with their application, but must provide official scores upon enrollment.' 'SAT-ACT Score Choice Form' in portal only switches consider/do-not-consider before round deadline — not a sitting-selection policy. Superscoring not stated on official pages checked. Wellesley does not require an English proficiency exam. Recommends finishing testing by end of junior year.",
         "2026-11-26 deadlines checked against the 2026-27 admissions page https://www.wellesley.edu/admission-aid/apply/first-year-applicants (read by Bibek): ED I Nov 1, 2026; ED II Jan 5, 2027; Regular Decision Jan 8, 2027; no Early Action. Dates unchanged; eaType null -> \"not offered\".",
-        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X, confirmed visually)."
+        "2026-11-26 CDS C7 'Standardized test scores' = Considered (X, confirmed visually).",
+        "2026-12-12: admissions pages are behind a bot check; not read. Third-party sites claim superscoring, not used."
       ]
     }
   },
@@ -5761,7 +5763,8 @@
         "Imported 2026-12-04 from a tutor's spreadsheet (SAT-Retake-Guide-School-Data.xlsx), accepted by Bibek as correct; not yet re-read against the official CDS. Admit rate only (no applied/admitted counts); % submitting SAT not in the sheet.",
         "Tutor sheet policy note: Test-optional; applicants choose whether to submit SAT® or ACT scores, with no disadvantage for merit awards or special academic programs if they do not.",
         "2026-12-04: % submitting SAT = 16% from the school's 2025-26 CDS item C9 (C.901), as extracted by Quadfile's public CDS API (value flagged 'reported').",
-        "2026-12-05: Re-read against the school's official 2025-26 CDS (https://www.american.edu/provost/oira/upload/cds-pdf-2025-2026_pdf_american-university_web_final_04-23-26.pdf): SAT ranges, C7 and admit rate match the shared compiled sheet; applicants 20960, admitted 13741 added from C1/C9. Aggregator links from the sheet removed."
+        "2026-12-05: Re-read against the school's official 2025-26 CDS (https://www.american.edu/provost/oira/upload/cds-pdf-2025-2026_pdf_american-university_web_final_04-23-26.pdf): SAT ranges, C7 and admit rate match the shared compiled sheet; applicants 20960, admitted 13741 added from C1/C9. Aggregator links from the sheet removed.",
+        "2026-12-12: AU pages found say it superscores the ACT (Core and Classic); nothing found about the SAT, so superscore stays not stated."
       ]
     }
   },
@@ -8292,7 +8295,8 @@
         "2026-12-04 admissions/deadlines: Superscore: the FAQ only says UMN \"does not accept and will not use ACT superscores\"; nothing about the SAT. Self-reporting is described for ACT only. Early Action I Nov 1 (used here), Early Action II Dec 1, Regular Jan 1; no Early Decision.",
         "2026-12-04: the 2025-26 CDS extract for Minnesota is garbled (applied 1744, SAT 1158/1195/1248); all CDS values left null until read by hand from the official PDF.",
         "2026-12-04 Not found on the school's own site or CDS; read from BigFuture (College Board, figures supplied by the college, data year not stated): total 1300-1500; rw 640-730; math 660-770; applied 41496, admitted 33091. No median listed, so the app estimates it.",
-        "2026-12-04: C7 from the Twin Cities 2024-25 CDS (https://idr.umn.edu/sites/idr.umn.edu/files/cds_2024_2025_tc_2.pdf, page image): Standardized test scores = Considered. The 2025-26 file in the Quadfile archive is the Rochester campus CDS (cds_2025_2026_ro_0.pdf), so its 100% SAT figure was not used; the Twin Cities 2025-26 file is behind a bot check."
+        "2026-12-04: C7 from the Twin Cities 2024-25 CDS (https://idr.umn.edu/sites/idr.umn.edu/files/cds_2024_2025_tc_2.pdf, page image): Standardized test scores = Considered. The 2025-26 file in the Quadfile archive is the Rochester campus CDS (cds_2025_2026_ro_0.pdf), so its 100% SAT figure was not used; the Twin Cities 2025-26 file is behind a bot check.",
+        "2026-12-12: admissions page says \"The UMN does not accept and will not use ACT superscores\" and section retakes cannot create a superscore; nothing about SAT superscoring, so superscore stays not stated."
       ]
     }
   },
@@ -8645,7 +8649,8 @@
         "2026-12-04 policy: \"For the 2027-28 admission cycle, SAT/ACT test scores are not required to render a first year admission application complete.\" (https://admission.howard.edu/undergraduate/admission-policy)",
         "2026-12-04 admissions/deadlines: First-year page says 'Fall 2027 Application now open.' Howard states it does not super-score the ACT; SAT superscoring not stated. Self-reported scores not considered.",
         "CDS C21/C22 dates for comparison: ED [\"11-15\"], EA 11-15 (restrictive: No), RD 02-01.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/howard-university/2025-26, CC BY 4.0); official file: https://ira.howard.edu/sites/ira.howard.edu/files/2026-06/CDS%20PDF%202526_06.25.26.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/howard-university/2025-26, CC BY 4.0); official file: https://ira.howard.edu/sites/ira.howard.edu/files/2026-06/CDS%20PDF%202526_06.25.26.pdf.",
+        "2026-12-12: admissions page says \"We do not super-score the ACT exam\"; nothing about the SAT, so superscore stays not stated."
       ]
     }
   },
@@ -10794,7 +10799,8 @@
         "2026-12-04 policy: \"Step 1 of the first-year application: \"Take the SAT, ACT or CLT ... no later than the fall of their senior year.\" (https://admissions.fiu.edu/how-to-apply/freshman-applicant/index.html)",
         "2026-12-04 admissions/deadlines: Fall 2027 labeled. Page lists 'Take the SAT, ACT, and/or CLT' as step 1 but does not state required/optional. Second round Dec 16, 2026; final deadline Mar 2, 2027. Recorded as required: the page makes the test step 1 and refers to the score used \"to be eligible for admission\" (Florida public universities, BOG 6.002), but never uses the word \"required\". FIU superscores the ACT; SAT superscoring not stated.",
         "CDS C21/C22 dates for comparison: ED [], EA 11-03 (restrictive: null), RD 03-04.",
-        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/florida-international-university/2025-26, CC BY 4.0); official file: https://aim.fiu.edu/cds/CDS2025.pdf."
+        "2026-12-04: CDS 2025-26 values (C1, C7, C9) taken from Quadfile's reproduction of the school's CDS (https://www.quadfile.org/schools/florida-international-university/2025-26, CC BY 4.0); official file: https://aim.fiu.edu/cds/CDS2025.pdf.",
+        "2026-12-12: admissions page describes an ACT composite super-score only; nothing about the SAT, so superscore stays not stated."
       ]
     }
   },
