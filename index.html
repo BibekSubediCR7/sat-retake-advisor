@@ -8,12 +8,21 @@
       content="Free SAT tool: reach, target or safety at 137 top US colleges, how much each weighs test scores, and whether to retake, from each school's latest Common Data Set, with sources."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="SAT Retake Advisor" />
+    <meta property="og:title" content="Should I Retake the SAT? SAT Retake Advisor" />
     <meta
       property="og:description"
       content="Reach, target or safety, school by school, plus how much each school weighs test scores, from its own published data. Free, with a source link for every number."
     />
-    <title>SAT Retake Advisor</title>
+    <title>Should I Retake the SAT? Free School-by-School Check | SAT Retake Advisor</title>
+    <link rel="canonical" href="https://app.satretake.workers.dev/" />
+    <meta property="og:url" content="https://app.satretake.workers.dev/" />
+    <meta property="og:site_name" content="SAT Retake Advisor" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Should I Retake the SAT? SAT Retake Advisor" />
+    <meta name="theme-color" content="#f3ede1" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SAT Retake Advisor", "url": "https://app.satretake.workers.dev/", "description": "Free tool that tells students, school by school, whether their SAT score is a reach, target or safety and whether a retake is worth it before each deadline.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "creator": {"@type": "Person", "name": "Bibek Subedi"}, "publisher": {"@type": "Organization", "name": "Digital SAT Questions"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I retake the SAT?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on each school on your list. If your score is below a school's median and an SAT date's scores come out before that school's deadline, a retake can help. If you are at or above the median everywhere, a retake rarely changes much. SAT Retake Advisor checks this school by school, for free."}}, {"@type": "Question", "name": "What makes a college a reach, target or safety by SAT score?", "acceptedAnswer": {"@type": "Answer", "text": "Reach: your score is below the school's median, or the school admits under 15%. Target: from the median up to the 75th percentile. Safety: at or above the 75th percentile at a school that admits at least 30%. This is based on score ranges only, not a chance of admission."}}, {"@type": "Question", "name": "Where does the SAT data come from?", "acceptedAnswer": {"@type": "Answer", "text": "Each school's Common Data Set and admissions pages, with a source link for every number. When a school publishes nothing, the tool says Not published instead of guessing."}}, {"@type": "Question", "name": "Is SAT Retake Advisor free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No login, no ads, and no personal data stored."}}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,7 +31,28 @@
     />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown until the app loads, and read by crawlers that don't run JavaScript. -->
+      <div class="mx-auto max-w-[1200px] px-4 py-8 font-scoreSerif text-ink">
+        <h1 class="font-scoreDisplay text-4xl font-black">SAT Retake Advisor</h1>
+        <p class="mt-2 text-base">
+          Should you retake the SAT? Enter your scores and your college list to see, for each school, whether your
+          score is a reach, target or safety and whether a retake is worth it before its deadline. Free, no login.
+        </p>
+        <p class="mt-2 text-base"><a href="/sat/">SAT score ranges for every school in the tool</a></p>
+        <div class="mt-4 text-base">
+          <h2 class="font-scoreDisplay text-2xl font-bold">Questions</h2>
+          <h3 class="mt-3 font-bold">Should I retake the SAT?</h3>
+          <p>It depends on each school on your list. If your score is below a school's median and an SAT date's scores come out before that school's deadline, a retake can help. If you are at or above the median everywhere, a retake rarely changes much. SAT Retake Advisor checks this school by school, for free.</p>
+          <h3 class="mt-3 font-bold">What makes a college a reach, target or safety by SAT score?</h3>
+          <p>Reach: your score is below the school's median, or the school admits under 15%. Target: from the median up to the 75th percentile. Safety: at or above the 75th percentile at a school that admits at least 30%. This is based on score ranges only, not a chance of admission.</p>
+          <h3 class="mt-3 font-bold">Where does the SAT data come from?</h3>
+          <p>Each school's Common Data Set and admissions pages, with a source link for every number. When a school publishes nothing, the tool says Not published instead of guessing.</p>
+          <h3 class="mt-3 font-bold">Is SAT Retake Advisor free?</h3>
+          <p>Yes. No login, no ads, and no personal data stored.</p>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
     <!-- Cloudflare Web Analytics: cookie-free page-view counts; the token is public. -->
     <script

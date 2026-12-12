@@ -212,7 +212,7 @@ describe('App', () => {
     await fillValid(user, ['mit']);
     await user.click(screen.getByRole('button', { name: 'Check my scores' }));
     await user.click(screen.getByRole('button', { name: /Report an error for Massachusetts/ }));
-    const dialog = within(document.querySelector('dialog')!);
+    const dialog = within(document.querySelector<HTMLElement>('dialog[aria-labelledby="report-error-title"]')!);
     expect(dialog.getByRole('heading', { name: 'Massachusetts Institute of Technology' })).toBeTruthy();
     await user.selectOptions(dialog.getByLabelText('Which value is wrong?'), 'Admit rate');
     await user.type(dialog.getByLabelText('Correct value'), '4.5%');
@@ -223,6 +223,32 @@ describe('App', () => {
     await user.type(dialog.getByLabelText('Official source link'), 'https://example.edu/cds');
     await user.click(dialog.getByRole('button', { name: 'Send report' }));
     expect(dialog.getByRole('status').textContent).toMatch(/Error reports open soon/);
+  });
+
+  it('puts the school from a school page link on the list and cleans the address', () => {
+    window.history.replaceState(null, '', '/?school=florida-poly');
+    render(<App />);
+    expect(form().getByText('Florida Polytechnic University')).toBeTruthy();
+    expect(window.location.search).toBe('');
+    expect(screen.getByRole('link', { name: /SAT score ranges for all \d+ schools/ }).getAttribute('href')).toBe('/sat/');
+  });
+
+  it('suggest-a-school dialog checks the name and link, then thanks the user', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Suggest a school to add' }));
+    const dialog = within(document.querySelector<HTMLElement>('dialog[aria-labelledby="suggest-school-title"]')!);
+    await user.click(dialog.getByRole('button', { name: 'Send suggestion' }));
+    expect(dialog.getByText('Enter the school’s name.')).toBeTruthy();
+    await user.type(dialog.getByLabelText('School name'), 'Florida Polytechnic University');
+    await user.selectOptions(dialog.getByLabelText('State (optional)'), 'FL');
+    await user.type(dialog.getByLabelText('School website (optional)'), 'http://floridapoly.edu');
+    await user.click(dialog.getByRole('button', { name: 'Send suggestion' }));
+    expect(dialog.getByText('Use an https:// link.')).toBeTruthy();
+    await user.clear(dialog.getByLabelText('School website (optional)'));
+    await user.type(dialog.getByLabelText('School website (optional)'), 'https://floridapoly.edu');
+    await user.click(dialog.getByRole('button', { name: 'Send suggestion' }));
+    expect(dialog.getByRole('status').textContent).toMatch(/Suggestions open soon/);
   });
 
   it('links the set config values, including the donation page', () => {

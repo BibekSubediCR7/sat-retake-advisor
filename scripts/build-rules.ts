@@ -12,6 +12,7 @@ import {
   ROUNDS,
 } from '../src/logic/types';
 import { ERROR_FIELDS, MAX_URL, MAX_VALUE } from '../src/logic/errorReport';
+import { MAX_SUGGESTION_NAME, MAX_SUGGESTION_URL } from '../src/logic/schoolSuggestion';
 
 export function renderRules(): string {
   const template = readFileSync('firestore.rules.template', 'utf8');
@@ -30,6 +31,8 @@ export function renderRules(): string {
     __MAX_SCHOOLS__: String(MAX_SCHOOLS),
     __MAX_VALUE__: String(MAX_VALUE),
     __MAX_URL__: String(MAX_URL),
+    __MAX_SUGGESTION_NAME__: String(MAX_SUGGESTION_NAME),
+    __MAX_SUGGESTION_URL__: String(MAX_SUGGESTION_URL),
   };
   for (const v of [...schools.map((s) => s.id), ...GRADES, ...APPLICANT_TYPES, ...ROUNDS, ...ERROR_FIELDS]) {
     if (/['\\]/.test(v)) throw new Error(`Value can't be put in a rules string: ${v}`);

@@ -15,7 +15,8 @@
     "exactOptionalPropertyTypes": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "types": ["node"]
+    "types": ["node"],
+    "jsx": "react-jsx"
   },
   "include": ["vite.config.ts", "vitest.rules.config.ts", "scripts", "tests"]
 }

@@ -18,9 +18,10 @@ import { emptyForm, type FormState } from './ui/form/formState';
 import { clearSaved, loadSaved, saveInputs } from './ui/savedInputs';
 import { decodeShare, inputToForm } from './ui/shareLink';
 import { SchoolFinder } from './ui/finder/SchoolFinder';
-import { monoLabel } from './ui/parts/styles';
 import { Report } from './ui/report/Report';
 import { ReportErrorDialog } from './ui/ReportErrorDialog';
+import { SuggestSchoolDialog } from './ui/SuggestSchoolDialog';
+import { monoLabel, secondaryButton, textLink } from './ui/parts/styles';
 import { UsageLine } from './ui/UsageLine';
 import { todayLocal } from './ui/today';
 
@@ -46,7 +47,19 @@ interface Start {
 }
 
 /** What the page opens with: a share link (#r=…), else what this device remembers, else empty. */
-export function startState(hash: string, today: string): Start {
+/** "?school=mit" from a school page: that school goes on the list (once, if it exists). */
+function withLinkedSchool(start: Start, search: string): Start {
+  const id = new URLSearchParams(search).get('school');
+  if (!id || !schoolIds.has(id) || start.schoolIds.includes(id) || start.schoolIds.length >= MAX_SCHOOLS) return start;
+  return { ...start, schoolIds: [...start.schoolIds, id] };
+}
+
+export function startState(hash: string, today: string, search = ''): Start {
+  const start = startFromHashOrDevice(hash, today);
+  return start.from === 'share' ? start : withLinkedSchool(start, search);
+}
+
+function startFromHashOrDevice(hash: string, today: string): Start {
   const empty: Start = { form: emptyForm, schoolIds: [], round: 'RD', from: null, input: null, badShareLink: false };
   if (hash.startsWith('#r=')) {
     const decoded = decodeShare(hash);
@@ -73,11 +86,12 @@ function scrollAndFocus(id: string) {
 
 export default function App() {
   const today = useRef(todayLocal()).current;
-  const [start, setStart] = useState(() => startState(window.location.hash, today));
+  const [start, setStart] = useState(() => startState(window.location.hash, today, window.location.search));
   const evaluate = (input: StudentInput) => ({ input, report: buildReport(input, schools, satDates.dates, today) });
   // A share link opens on its report; nothing from it is saved or counted.
   const [result, setResult] = useState<Result | null>(() => (start.input ? evaluate(start.input) : null));
   const [errorSchool, setErrorSchool] = useState<string | null>(null);
+  const [suggesting, setSuggesting] = useState(false);
   // Picked with the ED / EA / RD switch in the report; kept when the form is submitted again.
   const [round, setRound] = useState<Round>(start.round);
   // Kept here (not in the form) so the school finder can add to the list.
@@ -91,8 +105,13 @@ export default function App() {
 
   useEffect(() => {
     // Drop the share data from the address bar once it has been read.
-    if (window.location.hash.startsWith('#r=')) {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    // Same for "?school=" from a school page, once the school is on the list.
+    const params = new URLSearchParams(window.location.search);
+    const hadSchool = params.has('school');
+    params.delete('school');
+    if (window.location.hash.startsWith('#r=') || hadSchool) {
+      const query = params.toString();
+      window.history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : ''));
     }
   }, []);
 
@@ -218,6 +237,12 @@ export default function App() {
           <div className="print:hidden">
             <About />
           </div>
+          <div className="flex flex-wrap items-center gap-3 border-t border-dashed border-rule pt-6 print:hidden">
+            <p className="text-base text-ink-soft">Missing a school?</p>
+            <button type="button" className={secondaryButton} onClick={() => setSuggesting(true)}>
+              Suggest a school to add
+            </button>
+          </div>
         </div>
       </main>
 
@@ -227,9 +252,15 @@ export default function App() {
             &copy; {copyrightYears(today)} {site.creatorName} · {site.groupName}
           </p>
           <p className="text-base text-ink-soft print:text-sm">{DISCLAIMER}</p>
+          <p className="text-base print:hidden">
+            <a href="/sat/" className={textLink}>
+              SAT score ranges for all {schools.length} schools
+            </a>
+          </p>
         </div>
       </footer>
 
+      <SuggestSchoolDialog open={suggesting} onClose={() => setSuggesting(false)} />
       <ReportErrorDialog
         school={errorSchool ? (schoolById.get(errorSchool) ?? null) : null}
         onClose={() => setErrorSchool(null)}
