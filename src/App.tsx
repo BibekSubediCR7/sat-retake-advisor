@@ -60,7 +60,7 @@ export function startState(hash: string, today: string): Start {
 }
 
 const universityCount = schools.filter((s) => s.category !== 'liberal-arts-college').length;
-/** "136 US schools · 111 universities · 25 liberal arts colleges", counted from the data. */
+/** "137 US schools · 112 universities · 25 liberal arts colleges", counted from the data. */
 const schoolCountText = `${schools.length} US schools · ${universityCount} universities · ${schools.length - universityCount} liberal arts colleges`;
 
 function scrollAndFocus(id: string) {

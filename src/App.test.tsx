@@ -125,6 +125,28 @@ describe('App', () => {
     );
   });
 
+  it('shows one school card at a time and switches from the picker or the summary links', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await fillValid(user);
+    await user.click(screen.getByRole('button', { name: 'Check my scores' }));
+    const wrapper = (id: string) => document.querySelector(`[data-school-card="${id}"]`)!.parentElement!;
+    const picker = screen.getByLabelText(/Show school \(1 of 3\)/) as HTMLSelectElement;
+    expect(picker.value).toBe('mit');
+    expect(wrapper('mit').className).toBe('');
+    expect(wrapper('ucla').className).toContain('hidden');
+    // Hidden cards still print.
+    expect(wrapper('ucla').className).toContain('print:block');
+    await user.selectOptions(picker, 'gatech');
+    expect(wrapper('gatech').className).toBe('');
+    expect(wrapper('mit').className).toContain('hidden');
+    // A school name in the summary switches the picker too.
+    const summary = within(screen.getByRole('region', { name: 'Summary of results' }));
+    await user.click(within(summary.getByRole('table')).getByRole('link', { name: 'University of California, Los Angeles' }));
+    expect((screen.getByLabelText(/Show school \(3 of 3\)/) as HTMLSelectElement).value).toBe('ucla');
+    expect(wrapper('ucla').className).toBe('');
+  });
+
   it('adds up to 5 other test dates, with month and year dropdowns, and removes them', async () => {
     const user = userEvent.setup();
     render(<App />);
@@ -257,12 +279,17 @@ describe('school finder', () => {
     const finder = within(document.querySelector<HTMLElement>('#finder')!);
     expect(finder.getByRole('heading', { name: /Schools that fit your score/ })).toBeTruthy();
     expect(finder.getByText(/not a chance of admission/)).toBeTruthy();
-    expect(finder.getByRole('heading', { name: /Reach by score/ })).toBeTruthy();
+    expect(finder.getByRole('heading', { name: /Target and safety by score, best ranked first/ })).toBeTruthy();
     expect(finder.getByText(/Below the 25th percentile/)).toBeTruthy();
+    // One list, best ranked first: ranks never go down the list.
+    const ranks = [...document.querySelectorAll('#finder ul')][0]!.querySelectorAll('li p.text-sm');
+    const nums = [...ranks].map((p) => /^#(\d+)/.exec(p.textContent ?? '')?.[1]).filter(Boolean).map(Number);
+    expect(nums).toEqual([...nums].sort((a, b) => a - b));
 
-    // Hide Reach, then only liberal arts colleges.
-    await user.click(finder.getByLabelText('Hide Reach schools'));
+    // Reach is hidden until the box is unticked; then only liberal arts colleges.
     expect(finder.queryByRole('heading', { name: /Reach by score/ })).toBeNull();
+    await user.click(finder.getByLabelText('Hide Reach schools'));
+    expect(finder.getByRole('heading', { name: /Reach by score/ })).toBeTruthy();
     await user.click(finder.getByLabelText('Liberal arts colleges'));
     expect(finder.queryByText('University of Maryland, Baltimore County (UMBC)')).toBeNull();
 

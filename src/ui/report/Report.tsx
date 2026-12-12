@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import { HeartHandshake, MessageCircleQuestion, PencilLine } from 'lucide-react';
 import { countHelpClick } from '../../backend';
 import { SAVING_ENABLED, site } from '../../config/site';
@@ -11,7 +11,7 @@ import { ExternalLink } from '../parts/ExternalLink';
 import { Section } from '../parts/Section';
 import { SourceLine } from '../parts/SourceLine';
 import { Stamp } from '../parts/Stamp';
-import { monoLabel, primaryButton, secondaryButton } from '../parts/styles';
+import { fieldControl, monoLabel, primaryButton, secondaryButton } from '../parts/styles';
 import { Tutors } from '../Tutors';
 import { ResultsSummary } from './ResultsSummary';
 import { PrintHeader, printReport, SaveReport } from './SaveReport';
@@ -144,6 +144,19 @@ export function Report({ report, input, schools, satDates, today, onRoundChange,
   const [name, setName] = useState('');
   const byId = new Map(schools.map((s) => [s.id, s]));
   const ordered = sortResults(report.results);
+  // One card at a time (the rest still print). Falls back to the most urgent school.
+  const [picked, setPicked] = useState<string | null>(null);
+  const shownId = ordered.some((r) => r.schoolId === picked) ? picked! : ordered[0]?.schoolId;
+  const shownIndex = ordered.findIndex((r) => r.schoolId === shownId);
+  const pickerId = useId();
+  const picker = useRef<HTMLSelectElement>(null);
+  const showSchool = (schoolId: string) => {
+    setPicked(schoolId);
+    requestAnimationFrame(() => {
+      document.getElementById('findings')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      picker.current?.focus({ preventScroll: true });
+    });
+  };
   return (
     <div className="space-y-8 print:space-y-4">
       <PrintHeader name={name} input={input} today={today} />
@@ -152,24 +165,45 @@ export function Report({ report, input, schools, satDates, today, onRoundChange,
           <div className="space-y-6">
             <RoundSwitch round={input.round} onChange={onRoundChange} />
             <Verdict verdict={report.verdict} input={input} />
-            <ResultsSummary ordered={ordered} schools={byId} dates={satDates.dates} />
+            <ResultsSummary ordered={ordered} schools={byId} dates={satDates.dates} onSelect={showSchool} />
             <SuperscoreSummary input={input} schools={schools} />
           </div>
         </Section>
       </div>
 
       <Section id="findings" numeral="III" title="School-by-school findings" kicker="Most urgent first">
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+        {ordered.length > 1 && (
+          <div className="mb-5 print:hidden">
+            <label htmlFor={pickerId} className={`${monoLabel} mb-1 block text-ink-muted`}>
+              Show school ({shownIndex + 1} of {ordered.length})
+            </label>
+            <select
+              id={pickerId}
+              ref={picker}
+              value={shownId}
+              onChange={(e) => setPicked(e.target.value)}
+              className={fieldControl}
+            >
+              {ordered.map((r) => (
+                <option key={r.schoolId} value={r.schoolId}>
+                  {byId.get(r.schoolId)?.name ?? r.schoolId}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+        <div className="grid gap-5 print:gap-4">
           {ordered.map((r) => {
             const school = byId.get(r.schoolId);
             return school ? (
-              <SchoolCard
-                key={r.schoolId}
-                result={r}
-                school={school}
-                onReportError={onReportError}
-                onPrint={(id) => printReport(name, today, id)}
-              />
+              <div key={r.schoolId} className={r.schoolId === shownId ? '' : 'hidden print:block'}>
+                <SchoolCard
+                  result={r}
+                  school={school}
+                  onReportError={onReportError}
+                  onPrint={(id) => printReport(name, today, id)}
+                />
+              </div>
             ) : null;
           })}
         </div>

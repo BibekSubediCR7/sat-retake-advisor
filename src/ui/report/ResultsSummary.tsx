@@ -11,9 +11,17 @@ const COLUMNS: { key: Exclude<keyof SummaryRow, 'schoolId' | 'name'>; label: str
   { key: 'deadline', label: 'Deadline' },
 ];
 
-function SchoolLink({ row }: { row: SummaryRow }) {
+function SchoolLink({ row, onSelect }: { row: SummaryRow; onSelect?: ((schoolId: string) => void) | undefined }) {
   return (
-    <a href={`#school-${row.schoolId}`} className={`${textLink} font-scoreSerif font-bold`}>
+    <a
+      href={`#school-${row.schoolId}`}
+      onClick={(e) => {
+        if (!onSelect) return;
+        e.preventDefault();
+        onSelect(row.schoolId);
+      }}
+      className={`${textLink} font-scoreSerif font-bold`}
+    >
       {row.name}
     </a>
   );
@@ -51,11 +59,14 @@ export function ResultsSummary({
   ordered,
   schools,
   dates,
+  onSelect,
 }: {
   /** Results in card order (most urgent first). */
   ordered: readonly SchoolResult[];
   schools: ReadonlyMap<string, AppSchool>;
   dates: readonly SatDate[];
+  /** Shows that school's card below. */
+  onSelect?: (schoolId: string) => void;
 }) {
   const rows = ordered.map((r) => summaryRow(r, schools.get(r.schoolId)));
   const { counts, notLabeled } = balance(ordered);
@@ -101,7 +112,7 @@ export function ResultsSummary({
           {rows.map((row) => (
             <tr key={row.schoolId} className="border-b border-dashed border-rule-light align-top">
               <th scope="row" className="py-1 pr-3 font-normal">
-                <SchoolLink row={row} />
+                <SchoolLink row={row} onSelect={onSelect} />
               </th>
               {COLUMNS.map((c) => (
                 <td key={c.key} className="py-2 pr-3 text-ink-soft">
@@ -116,7 +127,7 @@ export function ResultsSummary({
       <ul className="m-0 list-none divide-y divide-dashed divide-rule-light p-0 @min-[38rem]:hidden">
         {rows.map((row) => (
           <li key={row.schoolId} className="py-2">
-            <SchoolLink row={row} />
+            <SchoolLink row={row} onSelect={onSelect} />
             <dl className="m-0 mt-1 grid grid-cols-[minmax(0,8.5rem)_minmax(0,1fr)] gap-x-3 gap-y-1 text-base">
               {COLUMNS.map((c) => (
                 <div key={c.key} className="contents">
