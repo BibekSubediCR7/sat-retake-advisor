@@ -100,3 +100,9 @@ Each record has `sources.thirdParty` (name, link, date read, and exactly which v
 - **Score sending:** 4 of the 86 "not stated" schools now have the school's own wording: Harvard (Score Choice), Caltech (all scores required), Barnard and Missouri (all scores recommended). The other 82 pages describe superscoring or say nothing about which sittings to send, so they stay "not stated". Yale's current page no longer asks for all scores (older search results said it did).
 - **Deadlines:** William & Mary EA marked not offered (ED I, ED II and RD only). Creighton RD stored as Dec 1 (priority deadline; rolling after). Still unknown: Texas A&M EA (CDS and admissions page disagree) and Pitt RD (rolling, no date).
 - **C7 test weight** still null at Rutgers–Newark, Rutgers–Camden, Yeshiva, SLU, Colby and Holy Cross: no CDS newer than 2023-24 was found for them.
+
+## 9. Florida Polytechnic University (added 2026-12-12)
+
+- Added at an admissions counselor's request. Scores, C1, C7 and C9 are from the official 2025-26 CDS; policy, superscore and deadlines are from the admissions pages (fall 2027 dates: EA I Nov 15, EA II Jan 15, RD Mar 1, rolling May 1).
+- New category `regional-college`: US News 2027 #3 in Regional Colleges South. The rank was read through the school's press release and the usnews.com list in search results, because the usnews.com profile page returned an error. Re-check it on usnews.com.
+- Score sending: not stated.

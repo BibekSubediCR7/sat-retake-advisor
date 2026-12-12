@@ -76,7 +76,7 @@ const testPolicyEntry = z.object({
 export const schoolSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string().min(1),
-  category: z.enum(['national-university', 'liberal-arts-college', 'regional-university']),
+  category: z.enum(['national-university', 'liberal-arts-college', 'regional-university', 'regional-college']),
   /** Main campus, as listed on the school's BigFuture page (sources.location), read 2026-12-04. */
   location: z.object({
     city: z.string().min(1),

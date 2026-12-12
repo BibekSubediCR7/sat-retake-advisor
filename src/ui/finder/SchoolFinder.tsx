@@ -1,6 +1,6 @@
 import { useId, useMemo, useState, type ReactNode } from 'react';
 import { Check, Plus } from 'lucide-react';
-import { MAX_SCHOOLS, type FinderResult, type FinderRow, type FitLabel } from '../../logic';
+import { MAX_SCHOOLS, type FinderResult, type FinderRow } from '../../logic';
 import { Section } from '../parts/Section';
 import { Stamp } from '../parts/Stamp';
 import { linkButton, monoLabel } from '../parts/styles';
@@ -17,11 +17,12 @@ const TYPE_OPTIONS: [TypeFilter, string][] = [
   ['liberal-arts-college', 'Liberal arts colleges'],
 ];
 
-const GROUPS: [FitLabel, string][] = [
-  ['safety', 'Safety by score'],
-  ['target', 'Target by score'],
-  ['reach', 'Reach by score'],
-];
+/** Best ranked first, unranked last, then A–Z. */
+function byRank(a: FinderRow, b: FinderRow): number {
+  const ra = a.rank ?? Number.POSITIVE_INFINITY;
+  const rb = b.rank ?? Number.POSITIVE_INFINITY;
+  return ra - rb || a.name.localeCompare(b.name);
+}
 
 interface SchoolFinderProps {
   result: FinderResult;
@@ -86,7 +87,7 @@ function More({ title, rows, render }: { title: string; rows: FinderRow[]; rende
 /** "Schools that fit your score": every school, sorted by where the student's score falls (v2.1). */
 export function SchoolFinder({ result, selected, onAdd }: SchoolFinderProps) {
   const [type, setType] = useState<TypeFilter>('all');
-  const [hideReach, setHideReach] = useState(false);
+  const [hideReach, setHideReach] = useState(true);
   const [region, setRegion] = useState<Region | ''>('');
   const [state, setState] = useState('');
   const name = useId();
@@ -104,6 +105,9 @@ export function SchoolFinder({ result, selected, onAdd }: SchoolFinderProps) {
     (!region || STATES[r.location.state]?.region === region) &&
     (!state || r.location.state === state);
   const fits = result.fits.filter(keep);
+  // Safety and target in one list, best ranked first, so targets aren't buried under safeties.
+  const matches = fits.filter((r) => r.fitLabel !== 'reach').sort(byRank);
+  const reach = fits.filter((r) => r.fitLabel === 'reach').sort(byRank);
   const add = { selected, onAdd };
 
   return (
@@ -181,26 +185,32 @@ export function SchoolFinder({ result, selected, onAdd }: SchoolFinderProps) {
         </div>
 
         <p className="mt-3 text-base text-ink" aria-live="polite">
-          <strong>{fits.length}</strong> {fits.length === 1 ? 'school fits' : 'schools fit'} your score.
+          <strong>{matches.length}</strong> target or safety {matches.length === 1 ? 'school' : 'schools'}
+          {reach.length > 0 && (hideReach ? ` · ${reach.length} reach hidden` : ` · ${reach.length} reach`)}.
           {selected.length > 0 && ` ${selected.length} of ${MAX_SCHOOLS} on your list.`}
         </p>
 
-        {GROUPS.filter(([g]) => !(hideReach && g === 'reach')).map(([g, title]) => {
-          const rows = fits.filter((r) => r.fitLabel === g);
-          if (!rows.length) return null;
-          return (
-            <div key={g} className="mt-5">
-              <h3 className={`${monoLabel} text-seal-red`}>
-                {title} ({rows.length})
-              </h3>
-              <ul className="m-0 mt-1 list-none p-0">
-                {rows.map((r) => (
-                  <Row key={r.schoolId} row={r} {...add} />
-                ))}
-              </ul>
-            </div>
-          );
-        })}
+        {matches.length > 0 && (
+          <div className="mt-5">
+            <h3 className={`${monoLabel} text-seal-red`}>Target and safety by score, best ranked first ({matches.length})</h3>
+            <ul className="m-0 mt-1 list-none p-0">
+              {matches.map((r) => (
+                <Row key={r.schoolId} row={r} {...add} />
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {!hideReach && reach.length > 0 && (
+          <div className="mt-5">
+            <h3 className={`${monoLabel} text-seal-red`}>Reach by score ({reach.length})</h3>
+            <ul className="m-0 mt-1 list-none p-0">
+              {reach.map((r) => (
+                <Row key={r.schoolId} row={r} {...add} />
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="mt-6 space-y-2">
           <More

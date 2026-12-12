@@ -4,7 +4,8 @@ import { policyText } from '../../logic';
 const CATEGORY = {
   'national-university': 'National',
   'liberal-arts-college': 'Liberal Arts',
-  'regional-university': 'Regional',
+  'regional-university': 'Regional University',
+  'regional-college': 'Regional College',
 } as const;
 
 /** "#21 National", "#14 Liberal Arts", "National (rank not listed)". */

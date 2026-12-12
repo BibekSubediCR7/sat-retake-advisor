@@ -12085,5 +12085,92 @@
         "2026-12-04: C7 from Smith's 2024-25 CDS (https://smith.edu/sites/default/files/2025-02/2024-2025-CDS-Smith-PUB19Dec24%20v2.pdf, C704): Standardized test scores = Considered. No 2025-26 CDS posted yet."
       ]
     }
+  },
+  {
+    "id": "florida-poly",
+    "name": "Florida Polytechnic University",
+    "category": "regional-college",
+    "location": {
+      "city": "Lakeland",
+      "state": "FL"
+    },
+    "usNewsRank2027": 3,
+    "admissions": {
+      "applied": 3409,
+      "admitted": 2566,
+      "admitRate": 0.7527
+    },
+    "sat": {
+      "total": {
+        "p25": 1130,
+        "p50": 1230,
+        "p75": 1320
+      },
+      "rw": {
+        "p25": 570,
+        "p50": 620,
+        "p75": 670
+      },
+      "math": {
+        "p25": 550,
+        "p50": 610,
+        "p75": 660
+      }
+    },
+    "pctSubmittingSAT": 72,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "required",
+        "international": "required",
+        "source": "https://floridapoly.edu/admissions/undergraduate/"
+      }
+    ],
+    "superscore": "yes",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-15",
+      "eaType": "non-restrictive",
+      "RD": "03-01"
+    },
+    "sources": {
+      "cds": "https://floridapoly.edu/wp-content/uploads/2026/10/CDS-2025-26-Final-Draft.pdf",
+      "policy": [
+        {
+          "url": "https://floridapoly.edu/admissions/undergraduate/",
+          "appliesTo": "admissions page (fall 2027 cycle): test scores, superscore, important dates"
+        },
+        {
+          "url": "https://floridapoly.edu/admissions/international/",
+          "appliesTo": "international admissions page (test scores required)"
+        }
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/florida-polytechnic-university"
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": "Florida Poly superscores all three exams: The SAT superscore is compiled using the highest Evidence-Based Reading/Writing and Math from all test components received.",
+      "scoreSendingQuote": null,
+      "notes": [
+        "Added 2026-12-12 at the request of an admissions counselor (via Bibek).",
+        "2026-12-12: Official 2025-26 CDS read (floridapoly.edu Institutional Research page). C1: applied 2444 men + 965 women = 3409; admitted 1883 + 683 = 2566. C7 Standardized test scores = Considered. C8A (Fall 2027): SAT or ACT required to be considered for admission. C9: 72% (434) submitted SAT; SAT composite 1130/1230/1320, ERW 570/620/670, Math 550/610/660.",
+        "2026-12-12: Admissions page important dates for Fall 2027: Early Action I Nov 15, Early Action II Jan 15, Regular Decision Mar 1, Rolling Decision May 1. No Early Decision listed. EA stored as EA I.",
+        "2026-12-12: Self-reporting: the admissions page accepts scans/pictures of test scores emailed or texted to the admissions counselor.",
+        "2026-12-12: International admissions page: submit official SAT, ACT and/or CLT scores (required for international applicants too).",
+        "2026-12-12: US News 2027: #3 in Regional Colleges South (Florida Poly press release 2026-09-22 and usnews.com regional-colleges-south list, read via search; the usnews.com profile page returned an error).",
+        "2026-12-12: Location Lakeland, FL read from the BigFuture page (sources.location), matching the address on the admissions page (4700 Research Way, Lakeland, FL)."
+      ]
+    }
   }
 ]
