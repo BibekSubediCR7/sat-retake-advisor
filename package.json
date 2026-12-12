@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "predev": "npm run data:app",
-    "build": "npm run check:data -- --quiet && npm run rules:check && npm run data:app && tsc -b && vite build",
+    "build": "npm run check:data -- --quiet && npm run rules:check && npm run data:app && tsc -b && vite build && tsx scripts/build-seo.ts",
     "preview": "vite preview",
     "typecheck": "npm run data:app && tsc -b",
     "test": "vitest run",

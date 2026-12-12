@@ -164,6 +164,40 @@ describe('errorReports', () => {
   });
 });
 
+describe('schoolSuggestions', () => {
+  const col = () => db().collection('schoolSuggestions');
+  const suggestion = (over: Record<string, unknown> = {}) => ({
+    name: 'Florida Polytechnic University',
+    state: 'FL',
+    website: 'https://floridapoly.edu',
+    createdAt: now(),
+    ...over,
+  });
+
+  it('allows a name with or without a state and website', async () => {
+    await assertSucceeds(col().add(suggestion()));
+    await assertSucceeds(col().add(suggestion({ state: '', website: '' })));
+  });
+
+  it('rejects bad states, links, lengths and extra keys', async () => {
+    await assertFails(col().add(suggestion({ name: 'x' })));
+    await assertFails(col().add(suggestion({ name: 'x'.repeat(101) })));
+    await assertFails(col().add(suggestion({ state: 'Florida' })));
+    await assertFails(col().add(suggestion({ website: 'http://floridapoly.edu' })));
+    await assertFails(col().add(suggestion({ website: 'javascript:alert(1)' })));
+    await assertFails(col().add(suggestion({ email: 'a@b.c' })));
+    await assertFails(col().add(suggestion({ createdAt: new Date() })));
+  });
+
+  it('blocks reading, updating and deleting', async () => {
+    await seed('schoolSuggestions/s1', { name: 'Good U' });
+    await assertFails(col().doc('s1').get());
+    await assertFails(col().get());
+    await assertFails(col().doc('s1').update({ name: 'Other U' }));
+    await assertFails(col().doc('s1').delete());
+  });
+});
+
 describe('counters/helpClicks', () => {
   const ref = () => db().collection('counters').doc('helpClicks');
 

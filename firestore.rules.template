@@ -58,6 +58,19 @@ service cloud.firestore {
         && d.createdAt == request.time;
     }
 
+    // "Suggest a school": a name, an optional state code and an optional https link. No personal details.
+    function validSuggestion(d) {
+      return hasExactly(d, ['name', 'state', 'website', 'createdAt'])
+        && d.name is string
+        && d.name.size() >= 2 && d.name.size() <= __MAX_SUGGESTION_NAME__
+        && d.state is string
+        && (d.state == '' || d.state.matches('^[A-Z]{2}$'))
+        && d.website is string
+        && d.website.size() <= __MAX_SUGGESTION_URL__
+        && (d.website == '' || d.website.matches('^https://[^\\s]+$'))
+        && d.createdAt == request.time;
+    }
+
     // One document per browser. Ids are random UUIDs, so they can't be guessed.
     match /submissions/{anonId} {
       allow create, update: if validSubmission(request.resource.data, anonId);
@@ -66,6 +79,11 @@ service cloud.firestore {
 
     match /errorReports/{reportId} {
       allow create: if validErrorReport(request.resource.data);
+      allow read, update, delete: if false;
+    }
+
+    match /schoolSuggestions/{suggestionId} {
+      allow create: if validSuggestion(request.resource.data);
       allow read, update, delete: if false;
     }
 

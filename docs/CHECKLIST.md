@@ -106,3 +106,8 @@ Each record has `sources.thirdParty` (name, link, date read, and exactly which v
 - Added at an admissions counselor's request. Scores, C1, C7 and C9 are from the official 2025-26 CDS; policy, superscore and deadlines are from the admissions pages (fall 2027 dates: EA I Nov 15, EA II Jan 15, RD Mar 1, rolling May 1).
 - New category `regional-college`: US News 2027 #3 in Regional Colleges South. The rank was read through the school's press release and the usnews.com list in search results, because the usnews.com profile page returned an error. Re-check it on usnews.com.
 - Score sending: not stated.
+
+## 10. Suggestions and search pages (2026-12-12)
+
+- "Suggest a school to add" saves `schoolSuggestions` documents (name, optional state code, optional https link; create-only). Read them in the Firebase console. Deploy the rules first (`npm run deploy:rules`).
+- `npm run build` now also writes `/sat/<id>/` pages, `/sat/`, `sitemap.xml`, `robots.txt` and `llms.txt` (scripts/build-seo.ts). After deploying, submit `https://app.satretake.workers.dev/sitemap.xml` in Google Search Console and Bing Webmaster Tools.

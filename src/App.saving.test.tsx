@@ -6,6 +6,7 @@ import userEvent from '@testing-library/user-event';
 const backend = vi.hoisted(() => ({
   saveSubmission: vi.fn(() => Promise.resolve()),
   sendErrorReport: vi.fn(() => Promise.resolve()),
+  sendSchoolSuggestion: vi.fn(() => Promise.resolve()),
   countHelpClick: vi.fn(() => Promise.resolve()),
   countCheck: vi.fn(() => Promise.resolve()),
   cachedUsage: vi.fn((): { checks: number; students: number } | null => null),
@@ -41,6 +42,7 @@ describe('App with saving on', () => {
   beforeEach(() => {
     backend.saveSubmission.mockClear();
     backend.sendErrorReport.mockReset().mockResolvedValue(undefined);
+    backend.sendSchoolSuggestion.mockReset().mockResolvedValue(undefined);
     backend.countHelpClick.mockClear();
     backend.countCheck.mockClear();
     backend.cachedUsage.mockReset().mockReturnValue(null);
@@ -113,7 +115,7 @@ describe('App with saving on', () => {
     await fillAndSubmit(user);
     const open = () => user.click(screen.getByRole('button', { name: /Report an error for Massachusetts/ }));
     const fill = async () => {
-      const d = within(document.querySelector('dialog')!);
+      const d = within(document.querySelector<HTMLElement>('dialog[aria-labelledby="report-error-title"]')!);
       await user.selectOptions(d.getByLabelText('Which value is wrong?'), 'Admit rate');
       await user.type(d.getByLabelText('Correct value'), '4.5%');
       await user.type(d.getByLabelText('Official source link'), 'https://ir.mit.edu/cds');
@@ -134,6 +136,18 @@ describe('App with saving on', () => {
     await open();
     d = await fill();
     expect((await d.findByRole('alert')).textContent).toMatch(/send right now/);
+  });
+
+  it('sends a school suggestion with only the name, state and website', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Suggest a school to add' }));
+    const d = within(document.querySelector<HTMLElement>('dialog[aria-labelledby="suggest-school-title"]')!);
+    await user.type(d.getByLabelText('School name'), 'Rollins College');
+    await user.selectOptions(d.getByLabelText('State (optional)'), 'FL');
+    await user.click(d.getByRole('button', { name: 'Send suggestion' }));
+    expect(backend.sendSchoolSuggestion).toHaveBeenCalledWith({ name: 'Rollins College', state: 'FL', website: '' });
+    expect((await d.findByRole('status')).textContent).toMatch(/Thank you/);
   });
 
   describe('usage counter in the header', () => {
