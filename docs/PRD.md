@@ -114,7 +114,7 @@ Each school gets a label from where the student's score sits in its percentiles;
 2. **Highly selective school:** admit rate under 15% is never labeled Safety; fit label is Reach regardless of score.
 3. **No usable test dates left** before the deadline: replace any retake label with "No time to retake; focus on your application."
 4. **3 or more past attempts:** add the note "Score gains usually shrink after 2–3 attempts."
-5. **Test-optional school and S below 25th:** add the note "Consider applying without a score if this school's policy allows it for your applicant type."
+5. **Test-optional school and S below 25th:** the card's "Send your score?" row says "Consider applying without it" (added 2026-12-22: at or above the median "Send it", from the 25th to the median "Your call", required schools "Required"; based on score ranges only).
 
 **Score-sending rule:** `scoreSending` is `score-choice`, `all-scores-required` or `all-scores-recommended`. All-scores schools add: "This school sees every SAT you take, so make your next attempt count." Score-choice schools add: "You can send only your best test dates."
 

@@ -10,6 +10,7 @@ const COLUMNS: { key: Exclude<keyof SummaryRow, 'schoolId' | 'name'>; label: str
   { key: 'position', label: 'Score vs. range' },
   { key: 'fit', label: 'Fit' },
   { key: 'advice', label: 'Advice' },
+  { key: 'send', label: 'Send score?' },
   { key: 'weight', label: 'Test weight' },
   { key: 'deadline', label: 'Deadline' },
 ];

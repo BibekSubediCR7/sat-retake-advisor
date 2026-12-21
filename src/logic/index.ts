@@ -28,5 +28,6 @@ export function buildReport(
 export { validateFinderInput, validateInput } from './validate';
 export { findSchools, type FinderBucket, type FinderInput, type FinderResult, type FinderRow } from './finder';
 export { policyText } from './policy';
+export { SEND_ADVICE_TEXT, sendScoreAdvice, type SendAdvice } from './sendScore';
 export { formatDate } from './timeline';
 export * from './types';

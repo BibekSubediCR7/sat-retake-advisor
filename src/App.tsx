@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { HeartHandshake, Star } from 'lucide-react';
+import { Star } from 'lucide-react';
 import { countCheck, saveSubmission } from './backend';
 import { SAVING_ENABLED, site } from './config/site';
 import { satDates, schoolById, schoolIds, schools } from './data/appData';
@@ -23,7 +23,7 @@ import { Report } from './ui/report/Report';
 import { ReportErrorDialog } from './ui/ReportErrorDialog';
 import { SuggestSchoolDialog } from './ui/SuggestSchoolDialog';
 import { ExternalLink } from './ui/parts/ExternalLink';
-import { monoLabel, primaryButton, secondaryButton, textLink } from './ui/parts/styles';
+import { monoLabel, secondaryButton, textLink } from './ui/parts/styles';
 import { SupportNudge } from './ui/SupportNudge';
 import { UsageLine } from './ui/UsageLine';
 import { todayLocal } from './ui/today';
@@ -177,15 +177,7 @@ export default function App() {
         Skip to the form
       </a>
       <header className="mx-auto max-w-[1200px] px-4 pb-4 pt-6 sm:pt-8 print:hidden">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className={`${monoLabel} text-ink-muted`}>Free SAT retake tool · Digital SAT Questions</p>
-          {site.supportUrl && (
-            <ExternalLink href={site.supportUrl} className={`${primaryButton} min-h-[44px] bg-seal-red py-2 hover:bg-ink`}>
-              <HeartHandshake size={18} aria-hidden="true" /> Support this tool
-              <span className="sr-only"> by donating on {site.supportPlatform}</span>
-            </ExternalLink>
-          )}
-        </div>
+        <p className={`${monoLabel} text-ink-muted`}>Free SAT retake tool · Digital SAT Questions</p>
         <div className="mt-1 flex items-center gap-3">
           <img src="/favicon.svg" alt="" width={48} height={48} className="h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
           <h1 className="font-scoreDisplay text-3xl font-black text-ink sm:text-4xl">SAT Retake Advisor</h1>

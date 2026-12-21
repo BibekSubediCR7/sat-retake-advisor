@@ -119,6 +119,9 @@ describe('App', () => {
     // Fall 2028 entry reaches the 2027-28 dates, whose deadlines and score release are not published yet.
     expect(screen.getAllByText('TBD').length).toBeGreaterThan(0);
     expect(screen.queryByText(/not announced$/)).toBeNull();
+    // "Should I send my score?": a summary column and a card row.
+    expect(summary.getAllByText('Send score?').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Send your score?').length).toBeGreaterThan(0);
     // Donation buttons in the summary and at the end of the report.
     expect(summary.getByRole('link', { name: /Donate to support this tool/ }).getAttribute('href')).toBe(site.supportUrl);
     const reportEnd = screen.getAllByRole('link', { name: /Support this tool by donating on Buy Me a Momo/ });
@@ -258,9 +261,8 @@ describe('App', () => {
     const hrefs = about.getAllByRole('link').map((a) => a.getAttribute('href'));
     expect(hrefs).toEqual([site.groupUrl, site.linkedinUrl, site.githubUrl, site.supportUrl]);
     expect(about.getByRole('link', { name: /Support this tool by donating/ }).getAttribute('rel')).toBe('noopener noreferrer');
-    // A donate button at the top, and the code link in the footer.
-    const header = within(document.querySelector('header')!);
-    expect(header.getByRole('link', { name: /Support this tool/ }).getAttribute('href')).toBe(site.supportUrl);
+    // No donate button in the header; the code link is in the footer.
+    expect(within(document.querySelector('header')!).queryByRole('link', { name: /Support this tool/ })).toBeNull();
     const footer = within(document.querySelector('footer')!);
     expect(footer.getByRole('link', { name: /View them on GitHub/ }).getAttribute('href')).toBe(site.repoUrl);
     expect(about.queryByText('(link coming soon)')).toBeNull();

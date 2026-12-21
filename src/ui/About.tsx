@@ -60,6 +60,11 @@ export function About() {
             Labels are based on score ranges only, not a chance of admission. At test-optional schools the ranges
             count only students who sent scores.
           </p>
+          <p className="mt-2">
+            <strong className="text-ink">Send your score?</strong> At test-optional schools: &ldquo;Send it&rdquo; at
+            or above the median, &ldquo;Your call&rdquo; from the 25th percentile to the median, &ldquo;Consider
+            applying without it&rdquo; below the 25th.
+          </p>
         </div>
         <div>
           <h3 className={`${monoLabel} text-ink`}>Where the data comes from</h3>

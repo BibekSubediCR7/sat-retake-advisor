@@ -9,7 +9,6 @@ import { LABEL_DISCLAIMER, type RetakeLabel, type SchoolResult, type StudentInpu
 
 export const NOTES = {
   manyAttempts: 'Score gains usually shrink after 2–3 attempts.',
-  applyWithoutScore: "Consider applying without a score if this school's policy allows it for your applicant type.",
   allScores: 'This school sees every SAT you take, so make your next attempt count.',
   scoreChoice: 'You can send only your best test dates.',
   superscoreNotStated: 'Superscore policy not stated — using your best single test date.',
@@ -32,7 +31,7 @@ const RETAKE_ADVICE: ReadonlySet<RetakeLabel> = new Set(['strongly', 'if-time', 
  * 2. Admit rate under 15% → Reach (inside fitLabel).
  * 3. No usable test dates before the deadline → "No time to retake".
  * 4. 3 or more sittings (latest included) → diminishing-returns note.
- * 5. Test-optional and S below the 25th → "consider applying without a score".
+ * 5. Test-optional and S below the 25th → shown as "Send your score?" advice (sendScore.ts), not a note.
  * Then the score-sending note and the "score ranges only" disclaimer.
  * `today` is "YYYY-MM-DD".
  */
@@ -105,8 +104,6 @@ export function evaluateSchool(
   if (totalRange.median.estimated) notes.push(NOTES.estimatedMedian);
   // 4. Many attempts: the number of times taken (or the test dates entered, if more), best sitting included.
   if (Math.max(input.sittings, sittings.length) >= 3) notes.push(NOTES.manyAttempts);
-  // 5. Test-optional and below the 25th percentile.
-  if (policy.value === 'optional' && S < totalRange.p25) notes.push(NOTES.applyWithoutScore);
 
   return {
     ...base,

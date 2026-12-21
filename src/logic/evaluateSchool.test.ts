@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { evaluateSchool, NOTES } from './evaluateSchool';
+import { sendScoreAdvice } from './sendScore';
 import { makeDate, makeInput, makeSchool, real, realDates, realSchools } from './fixtures';
 import { LABEL_DISCLAIMER, type StudentInput } from './types';
 
@@ -156,19 +157,17 @@ describe('evaluateSchool: adjustments in order', () => {
     );
   });
 
-  it('5. test-optional and below the 25th: suggest applying without a score', () => {
+  it('5. test-optional and below the 25th: advice to apply without the score (no duplicate note)', () => {
     const s = makeSchool({ testPolicy: [...OPTIONAL] });
-    expect(evaluateSchool(s, withScore(690, 700), DATES, TODAY).notes).toContain(NOTES.applyWithoutScore);
-    expect(evaluateSchool(s, withScore(700, 700), DATES, TODAY).notes).not.toContain(NOTES.applyWithoutScore); // = p25
-    expect(evaluateSchool(makeSchool(), withScore(690, 700), DATES, TODAY).notes).not.toContain(
-      NOTES.applyWithoutScore,
-    ); // required
+    expect(sendScoreAdvice(evaluateSchool(s, withScore(690, 700), DATES, TODAY))).toBe('withhold');
+    expect(sendScoreAdvice(evaluateSchool(s, withScore(700, 700), DATES, TODAY))).toBe('your-call'); // = p25
+    expect(sendScoreAdvice(evaluateSchool(makeSchool(), withScore(690, 700), DATES, TODAY))).toBe('required');
   });
 
   it('5. not for a school whose policy is not announced for that year', () => {
     const r = evaluateSchool(real('maryland'), withScore(500, 500, { entryYear: 2028 }), realDates, TODAY);
     expect(r.policy.value).toBe('not-announced');
-    expect(r.notes).not.toContain(NOTES.applyWithoutScore);
+    expect(sendScoreAdvice(r)).toBeNull();
     expect(r.notes).toContain('Test-optional is announced through the fall 2027 cycle; later years are under assessment.');
   });
 });

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Flag, Printer } from 'lucide-react';
 import type { AppSchool, PercentileRange } from '../../data/schema';
-import { formatDate, type SchoolResult } from '../../logic';
+import { formatDate, SEND_ADVICE_TEXT, sendScoreAdvice, type SchoolResult } from '../../logic';
 import { ExternalLink } from '../parts/ExternalLink';
 import { SourceLine } from '../parts/SourceLine';
 import { Stamp } from '../parts/Stamp';
@@ -77,6 +77,7 @@ export function SchoolCard({
   const sending = scoreSendingText(school.scoreSending);
   const submitting = submittingText(school);
   const importance = testImportanceText(school);
+  const sendAdvice = sendScoreAdvice(r);
   const status = timelineStatusText(r.timeline);
   const optionalNote = optionalRangeNote(r, school);
   const tp = school.sources.thirdParty;
@@ -147,6 +148,12 @@ export function SchoolCard({
               </>
             )}
           </Row>
+          {sendAdvice && (
+            <Row label="Send your score?">
+              <strong className="font-bold text-ink">{SEND_ADVICE_TEXT[sendAdvice].short}.</strong>{' '}
+              {SEND_ADVICE_TEXT[sendAdvice].detail}
+            </Row>
+          )}
           {r.status !== 'test-blind' && importance && <Row label="Test weight">{importance}</Row>}
           {(ss || sending) && (
             <Row label="Scores">

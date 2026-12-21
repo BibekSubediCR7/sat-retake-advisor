@@ -1,7 +1,7 @@
 // Text for the "Summary of results" block at the top of the report. Pure functions over the
 // results the cards already use: no new data and no new rules.
 import type { AppSchool, SatDate } from '../../data/schema';
-import { FIT_LABEL_TEXT, formatDate, type FitLabel, type SchoolResult } from '../../logic';
+import { FIT_LABEL_TEXT, formatDate, SEND_ADVICE_TEXT, sendScoreAdvice, type FitLabel, type SchoolResult } from '../../logic';
 import { buildCalendar, type CalendarRow } from './calendar';
 import { retakeStampText } from './cardText';
 
@@ -12,6 +12,8 @@ export interface SummaryRow {
   position: string;
   fit: string;
   advice: string;
+  /** "Send it", "Your call", "Consider applying without it", "Required", or a dash. */
+  send: string;
   weight: string;
   deadline: string;
 }
@@ -55,6 +57,7 @@ export function summaryRow(r: SchoolResult, school: AppSchool | undefined): Summ
     position: positionText(r),
     fit: r.fitLabel ? FIT_LABEL_TEXT[r.fitLabel] : '—',
     advice: r.retakeLabel ? retakeStampText(r.retakeLabel) : (r.statusText ?? '—').replace(/\.$/, ''),
+    send: ((a) => (a ? SEND_ADVICE_TEXT[a].short : '—'))(sendScoreAdvice(r)),
     weight: !blind && school?.testImportance ? WEIGHT_TEXT[school.testImportance] : '—',
     deadline: deadlineShort(r),
   };
