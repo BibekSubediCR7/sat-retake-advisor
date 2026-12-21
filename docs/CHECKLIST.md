@@ -118,3 +118,10 @@ Each record has `sources.thirdParty` (name, link, date read, and exactly which v
 - Score sending: no school's current page states one. Most accept self-reported scores and simply superscore what they receive.
 - BigFuture shows neither field. College Board shows each college's "score-use practices" only inside a signed-in College Board account when sending scores. PrepScholar, Clastify and similar sites list "Highest Section" for most schools by default; not used (not a school or College Board source).
 - Next step: email the admissions offices (one question each), or read the score-use practices in a College Board account.
+
+## 12. George Mason and VCU (added 2026-12-21, suggested by students)
+
+- [ ] George Mason: official 2025-26 CDS read from Quadfile's archived copy of the oiep.gmu.edu file (the school's site shows a bot check). Open the official link in a normal browser and confirm C1, C7 and C9.
+- [ ] VCU: SAT R&W median 595 is printed that way in the official 2025-26 CDS (allowlisted).
+- [ ] US News 2027 ranks: George Mason #121 (gmu.edu/rankings), VCU #156 (Virginia Business report). Confirm both on usnews.com.
+- [ ] Neither school states SAT superscoring or score sending on the pages read; VCU doesn't state self-reporting.

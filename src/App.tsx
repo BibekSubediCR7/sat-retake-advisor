@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { HeartHandshake, Star } from 'lucide-react';
 import { countCheck, saveSubmission } from './backend';
 import { SAVING_ENABLED, site } from './config/site';
 import { satDates, schoolById, schoolIds, schools } from './data/appData';
@@ -21,7 +22,9 @@ import { SchoolFinder } from './ui/finder/SchoolFinder';
 import { Report } from './ui/report/Report';
 import { ReportErrorDialog } from './ui/ReportErrorDialog';
 import { SuggestSchoolDialog } from './ui/SuggestSchoolDialog';
-import { monoLabel, secondaryButton, textLink } from './ui/parts/styles';
+import { ExternalLink } from './ui/parts/ExternalLink';
+import { monoLabel, primaryButton, secondaryButton, textLink } from './ui/parts/styles';
+import { SupportNudge } from './ui/SupportNudge';
 import { UsageLine } from './ui/UsageLine';
 import { todayLocal } from './ui/today';
 
@@ -73,7 +76,7 @@ function startFromHashOrDevice(hash: string, today: string): Start {
 }
 
 const universityCount = schools.filter((s) => s.category !== 'liberal-arts-college').length;
-/** "137 US schools · 112 universities · 25 liberal arts colleges", counted from the data. */
+/** "139 US schools · 114 universities · 25 liberal arts colleges", counted from the data. */
 const schoolCountText = `${schools.length} US schools · ${universityCount} universities · ${schools.length - universityCount} liberal arts colleges`;
 
 function scrollAndFocus(id: string) {
@@ -174,7 +177,15 @@ export default function App() {
         Skip to the form
       </a>
       <header className="mx-auto max-w-[1200px] px-4 pb-4 pt-6 sm:pt-8 print:hidden">
-        <p className={`${monoLabel} text-ink-muted`}>Free SAT retake tool · Digital SAT Questions</p>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className={`${monoLabel} text-ink-muted`}>Free SAT retake tool · Digital SAT Questions</p>
+          {site.supportUrl && (
+            <ExternalLink href={site.supportUrl} className={`${primaryButton} min-h-[44px] bg-seal-red py-2 hover:bg-ink`}>
+              <HeartHandshake size={18} aria-hidden="true" /> Support this tool
+              <span className="sr-only"> by donating on {site.supportPlatform}</span>
+            </ExternalLink>
+          )}
+        </div>
         <div className="mt-1 flex items-center gap-3">
           <img src="/favicon.svg" alt="" width={48} height={48} className="h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
           <h1 className="font-scoreDisplay text-3xl font-black text-ink sm:text-4xl">SAT Retake Advisor</h1>
@@ -260,10 +271,18 @@ export default function App() {
               SAT score ranges for all {schools.length} schools
             </a>
           </p>
+          {site.repoUrl && (
+            <p className="flex flex-wrap items-center gap-x-2 text-base text-ink-soft print:hidden">
+              <Star size={18} aria-hidden="true" />
+              <span>All the code and data are open.</span>
+              <ExternalLink href={site.repoUrl}>View them on GitHub, and star the project if you like it</ExternalLink>
+            </p>
+          )}
         </div>
       </footer>
 
       <SuggestSchoolDialog open={suggesting} onClose={() => setSuggesting(false)} />
+      <SupportNudge />
       <ReportErrorDialog
         school={errorSchool ? (schoolById.get(errorSchool) ?? null) : null}
         onClose={() => setErrorSchool(null)}

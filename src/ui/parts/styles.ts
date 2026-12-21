@@ -1,7 +1,7 @@
 // Shared class strings for the "official score report" look.
 
-/** Courier label: uppercase, tracked, 12px minimum. */
-export const monoLabel = 'font-scoreMono text-xs font-bold uppercase tracking-[0.2em]';
+/** Courier label: uppercase, lightly tracked, 13px. */
+export const monoLabel = 'font-scoreMono text-[13px] font-bold uppercase tracking-[0.12em]';
 
 /** Text inputs and selects: underlined field, 44px tap target, seal-red focus. */
 export const fieldControl =

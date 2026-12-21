@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { X } from 'lucide-react';
+import { Mail, X } from 'lucide-react';
 import { sendSchoolSuggestion } from '../backend';
-import { SAVING_ENABLED } from '../config/site';
+import { SAVING_ENABLED, site } from '../config/site';
 import { STATES } from '../data/geo';
 import {
   emptySuggestion,
@@ -14,6 +14,14 @@ import { Field } from './parts/Field';
 import { fieldControl, monoLabel, primaryButton, secondaryButton } from './parts/styles';
 
 type SendState = 'idle' | 'sending' | 'sent' | 'failed' | 'not-saving';
+
+/** mailto: link with the school filled in. Built only on click, so the address never sits in the page. */
+export function suggestionMailto(email: string, schoolName: string): string {
+  const name = schoolName.trim().replace(/\s+/g, ' ').slice(0, MAX_SUGGESTION_NAME);
+  const subject = name ? `School suggestion: ${name}` : 'School suggestion for SAT Retake Advisor';
+  const body = `Please add ${name || 'this school'} to SAT Retake Advisor.\n\n`;
+  return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
 
 const STATE_CODES = Object.keys(STATES).sort((a, b) => STATES[a]!.name.localeCompare(STATES[b]!.name));
 
@@ -153,6 +161,20 @@ export function SuggestSchoolDialog({ open, onClose }: { open: boolean; onClose:
           <button type="submit" className={`${primaryButton} w-full`} disabled={state === 'sending'}>
             {state === 'sending' ? 'Sending…' : 'Send suggestion'}
           </button>
+          {site.contactEmail && (
+            <div className="space-y-2 border-t border-dashed border-rule pt-4">
+              <p className="text-base text-ink-soft">Or email me, so I see your request sooner.</p>
+              <button
+                type="button"
+                className={`${secondaryButton} w-full`}
+                onClick={() => {
+                  if (site.contactEmail) window.location.href = suggestionMailto(site.contactEmail, draft.name);
+                }}
+              >
+                <Mail size={18} aria-hidden="true" /> Email me
+              </button>
+            </div>
+          )}
         </form>
       )}
     </dialog>

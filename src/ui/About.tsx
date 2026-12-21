@@ -100,7 +100,8 @@ export function About() {
             <h3 className={`${monoLabel} text-ink`}>Support this tool</h3>
             <p>Free, no ads. If it helped you, a small donation keeps the data checked every year.</p>
             <ExternalLink href={site.supportUrl} className={secondaryButton}>
-              <HeartHandshake size={18} aria-hidden="true" /> Donate on {site.supportPlatform}
+              <HeartHandshake size={18} aria-hidden="true" /> Support this tool by donating
+              <span className="sr-only"> on {site.supportPlatform}</span>
             </ExternalLink>
           </div>
         )}

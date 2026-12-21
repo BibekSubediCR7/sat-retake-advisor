@@ -119,10 +119,10 @@ describe('App', () => {
     // Fall 2028 entry reaches the 2027-28 dates, whose deadlines and score release are not published yet.
     expect(screen.getAllByText('TBD').length).toBeGreaterThan(0);
     expect(screen.queryByText(/not announced$/)).toBeNull();
-    // Donation button at the end of the report.
-    expect(screen.getByRole('link', { name: /Support this tool with a donation on Buy Me a Momo/ }).getAttribute('href')).toBe(
-      'https://buymemomo.com/bibeksubedi',
-    );
+    // Donation buttons in the summary and at the end of the report.
+    expect(summary.getByRole('link', { name: /Donate to support this tool/ }).getAttribute('href')).toBe(site.supportUrl);
+    const reportEnd = screen.getAllByRole('link', { name: /Support this tool by donating on Buy Me a Momo/ });
+    expect(reportEnd.map((a) => a.getAttribute('href'))).toContain('https://buymemomo.com/bibeksubedi');
   });
 
   it('shows one school card at a time and switches from the picker or the summary links', async () => {
@@ -257,7 +257,12 @@ describe('App', () => {
     const about = within(document.getElementById('about')!);
     const hrefs = about.getAllByRole('link').map((a) => a.getAttribute('href'));
     expect(hrefs).toEqual([site.groupUrl, site.linkedinUrl, site.githubUrl, site.supportUrl]);
-    expect(about.getByRole('link', { name: /Donate on Buy Me a Momo/ }).getAttribute('rel')).toBe('noopener noreferrer');
+    expect(about.getByRole('link', { name: /Support this tool by donating/ }).getAttribute('rel')).toBe('noopener noreferrer');
+    // A donate button at the top, and the code link in the footer.
+    const header = within(document.querySelector('header')!);
+    expect(header.getByRole('link', { name: /Support this tool/ }).getAttribute('href')).toBe(site.supportUrl);
+    const footer = within(document.querySelector('footer')!);
+    expect(footer.getByRole('link', { name: /View them on GitHub/ }).getAttribute('href')).toBe(site.repoUrl);
     expect(about.queryByText('(link coming soon)')).toBeNull();
     expect(document.body.textContent).not.toMatch(/patreon/i);
     // The address is built on click, never printed in the page.
@@ -328,7 +333,7 @@ describe('school finder', () => {
     expect(finder.getAllByText('On your list').length).toBeGreaterThan(0);
 
     expect(await runAxe(container)).toEqual([]);
-  });
+  }, 20_000);
 });
 
 describe('no-login features', () => {

@@ -243,7 +243,7 @@ export function Report({ report, input, schools, satDates, today, onRoundChange,
         {site.supportUrl && (
           <ExternalLink href={site.supportUrl} className={`${secondaryButton} flex-1`}>
             <HeartHandshake size={18} aria-hidden="true" /> Support this tool
-            <span className="sr-only"> with a donation on {site.supportPlatform}</span>
+            <span className="sr-only"> by donating on {site.supportPlatform}</span>
           </ExternalLink>
         )}
       </div>

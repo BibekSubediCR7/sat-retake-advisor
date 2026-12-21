@@ -289,7 +289,7 @@ ${DISCLAIMER}
 `;
 }
 
-export const css = `:root{--paper:#f3ede1;--paper-light:#fdfcf9;--ink:#1a1611;--ink-soft:#3d362c;--muted:#6b6154;--red:#8c2f24;--rule:#c9bfae}
+export const css = `:root{--paper:#f3ede1;--paper-light:#fdfcf9;--ink:#1a1611;--ink-soft:#2b251e;--muted:#4f473b;--red:#8c2f24;--rule:#9c8f78}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 "Source Serif 4",Georgia,serif}
 header,main,footer{max-width:52rem;margin:0 auto;padding:1.25rem 1rem}
 header{border-bottom:4px double var(--ink)}

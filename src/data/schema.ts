@@ -28,6 +28,7 @@ export const knownOddValues: ReadonlySet<string> = new Set([
   'davidson.math.p25', // 695
   'delaware.rw.p25', // 623 (official 2025-26 CDS, checked on the page image)
   'njit.total.p25', // 1235 (official 2024-25 CDS spreadsheet, C9)
+  'vcu.rw.p50', // 595 (official 2025-26 CDS, C9; checked on the page image)
   // Listed this way on BigFuture (College Board), read 2026-12-04:
   'smith.total.p25', // 1408
   'smith.rw.p25', // 718

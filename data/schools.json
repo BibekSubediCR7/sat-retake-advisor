@@ -12179,5 +12179,195 @@
         "2026-12-12: Bibek confirmed from usnews.com: #3 (of 125) in Regional Colleges South; #1 in Top Public Schools (Regional Colleges South)."
       ]
     }
+  },
+  {
+    "id": "george-mason",
+    "name": "George Mason University",
+    "category": "national-university",
+    "location": {
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    "usNewsRank2027": 121,
+    "admissions": {
+      "applied": 26014,
+      "admitted": 22495,
+      "admitRate": 0.8647
+    },
+    "sat": {
+      "total": {
+        "p25": 1180,
+        "p50": 1260,
+        "p75": 1360
+      },
+      "rw": {
+        "p25": 590,
+        "p50": 640,
+        "p75": 690
+      },
+      "math": {
+        "p25": 570,
+        "p50": 620,
+        "p75": 680
+      }
+    },
+    "pctSubmittingSAT": 18,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://www.gmu.edu/freshman/requirements/score-optional"
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "yes",
+    "deadlines": {
+      "ED": [],
+      "EA": "11-01",
+      "eaType": "non-restrictive",
+      "RD": "02-01"
+    },
+    "sources": {
+      "cds": "https://oiep.gmu.edu/wp-content/uploads/2026/02/CDS-PDF-2025-2026_PDF_Template_Final_02_19.pdf",
+      "policy": [
+        {
+          "url": "https://www.gmu.edu/freshman/requirements/score-optional",
+          "appliesTo": "Score Optional page: SAT/ACT optional (score optional since 2007)"
+        },
+        {
+          "url": "https://www.gmu.edu/freshman/requirements",
+          "appliesTo": "freshman requirements: SAT/ACT optional, self-reported scores accepted"
+        },
+        {
+          "url": "https://www.gmu.edu/freshman/requirements/international",
+          "appliesTo": "international freshman requirements: SAT/ACT optional (Score Optional)"
+        },
+        {
+          "url": "https://www.gmu.edu/freshman/application-status",
+          "appliesTo": "fall deadlines: November 1 nonbinding early action, February 1 regular decision"
+        }
+      ],
+      "other": [
+        "https://www.quadfile.org/schools/george-mason-university/2025-26"
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/george-mason-university"
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Added 2026-12-21 after students suggested it.",
+        "2026-12-21: Official 2025-26 CDS (oiep.gmu.edu) shows a bot check, so the identical file was read from Quadfile's archived copy of that URL (sources.other); values taken from the PDF's own form fields. C1: applied 26014, admitted 22495. C7 Standardized test scores = Considered. C9: 18% (799) submitted SAT; SAT composite 1180/1260/1360, ERW 590/640/690, Math 570/620/680. C21 ED: No. C22 EA: Yes, Nov 1, restrictive = No.",
+        "2026-12-21: gmu.edu freshman requirements: 'You have the option to submit ACT or SAT scores with your application, or you may apply Score Optional'; self-reported SAT/ACT scores used, official scores needed before enrolling. International page: same option. Score Optional page: 'score optional institution regarding SAT and ACT since 2007'. (CS/engineering score-optional applicants need four years of math.)",
+        "2026-12-21: Deadlines from gmu.edu/freshman/application-status: November 1 (nonbinding early action), February 1 (regular decision); same in the 2026-27 catalog.",
+        "2026-12-21: No SAT superscore or score-sending wording found on gmu.edu pages read.",
+        "2026-12-21: US News 2027 National Universities #121 (tie), as listed on gmu.edu/rankings and reported by Virginia Business; usnews.com not read directly.",
+        "2026-12-21: Location Fairfax, VA (BigFuture page; CDS A1 address 4400 University Drive, Fairfax)."
+      ]
+    }
+  },
+  {
+    "id": "vcu",
+    "name": "Virginia Commonwealth University",
+    "category": "national-university",
+    "location": {
+      "city": "Richmond",
+      "state": "VA"
+    },
+    "usNewsRank2027": 156,
+    "admissions": {
+      "applied": 23155,
+      "admitted": 20980,
+      "admitRate": 0.9061
+    },
+    "sat": {
+      "total": {
+        "p25": 1040,
+        "p50": 1160,
+        "p75": 1280
+      },
+      "rw": {
+        "p25": 530,
+        "p50": 595,
+        "p75": 660
+      },
+      "math": {
+        "p25": 500,
+        "p50": 560,
+        "p75": 630
+      }
+    },
+    "pctSubmittingSAT": 33.8,
+    "testImportance": "considered",
+    "dataYear": "2025-26",
+    "entryTerm": "Fall 2025",
+    "testPolicy": [
+      {
+        "fromEntryYear": 2027,
+        "domestic": "optional",
+        "international": "optional",
+        "source": "https://admissions.vcu.edu/apply-to-vcu/undergraduate/first-year/first-year-requirements",
+        "note": "Scores are still required for the Honors College guaranteed admission programs."
+      }
+    ],
+    "superscore": "not stated",
+    "scoreSending": "not stated",
+    "selfReporting": "not stated",
+    "deadlines": {
+      "ED": [],
+      "EA": null,
+      "eaType": "not offered",
+      "RD": "01-15"
+    },
+    "sources": {
+      "cds": "https://irds.vcu.edu/media/decision-support/pdf/commondatasets/CDS-PDF-2025-2026.pdf",
+      "policy": [
+        {
+          "url": "https://admissions.vcu.edu/apply-to-vcu/undergraduate/first-year/first-year-requirements",
+          "appliesTo": "first-year requirements: test score optional review for all applicants (Honors guaranteed admission programs need scores)"
+        },
+        {
+          "url": "https://admissions.vcu.edu/apply-to-vcu/international/undergraduate/",
+          "appliesTo": "international undergraduate page: test score optional review"
+        },
+        {
+          "url": "https://admissions.vcu.edu/apply-to-vcu/faqs/",
+          "appliesTo": "FAQ: Nov 1 scholarship deadline, Jan 15 regular decision (preferred) deadline"
+        }
+      ],
+      "location": "https://bigfuture.collegeboard.org/colleges/virginia-commonwealth-university"
+    },
+    "status": {
+      "scores": "official-cds-read",
+      "policy": "official-site-read"
+    },
+    "verified": false,
+    "meta": {
+      "policyCycle": "2026-27 (fall 2027 entry)",
+      "recentChange": null,
+      "superscoreQuote": null,
+      "scoreSendingQuote": null,
+      "notes": [
+        "Added 2026-12-21 after students suggested it.",
+        "2026-12-21: Official 2025-26 CDS (irds.vcu.edu) read from the PDF's form fields. C1: applied 23155, admitted 20980. C7 Standardized test scores = Considered. C9: 33.8% (1526) submitted SAT; SAT composite 1040/1160/1280, ERW 530/595/660, Math 500/560/630. C21 ED: No. C22 EA: No.",
+        "2026-12-21: First-year requirements: 'All applicants are eligible for test score optional review, regardless of GPA'; scores still required for Honors College Guaranteed Admission Programs. International undergraduate page: 'eligible for test score optional review, regardless of GPA'.",
+        "2026-12-21: Deadlines (FAQ and deadlines page): Nov 1 first-year scholarship deadline; Jan 15 regular decision deadline ('preferred, not required'), decision by April 1, then rolling. No early decision or early action.",
+        "2026-12-21: No SAT superscore, score-sending or self-reporting wording found on admissions.vcu.edu pages read.",
+        "2026-12-21: US News 2027 National Universities #156 (tie), as reported by Virginia Business (virginiabusiness.com); usnews.com not read directly. Needs Bibek's confirmation.",
+        "2026-12-21: Location Richmond, VA (BigFuture page)."
+      ]
+    }
   }
 ]

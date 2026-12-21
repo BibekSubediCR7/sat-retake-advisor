@@ -1,6 +1,9 @@
+import { HeartHandshake } from 'lucide-react';
+import { site } from '../../config/site';
 import type { AppSchool, SatDate } from '../../data/schema';
+import { ExternalLink } from '../parts/ExternalLink';
 import { FIT_LABEL_TEXT, formatDate, type SchoolResult } from '../../logic';
-import { monoLabel, textLink } from '../parts/styles';
+import { monoLabel, secondaryButton, textLink } from '../parts/styles';
 import { balance, nextTest, summaryRow, type NextTest, type SummaryRow } from './summary';
 
 const COLUMNS: { key: Exclude<keyof SummaryRow, 'schoolId' | 'name'>; label: string }[] = [
@@ -145,6 +148,15 @@ export function ResultsSummary({
         Fit and advice are based on published score ranges only, not a chance of admission. Select a school for its
         full card.
       </p>
+      {site.supportUrl && (
+        <div className="flex flex-wrap items-center gap-3 border-t border-dashed border-rule pt-4 print:hidden">
+          <p className="text-base text-ink-soft">Did this help? The tool is free and has no ads.</p>
+          <ExternalLink href={site.supportUrl} className={secondaryButton}>
+            <HeartHandshake size={18} aria-hidden="true" /> Donate
+            <span className="sr-only"> to support this tool on {site.supportPlatform}</span>
+          </ExternalLink>
+        </div>
+      )}
     </div>
   );
 }
